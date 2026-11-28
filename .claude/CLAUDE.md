@@ -83,6 +83,8 @@
 - **工作区位置**：`D:\共享文件\AI协作工作区\01_工作文件区\weekly-report-repo\`（2026-08 确认的唯一真实仓库；C 盘 `Documents\claude-workspace\weekly-report-repo` 和 `weekly-report-web` 都是过期的旧副本，不要用）
 - **Python 路径**：`C:\Users\16120\AppData\Local\Python\bin\python`（WindowsApps 的 `python`/`python3` 是 Microsoft Store 重定向器，不可用）
 - **生成 HTML 命令**：`/c/Users/16120/AppData/Local/Python/bin/python scripts/generate_html.py --force`
+  （只改更新日志时改用 `--updates-only`：从 `data/site_updates.json` 单向同步日志区块，
+  幂等、不碰页面其余字节；整页 `--force` 会按当天日期裁掉往期卡片）
 - **跑测试**：同一个解释器（已装 jinja2/requests/bs4）：`"/c/Users/16120/AppData/Local/Python/bin/python" scripts/test_xxx.py`。全量遍历 `scripts/test_*.py`，跳过 `test_rss.py` / `test_google_news.py`（需外网）
 - **git 通道首选代理（2026-11-05 实测 fetch 与 push 均一次成功）**：`github.com` 直连必失败（502 / `Empty reply from server`），`api.github.com` 与 `gh` 一直正常。统一用 `git -c http.proxy=http://127.0.0.1:7897 fetch origin main` / `git -c http.proxy=http://127.0.0.1:7897 push origin main`（Clash Verge 混合端口），别在直连上反复重试。fetch 只写 `FETCH_HEAD` 时补 `git update-ref refs/remotes/origin/main "$(git rev-parse FETCH_HEAD)"` 再 `git merge --ff-only origin/main`。
 - **API 兜底仅用于没有删除文件的提交**：`.data/push_via_api.py` 走 GitHub API 建 blob → tree → commit → 更新 ref（快进追加、不改写历史；含合并提交会主动中止），只要 parent/tree/author/message 一致，建出的 SHA 与本地相同。但它**不支持删除文件**：`git_show(rev, path)` 对已删路径会崩，tree entry 也没写 `sha: null`。含删除的提交改用上面的标准 push + 代理
