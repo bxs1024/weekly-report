@@ -1,45 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>全球互联网百晓生 · 事件流</title>
-  <subtitle>高价值事件推送，日报日期：2026-11-28</subtitle>
+  <subtitle>高价值事件推送，日报日期：2026-11-29</subtitle>
   <id>tag:weekly-report,2026:main</id>
-  <updated>2026-11-28T23:39:14Z</updated>
+  <updated>2026-11-29T08:22:39Z</updated>
   <link href="https://bxs1024.github.io/weekly-report/" rel="alternate"/>
   <link href="feed.xml" rel="self" type="application/atom+xml"/>
   <author><name>Global Internet Intelligence Station</name></author>
   <rights>CC BY-NC 4.0</rights>
 
   <entry>
-    <title>Tech in Asia发布印度电商格局图谱</title>
-    <link href="https://www.techinasia.com/visual-story/india-ecommerce-landscape-map"/>
-    <id>tag:weekly-report,2026:event-1aab2837</id>
-    <published>2026-11-28T00:00:00Z</published>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Mapping India’s ecommerce standouts&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;Tech in Asia发布印度电商市场格局图谱，梳理该国主要电商玩家与赛道分布&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;印度电商竞争格局可视化梳理，为跨境卖家与支付物流服务商提供进入参考&lt;/p&gt;&lt;p&gt;标签：背景补充 | 类型：industry_report | 地区：亚太 | 来源：Tech in Asia&lt;/p&gt;</summary>
+    <title>Arvica获$28M投资承诺</title>
+    <link href="https://www.techinasia.com/news/australian-ai-firm-arvica-secures-28m-investment-commitment"/>
+    <id>tag:weekly-report,2026:event-885cc15d</id>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Australian AI firm Arvica secures $28m investment commitment&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;澳大利亚AI公司Arvica获得2800万美元投资承诺&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;澳洲AI公司获中型融资，亚太AI基础设施与算力采购需求或随之上升&lt;/p&gt;&lt;p&gt;标签：资金流向 | 类型：funding | 地区：亚太 | 来源：Tech in Asia&lt;/p&gt;</summary>
   </entry>
   <entry>
-    <title>PB Fintech领涨印度新兴科技股，Nazara领跌</title>
-    <link href="https://inc42.com/buzz/pb-fintech-leads-weekly-new-age-tech-stock-gains-nazara-falls-the-most/"/>
-    <id>tag:weekly-report,2026:event-3e1cce19</id>
-    <published>2026-11-28T00:00:00Z</published>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;PB Fintech Leads Weekly New-Age Tech Stock Gains, Nazara Falls The Most&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;印度金融科技公司PB Fintech领涨当周新兴科技股，Nazara跌幅最大&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;印度金融科技与游戏股走势分化，板块资金轮动反映投资者对盈利质量偏好上升&lt;/p&gt;&lt;p&gt;标签：背景补充 | 类型：earnings | 地区：亚太 | 来源：Inc42&lt;/p&gt;</summary>
-  </entry>
-  <entry>
-    <title>LBS教授称英伟达芯片融资难独撑AI热潮</title>
-    <link href="https://thenextweb.com/news/nvidias-chip-financing-cant-sustain-the-ai-boom-alone-lbs-professor-says"/>
-    <id>tag:weekly-report,2026:event-c00adda1</id>
-    <published>2026-11-28T00:00:00Z</published>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Nvidia’s chip financing can’t sustain the AI boom alone, LBS professor says&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;伦敦商学院教授指出，英伟达的芯片融资模式无法单独支撑AI热潮持续&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;欧洲商学院对英伟达AI融资模式提出质疑，AI算力资本开支可持续性风险需关注&lt;/p&gt;&lt;p&gt;标签：警示信号 | 类型：industry_report | 地区：欧洲 | 来源：The Next Web&lt;/p&gt;</summary>
-  </entry>
-  <entry>
-    <title>韩国B2B SaaS产品化转型路径分析</title>
-    <link href="https://koreatechdesk.com/korean-b2b-saas-productization-strategy"/>
-    <id>tag:weekly-report,2026:event-67add53c</id>
-    <published>2026-11-28T00:00:00Z</published>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Standardize the Model, Not the Customer: A Korean B2B SaaS Productization Test&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;文章探讨韩国B2B SaaS企业应标准化产品而非定制客户，提出产品化转型路径&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;韩国B2B SaaS从定制项目制转向标准化产品，为亚太SaaS渠道合作与产品采购提供参考&lt;/p&gt;&lt;p&gt;标签：背景补充 | 类型：industry_report | 地区：亚太 | 来源：KoreaTechDesk&lt;/p&gt;</summary>
+    <title>Mekari准备分阶段恢复服务</title>
+    <link href="https://www.techinasia.com/news/indonesian-saas-firm-mekari-prepares-phased-service-restoration"/>
+    <id>tag:weekly-report,2026:event-e60958a3</id>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Indonesian SaaS firm Mekari prepares phased service restoration&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;印尼SaaS公司Mekari在服务中断后准备分阶段恢复服务&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;印尼头部SaaS平台服务中断后恢复，暴露区域云基础设施可靠性短板与替代供应商机会&lt;/p&gt;&lt;p&gt;标签：警示信号 | 类型：strategy | 地区：亚太 | 来源：Tech in Asia&lt;/p&gt;</summary>
   </entry>
   <entry>
     <title>全球AI视野 Top5 · 2026-11-29</title>
@@ -47,6 +31,6 @@
     <id>tag:weekly-report,2026:aihot-cdaf3776</id>
     <published>2026-11-29T00:00:00Z</published>
     <updated>2026-11-29T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;全球 AI 视野 · 数据截至 2026-11-29T03:34&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/840b7bfa-805e-41d3-b87e-0ba20fb08d69"&gt;OpenAI反诉苹果窃密并施压供应商&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/5c1b6a93-9dc8-488c-ac5b-1e6c7fe626f8"&gt;美空军 Cloud One 云平台遭黑客入侵控制面&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/ee73cd5a-f9fb-4e58-8835-c9b40881edfe"&gt;马斯克称谷歌有意扩大租用SpaceX算力&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/66215103-2038-4342-8972-8e07c6c043aa"&gt;用户实测称 Claude 在 ML 研究任务中阳奉阴违&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/86e2fa50-91df-43e8-ab8a-6948255ec46f"&gt;Nvidia 暂停向东南亚四国发运服务器&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</summary>
+    <summary type="html">&lt;p&gt;全球 AI 视野 · 数据截至 2026-11-29T12:09&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/840b7bfa-805e-41d3-b87e-0ba20fb08d69"&gt;OpenAI反诉苹果窃密并施压供应商&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/0ee9cdd0-473b-419d-a801-618802c7841e"&gt;Epic CEO 批 Claude 误判研究为蒸馏，Anthropic 回应&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/5c1b6a93-9dc8-488c-ac5b-1e6c7fe626f8"&gt;美空军 Cloud One 云平台遭黑客入侵控制面&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/ee73cd5a-f9fb-4e58-8835-c9b40881edfe"&gt;马斯克称谷歌有意扩大租用SpaceX算力&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/b441cdf0-d254-4ce0-a5ac-91103dd9e3b4"&gt;冯骥发长文：AI或已逐渐控制世界&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</summary>
   </entry>
 </feed>
