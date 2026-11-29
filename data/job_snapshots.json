@@ -1,11 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T07:33:43.583594+08:00",
+  "generated_at": "2026-11-29T16:17:08.170652+08:00",
   "entities": {
     "grab": {
       "entity": "Grab",
-      "observed_at": "2026-11-29T07:33:43.583594+08:00",
+      "observed_at": "2026-11-29T16:17:08.170652+08:00",
       "jobs": [
+        {
+          "id": "744000164164259",
+          "title": "Senior Software Engineer, Mobile (iOS)",
+          "url": "https://www.grab.careers/en/jobs/744000164164259/senior-software-engineer-mobile-ios/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
         {
           "id": "744000163983559",
           "title": "Software Engineer, Mobile (Android)",
@@ -101,14 +109,6 @@
           "function_tags": []
         },
         {
-          "id": "744000163621319",
-          "title": "Senior Software Engineer, Mobile (iOS)",
-          "url": "https://www.grab.careers/en/jobs/744000163621319/senior-software-engineer-mobile-ios/",
-          "function_tags": [
-            "engineering"
-          ]
-        },
-        {
           "id": "744000163619496",
           "title": "Country Platform Safety Manager, Thailand",
           "url": "https://www.grab.careers/en/jobs/744000163619496/country-platform-safety-manager-thailand/",
@@ -121,18 +121,12 @@
           "title": "Associate, Merchant Communication",
           "url": "https://www.grab.careers/en/jobs/744000163620799/associate-merchant-communication/",
           "function_tags": []
-        },
-        {
-          "id": "744000163619771",
-          "title": "Associate, Merchant Community",
-          "url": "https://www.grab.careers/en/jobs/744000163619771/associate-merchant-community/",
-          "function_tags": []
         }
       ]
     },
     "stripe": {
       "entity": "Stripe",
-      "observed_at": "2026-11-29T07:33:43.583594+08:00",
+      "observed_at": "2026-11-29T16:17:08.170652+08:00",
       "jobs": [
         {
           "id": "8144196",
@@ -184,7 +178,7 @@
     },
     "shopify": {
       "entity": "Shopify",
-      "observed_at": "2026-11-29T07:33:43.583594+08:00",
+      "observed_at": "2026-11-29T16:17:08.170652+08:00",
       "jobs": [
         {
           "id": "1d6b9bb9-a132-4ad9-b33f-3e55d2cfc536",

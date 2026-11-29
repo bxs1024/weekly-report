@@ -1,20 +1,24 @@
 {
-  "observed_at": "2026-11-29T07:33:43.583594+08:00",
+  "observed_at": "2026-11-29T16:17:08.170652+08:00",
   "source_count": 3,
-  "raw_count": 49,
+  "raw_count": 48,
   "source_stats": {
     "Grab Jobs": {
       "method": "jobs_snapshot",
       "region": "亚太",
       "status": "ok",
       "fetch_status": "success",
-      "count": 0,
-      "inventory_count": 18,
+      "count": 3,
+      "inventory_count": 17,
       "signal_count": 0,
-      "added_count": 0,
-      "removed_count": 0,
-      "clusters": {},
-      "removed_clusters": {}
+      "added_count": 1,
+      "removed_count": 2,
+      "clusters": {
+        "engineering": 1
+      },
+      "removed_clusters": {
+        "engineering": 1
+      }
     },
     "Stripe Jobs": {
       "method": "jobs_snapshot",
