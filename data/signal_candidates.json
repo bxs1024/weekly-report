@@ -1,7 +1,94 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T07:56:35.764481+08:00",
+  "generated_at": "2026-11-30T17:24:52.560179+08:00",
   "candidates": [
+    {
+      "candidate_id": "jobs-58e2658761020f1b",
+      "entity_id": "grab",
+      "entity": "Grab",
+      "region": "亚太",
+      "sector": "mobility_payment",
+      "source_type": "jobs_snapshot",
+      "signal_type": "function_buildout",
+      "cluster": "sales",
+      "window": "2026-W49",
+      "window_start": "2026-11-30",
+      "window_end": "2026-11-30",
+      "detected_at": "2026-11-30T17:24:52.560179+08:00",
+      "baseline_count": 17,
+      "current_count": 18,
+      "added_count": 5,
+      "removed_count": 4,
+      "clusters": {
+        "operations": 1,
+        "compliance": 1,
+        "sales": 2,
+        "engineering": 1
+      },
+      "removed_clusters": {
+        "operations": 1,
+        "engineering": 1
+      },
+      "evidence_refs": [
+        {
+          "job_id": "744000164238999",
+          "title": "Intern, Driver Operations",
+          "url": "https://www.grab.careers/en/jobs/744000164238999/intern-driver-operations/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000164224599",
+          "title": "Manager, Enterprise Risk & Business Continuity",
+          "url": "https://www.grab.careers/en/jobs/744000164224599/manager-enterprise-risk-business-continuity/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000164222199",
+          "title": "Business Development Specialist",
+          "url": "https://www.grab.careers/en/jobs/744000164222199/business-development-specialist/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000164219239",
+          "title": "Assistant Manager, Sales Enablement",
+          "url": "https://www.grab.careers/en/jobs/744000164219239/assistant-manager-sales-enablement/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000164217009",
+          "title": "Specialist, Enterprise Architecture",
+          "url": "https://www.grab.careers/en/jobs/744000164217009/specialist-enterprise-architecture/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000163802159",
+          "title": "Intern, Driver Operations",
+          "url": "https://www.grab.careers/en/jobs/744000163802159/intern-driver-operations/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000163802009",
+          "title": "Intern, Talent Acquisition",
+          "url": "https://www.grab.careers/en/jobs/744000163802009/intern-talent-acquisition/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000163619496",
+          "title": "Country Platform Safety Manager, Thailand",
+          "url": "https://www.grab.careers/en/jobs/744000163619496/country-platform-safety-manager-thailand/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000163620799",
+          "title": "Associate, Merchant Communication",
+          "url": "https://www.grab.careers/en/jobs/744000163620799/associate-merchant-communication/",
+          "change": "removed"
+        }
+      ],
+      "status": "promoted",
+      "rejection_reason": "",
+      "promoted_event_id": "event-jobs-58e2658761020f1b"
+    },
     {
       "candidate_id": "jobs-8f1c8020df0c1983",
       "entity_id": "grab",

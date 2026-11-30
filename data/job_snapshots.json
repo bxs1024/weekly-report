@@ -1,11 +1,51 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T07:56:35.764481+08:00",
+  "generated_at": "2026-11-30T17:24:52.560179+08:00",
   "entities": {
     "grab": {
       "entity": "Grab",
-      "observed_at": "2026-11-30T07:56:35.764481+08:00",
+      "observed_at": "2026-11-30T17:24:52.560179+08:00",
       "jobs": [
+        {
+          "id": "744000164238999",
+          "title": "Intern, Driver Operations",
+          "url": "https://www.grab.careers/en/jobs/744000164238999/intern-driver-operations/",
+          "function_tags": [
+            "operations"
+          ]
+        },
+        {
+          "id": "744000164224599",
+          "title": "Manager, Enterprise Risk & Business Continuity",
+          "url": "https://www.grab.careers/en/jobs/744000164224599/manager-enterprise-risk-business-continuity/",
+          "function_tags": [
+            "compliance"
+          ]
+        },
+        {
+          "id": "744000164222199",
+          "title": "Business Development Specialist",
+          "url": "https://www.grab.careers/en/jobs/744000164222199/business-development-specialist/",
+          "function_tags": [
+            "sales"
+          ]
+        },
+        {
+          "id": "744000164219239",
+          "title": "Assistant Manager, Sales Enablement",
+          "url": "https://www.grab.careers/en/jobs/744000164219239/assistant-manager-sales-enablement/",
+          "function_tags": [
+            "sales"
+          ]
+        },
+        {
+          "id": "744000164217009",
+          "title": "Specialist, Enterprise Architecture",
+          "url": "https://www.grab.careers/en/jobs/744000164217009/specialist-enterprise-architecture/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
         {
           "id": "744000164164259",
           "title": "Senior Software Engineer, Mobile (iOS)",
@@ -93,40 +133,12 @@
           "function_tags": [
             "compliance"
           ]
-        },
-        {
-          "id": "744000163802159",
-          "title": "Intern, Driver Operations",
-          "url": "https://www.grab.careers/en/jobs/744000163802159/intern-driver-operations/",
-          "function_tags": [
-            "operations"
-          ]
-        },
-        {
-          "id": "744000163802009",
-          "title": "Intern, Talent Acquisition",
-          "url": "https://www.grab.careers/en/jobs/744000163802009/intern-talent-acquisition/",
-          "function_tags": []
-        },
-        {
-          "id": "744000163619496",
-          "title": "Country Platform Safety Manager, Thailand",
-          "url": "https://www.grab.careers/en/jobs/744000163619496/country-platform-safety-manager-thailand/",
-          "function_tags": [
-            "engineering"
-          ]
-        },
-        {
-          "id": "744000163620799",
-          "title": "Associate, Merchant Communication",
-          "url": "https://www.grab.careers/en/jobs/744000163620799/associate-merchant-communication/",
-          "function_tags": []
         }
       ]
     },
     "stripe": {
       "entity": "Stripe",
-      "observed_at": "2026-11-30T07:56:35.764481+08:00",
+      "observed_at": "2026-11-30T17:24:52.560179+08:00",
       "jobs": [
         {
           "id": "8144196",
@@ -178,7 +190,7 @@
     },
     "shopify": {
       "entity": "Shopify",
-      "observed_at": "2026-11-30T07:56:35.764481+08:00",
+      "observed_at": "2026-11-30T17:24:52.560179+08:00",
       "jobs": [
         {
           "id": "1d6b9bb9-a132-4ad9-b33f-3e55d2cfc536",
