@@ -1156,83 +1156,83 @@
       "generated_at": "2026-11-16 06:47"
     },
     "monthly:2026-11": {
-      "input_hash": "3526be66f672cede72f6c371fa82404c5bce5f42f8b868ec0d3fc45732bb9a8f",
+      "input_hash": "492b79472e429fb4b56ec01e6701980ffc9b65ef31ccae82407afbe37baad4be",
       "editorial": {
-        "editorial_title": "AI基建与区域合作双线提速",
-        "mainline": "本月结构变化集中在两条线：AI与云基础设施事实量较基线增63.3条，Fitch警告芯片管制拖累亚太数据中心、美心与腾讯云扩大AI数据合作、字节跳动入局机器人并行出现；区域扩张与合作升温增42.3条，Kakao Bank、Tec-Do与腾讯云、Naver本地服务同步推进。与上月相比，增量从泛AI话题转向中资云厂商与亚太平台的具体合作落地，指向出海BD需同时评估算力供给约束与本地生态绑定节奏。",
+        "editorial_title": "AI基建与区域合作双轮驱动，亚太支付生态加速互联",
+        "mainline": "本月结构变化的核心从“话题扩散”转向“落地绑定”：AI与云基础设施连续六周出现，Fitch警告芯片管制拖累亚太数据中心、美心与腾讯云扩大AI数据合作、字节跳动入局机器人，显示中资AI基建从算力投资向垂直场景与机器人硬件延伸；区域扩张与合作升温，CJ OliveNetworks扩大Braze在Naver服务部署、Grab联合SUTD与IMDA推出中小企业AI培训，表明亚太企业正通过生态合作而非自建进入新市场。与上月相比，支付金融科技延续但更强调跨机构互联（K-Bank联合Naver Pay、LayerZero联手Kakao Pay与蚂蚁ZAN），判断：出海BD应优先绑定本地平台生态，而非独立铺量。",
         "themes": {
           "ai_infra": {
-            "narrative": "美心与腾讯云扩大AI数据合作、Tec-Do与腾讯云达成AI全球化战略合作，显示中资云厂商在亚太以具体行业场景推进AI落地；同期Fitch警告芯片管制拖累亚太数据中心，算力供给端约束与需求端合作同步升温。",
+            "narrative": "本月AI与云基础设施连续六周出现，Fitch警告芯片管制拖累亚太数据中心，美心与腾讯云扩大AI数据合作，字节跳动入局机器人并加速新兴玩家IPO，显示中资AI基建正从底层算力向机器人硬件与垂直数据合作延伸。",
             "drivers": [
+              "Fitch警告芯片管制拖累亚太数据中心",
               "美心与腾讯云扩大AI数据合作",
-              "Tec-Do与腾讯云达成AI全球化战略合作",
-              "Fitch警告芯片管制拖累亚太数据中心"
+              "字节跳动入局机器人，新兴玩家加速IPO"
             ],
-            "uncertainty": "芯片管制对数据中心的具体拖累幅度尚未量化，合作落地节奏可能受算力供给制约。",
-            "next_validation": "下月关注腾讯云等中资云厂商是否披露新的亚太AI合作项目及数据中心算力部署进展。"
+            "uncertainty": "芯片管制对数据中心扩张的实际拖累程度尚未量化，机器人业务仍处早期。",
+            "next_validation": "下月关注腾讯云与美心合作是否扩展至更多区域，及字节机器人是否披露量产或客户落地。"
           },
           "expansion": {
-            "narrative": "Kakao Bank凭AI创新与全球扩张获奖，Tec-Do与腾讯云达成AI全球化战略合作，Naver上线全国高尔夫实时预订，显示韩系平台在海外扩张与本地生活服务两端同时加码，区域合作从支付向AI与本地服务延伸。",
+            "narrative": "本月区域扩张与合作升温，CJ OliveNetworks扩大Braze在Naver服务部署，Grab联合SUTD与IMDA推出中小企业AI培训，Kakao Bank凭AI创新与全球扩张获奖，显示亚太企业正通过绑定本地平台生态进入新市场，而非独立自建。",
             "drivers": [
-              "Kakao Bank凭AI创新与全球扩张获奖",
-              "Tec-Do与腾讯云达成AI全球化战略合作",
-              "Naver上线全国高尔夫实时预订"
+              "CJ OliveNetworks扩大Braze在Naver服务部署",
+              "Grab联合SUTD与IMDA推出中小企业AI培训",
+              "Kakao Bank凭AI创新与全球扩张获奖"
             ],
-            "uncertainty": "韩系平台全球扩张的盈利模型尚未验证，本地服务上线对收入的贡献仍待观察。",
-            "next_validation": "下月验证Kakao Bank、Naver是否披露海外用户增长或新市场进入的具体数据。"
+            "uncertainty": "东南亚非新加坡种子轮融资较2022年降88%，生态合作能否抵消资本收缩尚不明确。",
+            "next_validation": "下月验证Grab与IMDA培训项目是否转化为中小企业付费客户，及CJ OliveNetworks部署是否扩展至Naver以外平台。"
           },
           "payments": {
-            "narrative": "K-Bank联合Naver Pay推出信用贷产品，LayerZero联手Kakao Pay、三星卡与蚂蚁ZAN，显示韩系支付机构从支付通道向信贷与跨境稳定币基础设施延伸；Matsuya联合Rakuten Pay返现促销则反映商户端获客竞争持续。",
+            "narrative": "本月支付与金融科技延续，K-Bank联合Naver Pay推出信用贷产品，Matsuya联合Rakuten Pay推出最高15%返现促销，LayerZero联手Kakao Pay、三星卡与蚂蚁ZAN，显示韩亚支付机构正通过跨平台互联与信用贷、返现促销争夺用户。",
             "drivers": [
               "K-Bank联合Naver Pay推出信用贷产品",
-              "LayerZero联手Kakao Pay、三星卡与蚂蚁ZAN",
-              "Matsuya联合Rakuten Pay推出最高15%返现促销"
+              "Matsuya联合Rakuten Pay推出最高15%返现促销",
+              "LayerZero联手Kakao Pay、三星卡与蚂蚁ZAN"
             ],
-            "uncertainty": "LayerZero与Kakao Pay、三星卡、蚂蚁ZAN的合作具体落地形式与监管路径尚不明确。",
-            "next_validation": "下月验证K-Bank与Naver Pay信用贷产品的放款规模及LayerZero合作是否进入测试或上线阶段。"
+            "uncertainty": "伊利诺伊州推进交换费立法博弈，可能影响返现促销模式的可持续性。",
+            "next_validation": "下月关注K-Bank与Naver Pay信用贷的放款规模，及LayerZero与Kakao Pay合作是否上线实际支付场景。"
           },
           "developer": {
-            "narrative": "比特币ETF流出$5.39B、价格守住$60K，杠杆重置与$65K下量缩恐慌并存，显示加密市场处于脆弱调整期；e27分析亚洲初创并购替代自建策略，反映开发者与平台生态的资本行为从自建转向并购整合。",
+            "narrative": "本月开发者与平台生态延续但事实数较基线下降，比特币ETF流出$5.39B、价格守住$60K，e27分析亚洲初创并购替代自建策略，显示加密开发者生态在杠杆重置中承压，亚洲初创更倾向并购而非自建平台。",
             "drivers": [
               "比特币ETF流出$5.39B，价格守住$60K",
-              "比特币跌破$60,000，杠杆重置",
-              "e27分析亚洲初创并购替代自建策略"
+              "e27分析亚洲初创并购替代自建策略",
+              "分析：$65K下量缩恐慌，加密市场脆弱"
             ],
-            "uncertainty": "ETF流出与价格守稳的背离能否持续，并购替代自建是否形成规模趋势尚待数据验证。",
-            "next_validation": "下月验证比特币ETF资金流向是否转正，以及亚洲初创并购交易数量是否继续上升。"
+            "uncertainty": "比特币价格守住$60K但量缩，开发者活跃度是否随价格进一步下滑尚不确定。",
+            "next_validation": "下月验证比特币ETF资金是否转为净流入，及亚洲初创并购交易是否出现具体案例。"
           },
           "compliance": {
-            "narrative": "欧盟拟立法限制游戏战利品箱与成瘾设计，芬德游戏协会警告数字公平法案伤产业，显示欧洲游戏合规监管进入立法博弈阶段；泰国央行暂停新货币兑换商牌照发放至2027年，亚太支付牌照供给端同步收紧。",
+            "narrative": "本月合规与安全延续，欧盟拟立法限制游戏战利品箱与成瘾设计，芬德游戏协会警告欧盟数字公平法案伤产业，泰国央行暂停新货币兑换商牌照发放至2027年，显示欧洲与东南亚监管同步收紧。",
             "drivers": [
               "欧盟拟立法限制游戏战利品箱与成瘾设计",
               "芬德游戏协会警告欧盟数字公平法案伤产业",
               "泰国央行暂停新货币兑换商牌照发放至2027年"
             ],
-            "uncertainty": "欧盟立法尚处提案阶段，最终条款与生效时间存在变数；泰国牌照冻结对存量机构的影响未明。",
-            "next_validation": "下月验证欧盟数字公平法案是否进入正式表决程序，以及泰国央行是否发布牌照冻结的细则说明。"
+            "uncertainty": "欧盟立法仍处提案阶段，最终条款可能弱化；泰国牌照暂停是否影响现有持牌机构尚不明确。",
+            "next_validation": "下月关注欧盟数字公平法案是否进入 trilogue，及泰国央行是否发布牌照暂停的豁免细则。"
           },
           "commerce": {
-            "narrative": "Naver推出B2B专属N+ Business Mall低费率平台，马来西亚中小企业借阿里平台进入中国市场，显示电商平台从C端流量竞争转向B端商户费率与跨境通道；直播电商下阶段增长靠信任非流量，反映获客逻辑从流量投放转向信任机制建设。",
+            "narrative": "本月电商、商户与物流延续，Naver推出B2B专属N+ Business Mall低费率平台，直播电商下阶段增长靠信任非流量，马来西亚中小企业借阿里平台进入中国市场，显示电商平台正从流量争夺转向B2B与信任基建。",
             "drivers": [
               "Naver推出B2B专属N+ Business Mall低费率平台",
-              "马来西亚中小企业借阿里平台进入中国市场",
-              "直播电商下阶段增长靠信任非流量"
+              "直播电商下阶段增长靠信任非流量",
+              "马来西亚中小企业借阿里平台进入中国市场"
             ],
-            "uncertainty": "Naver B2B低费率平台的商户入驻规模与费率可持续性尚未披露，信任机制对GMV的贡献难以量化。",
-            "next_validation": "下月验证Naver N+ Business Mall的商户入驻数据及阿里平台马来西亚中小企业跨境交易增长情况。"
+            "uncertainty": "Jumia Q3财报未披露具体增长数据，B2B低费率平台对Naver收入的贡献尚待观察。",
+            "next_validation": "下月验证Naver B2B商城入驻商户数，及Jumia财报是否显示物流履约改善。"
           }
         },
         "theme_titles": {
-          "ai_infra": "中资云厂商AI合作落地与芯片管制风险并行",
-          "expansion": "韩系平台全球扩张与本地服务同步推进",
-          "payments": "韩系支付联合信贷与跨境稳定币合作升温",
-          "developer": "比特币ETF流出与亚洲初创并购替代自建",
-          "compliance": "欧盟游戏监管立法与泰国牌照冻结并行",
-          "commerce": "Naver推B2B低费率平台与直播电商转向信任"
+          "ai_infra": "中资AI基建从算力向机器人与垂直数据合作延伸",
+          "expansion": "亚太企业借本地平台生态合作替代自建扩张",
+          "payments": "韩亚支付机构跨平台互联，信用贷与返现成拉新抓手",
+          "developer": "加密开发者生态承压，亚洲初创转向并购替代自建",
+          "compliance": "欧盟拟限游戏战利品箱，泰国收紧货币兑换牌照",
+          "commerce": "Naver推低费率B2B商城，直播电商转向信任驱动"
         }
       },
       "channel": "DeepSeek",
-      "generated_at": "2026-11-30 08:01"
+      "generated_at": "2026-11-30 17:31"
     },
     "weekly:2026-W47": {
       "input_hash": "4affa784c8d87a75f12d50e8271100e71e367befcd5e4f5252b65f9b89d866e0",
@@ -1283,6 +1283,23 @@
       },
       "channel": "DeepSeek",
       "generated_at": "2026-11-30 08:01"
+    },
+    "weekly:2026-W49": {
+      "input_hash": "272d628dd6f035da6416ac865c8243d0a60d5d9887a691566ba0cb7066c730ec",
+      "editorial": {
+        "editorial_title": "亚洲科技出海转向生态合作与AI走廊",
+        "mainline": "韩国IT服务商将营销自动化工具嵌入Naver生态，Grab联合政府机构培训中小企业AI，显示亚洲科技出海正从单点扩张转向本地生态绑定。同时，CEE-阿联酋AI走廊首份报告发布，为跨境算力采购与合作提供系统化地图。",
+        "themes": {
+          "expansion": "CJ OliveNetworks扩大Braze在Naver服务部署，Grab联合SUTD与IMDA推出中小企业AI培训，显示平台与政府正成为出海落地关键节点。同期东南亚非新加坡种子轮融资较2022年降88%，倒逼企业转向生态合作而非独立扩张。",
+          "ai_infra": "The Recursive发布CEE-阿联酋AI走廊首份报告，系统梳理中东欧与海湾合作通道。小鹏目标2027年领跑人形机器人销售并收AI费，Prosus、Khazanah支持新加坡VC筹建1亿美元AI基金，显示亚洲资本正沿此走廊布局算力与AI应用。"
+        },
+        "theme_titles": {
+          "expansion": "韩企嵌入Naver生态，东南亚融资骤降倒逼合作",
+          "ai_infra": "CEE-阿联酋AI走廊首份报告发布，亚洲资本跟进"
+        }
+      },
+      "channel": "DeepSeek",
+      "generated_at": "2026-11-30 17:31"
     }
   }
 }
