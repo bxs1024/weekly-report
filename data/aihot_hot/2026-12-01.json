@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-01T09:09:22+08:00",
+  "fetched_date": "2026-12-01",
+  "source": {
+    "name": "AIHOT 热点榜",
+    "url": "https://aihot.virxact.com/hot",
+    "note": "过去 48 小时最热的 AI 事件，按精选报道与讨论热度实时排序。本页为全球 AI 视野补充，点击跳转原始来源。"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "title": "Amodei 提 AI 立法五原则，Anthropic 推迟预训练",
+      "list_title": "Amodei 提 AI 立法五原则，Anthropic 推迟预训练",
+      "heat": null,
+      "heat_change": "↑ 10 %",
+      "sources": [],
+      "summary": "Anthropic 首席执行官 Dario Amodei 发布《We Must Pace the Frontier》第二部分，提出五项 AI 立法原则：强制风险评估、独立测试与审计、向评估员开放内部权限、对递归自我改进设限速，以及按能力门槛调控前沿开发节奏。他提议强制 AI 公司在用前沿模型开发下一代模型前等待 60 至 90 天，以确保人类留在决策环中。\n\nAnthropic 自身采取较短的自愿等待期：新训练出的前沿模型 14 天内不得用于辅助研发更强的下一代模型。Amodei 称，公司已将下一代模型预训练从 11 月推迟至少六周至 1 月，以提升模型权重安全与对齐质量；这是主动降速，并非发生安全事故，若 1 月前未达安全标准将继续延后。推迟期间，较小规模的内部研发并未暂停。\n\nAnthropic 同时披露其他自愿行动：暂停前沿模型的广泛发布，并将超过 100 名从事强化学习、预训练和推理的员工转入安全与对齐团队。上述立法建议与公司行动均出自 Amodei 本人的文章，其实际效果尚未得到独立验证。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/03c0909d-80e6-4593-803c-f10a5af664bd"
+    },
+    {
+      "rank": 2,
+      "title": "Cursor 更名 Grok Build 并宣布从零重写",
+      "list_title": "Cursor 更名 Grok Build 并宣布从零重写",
+      "heat": null,
+      "heat_change": "↑ 195 %",
+      "sources": [],
+      "summary": "SpaceXSI 宣布将 Cursor 更名为 Grok Build，并称已从零重写，速度提升 3–10 倍、内存占用更低。官方称两个品牌统一为 Grok Build 名称，但保留 Cursor 标志；Cursor 桌面应用现为 Grok Build Desktop，终端中由 Grok Build TUI 运行新的 harness，IDE、云端 agents 和第三方模型照常工作。\n\nMatt Palmer 称工具理念不变，Grok Build 并非只能使用 Grok 模型，用户仍可自选模型。Grok Bot 工程负责人 Lauren Tan 称，重写复用了 Grok Bot 的客户端框架 dune，概念验证由 @paulr_co 用 Projects 中的 agent 集群独自完成，从启动到功能完全对等约 6 周，其余团队随后通过多人 Projects 协作打磨。\n\n据 The Decoder 报道，SpaceXSI 今年 8 月完成对 Cursor 的收购后，将 Cursor 与旗下 AI 编码产品合并到 Grok 品牌下；使用 Cursor…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/f4ad855d-fcbb-4f2a-ac53-d30005635b8c"
+    },
+    {
+      "rank": 3,
+      "title": "AWS 推出 Quick 三款 AI 办公应用",
+      "list_title": "AWS 推出 Quick 三款 AI 办公应用",
+      "heat": null,
+      "heat_change": "↑ 24 %",
+      "sources": [],
+      "summary": "亚马逊 AWS 扩展其 AI 工作助手 AWS Quick，新增文字处理 Quick Docs、表格 Quick Sheets 和演示文稿 Quick Slides，让员工与 AI 智能体在云端共同编辑文件，直接对标微软 365 和谷歌 Workspace。智能体可在文件内更新项目、回复评论、调整演示文稿，并以独立光标显示操作位置；编辑建议须由用户接受或拒绝，每次修改记录操作者和信息来源。\n\nQuick Docs 将于 12 月向客户提供预览版，Quick Sheets 和 Quick Slides 的预览版则要等到 2027 年 1 月。\n\n定价说法不一：TechCrunch 称 AWS Quick 起价为每用户每月 20 美元；The Decoder 称三款应用包含在现有的每月 20 美元和 40 美元套餐中；Ars Technica 则称用户须订阅 AWS Quick，对企业客户起价为每用户每月 3 美元。The Verge 表示已询问亚马逊这些应用在预览期结束后是否仅限 AWS 客户使用，尚未得到答复。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/5fd6c55d-2625-4c34-b193-0d3f9321e118"
+    },
+    {
+      "rank": 4,
+      "title": "OpenAI 提出为超级智能设智能上限",
+      "list_title": "OpenAI 提出为超级智能设智能上限",
+      "heat": null,
+      "heat_change": "↑ 176 %",
+      "sources": [],
+      "summary": "OpenAI 发布由 Sam Altman 和 Greg Brockman 联署的文章，提出两条超级智能管控原则：对超级智能相对人类的智能水平设可演进的上限，以及跨越能力阈值前须先证明具备足够防护措施。OpenAI 称 perplexity 结合其他评估是建立能力阈值标准最有希望的基础，并宣布将公开其 perplexity 进展；文章同时呼吁各前沿实验室共同制定共享安全标准。\n\nBrockman 称，如何确定超级智能应超越人类智能多少是本时代最重大的问题之一，并称业界对安全、安保与对齐共享标准的共识正在增长。Altman 此前也表态应限制超级智能相对人类的智能水平，并随安全措施可信度和人类能力提升逐步放宽。\n\nTechCrunch 指出，该文发表于 Anthropic CEO Dario Amodei 提出 AI 前沿限速立法提案数小时后，但未提及政府参与，也未给出任何执行机制。上述主张均未说明限制的具体数值、执行主体或时间表。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/7725a22c-7e48-4d81-a01f-683363dd2322"
+    },
+    {
+      "rank": 5,
+      "title": "Anthropic发布格密码论文，称无现实影响",
+      "list_title": "Anthropic发布格密码论文，称无现实影响",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "Anthropic 发布四篇格密码理论论文，提出一种在量子计算机上可对 ML-KEM 和 ML-DSA 背后数学问题渐近更快求解的算法。Anthropic 称，该算法只在远超现实使用的超大密钥下才更快，对现实密钥长度仍显著慢于已有方法，因此对当今安全系统没有实际影响。\n\n据《华尔街日报》报道，Claude 似乎仅通过提示词就找到了这一针对 2 的幂次分圆环上小秩模格的准多项式时间量子算法，而该结构正是 ML-KEM 和 ML-DSA 的核心。报道同时称，该攻击目前不构成威胁，因为它需要大型量子计算机，且常数过大、无法实用。\n\nCryptography Incident Review Group 在首份声明中认定，该量子格攻击远未达到破解 NIST 标准的程度，ML-KEM 和 ML-DSA 仍然安全。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/8c2d62ab-5ea6-49e2-9a3c-010dafdd0523"
+    },
+    {
+      "rank": 6,
+      "title": "数学家警告AI或威胁RSA加密",
+      "list_title": "数学家警告AI或威胁RSA加密",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "多名数学家和密码学专家警告，AI 在数学上的进展可能比量子计算机更早威胁 RSA 加密，但相关突破尚未公开证实。前 OpenAI 研究员 Scott Aaronson 称，他“几乎确定”AI 实验室在隐藏与加密相关的数学突破；据 FT 报道，专家认为 AI 驱动的数学进展可能先于量子计算威胁 RSA。\n\n由 Stanford、MIT、Johns Hopkins 等机构 21 位专家组成的密码学事件审查小组（CIRG）已在网站列出尚未发布的“即将发布的声明”，称 AI 实验室或已突破理论密码分析障碍。Anthropic 工程师 Steve Weis 分享了该小组链接。声明内容尚未公布，因此上述说法仍是警告，而非已证实的加密失效。\n\n密码学研究者 Nadim Kobeissi 称，Anthropic 计划本周发布一项完全通过提示词让 Claude 得出的密码分析结果，涉及 ML-KEM、Falcon、ML-DSA 等格基加密方法；该结果不影响 RSA，也不威胁 Bitcoin 和 Ethereum 等主流加密货币，现有广泛使用的加密方法对当今攻击者“…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/04ee4171-a508-4e8c-afaf-ce1cf5492560"
+    },
+    {
+      "rank": 7,
+      "title": "ChatGPT 四周年：作者按过去斜率推演智能增长",
+      "list_title": "ChatGPT 四周年：作者按过去斜率推演智能增长",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "ChatGPT 迎来四周年之际，一位作者发文纪念，称 ChatGPT 由此开启了智能指数增长时代。他按过去四年的增长斜率外推：AI 能独立完成的任务时长将达 4 万小时，同等智能的价格将便宜 3 万倍，一家公司的算力将达 30G 瓦。\n\n作者同时称，过去四年里低估它的人多于高估它的人。上述数字均为其按历史趋势推演的预测，并非已经实现的结果。\n\nOpenAI 联合创始人 Greg Brockman 亦发文祝 ChatGPT 四岁生日快乐。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/924ee10c-107d-4c1a-89f2-34e85c75f1cf"
+    },
+    {
+      "rank": 8,
+      "title": "Apple与多家新闻机构合作，为Siri AI提供新闻内容",
+      "list_title": "Apple与多家新闻机构合作，为Siri AI提供新闻内容",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "Apple 宣布与美联社、BBC、CNN、《卫报》《华盛顿邮报》《大西洋月刊》、USA TODAY 等多家新闻机构达成商业合作，把选定出版机构的历史与实时报道整合进 Siri AI 的通用知识回答，让回答信息更及时。Apple 称，回答会引用相关报道细节并附上所引用来源的链接，用户可点入出版方平台深入了解。\n\nTechCrunch 称合作条款未披露。首批合作方还包括部分地方媒体，Apple 表示随着 Siri AI 向全球用户推出，将与更多全球和地区出版机构合作提供本地化新闻内容。\n\n后续报道称，出版商按 Siri AI 使用其新闻内容的程度从 Apple 获得收入；该报道同时指出，Siri AI 基于 Google 的 Gemini 模型，仍处测试阶段并受每日服务端使用限制，按使用量付费意味着出版商的收入会随 Siri 使用量波动。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/3d41d633-4026-4c7e-887d-1fd48a0bf8f6"
+    },
+    {
+      "rank": 9,
+      "title": "NVIDIA设国家安全委员会并扩大芯片出口合规",
+      "list_title": "NVIDIA设国家安全委员会并扩大芯片出口合规",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "NVIDIA 董事会设立常设的国家安全与出口管制监督委员会，负责董事会层面对公司国家安全政策、出口管制合规和全球贸易风险管理的监督，由董事 Suzanne Nora Johnson 任主席，成员为 Stephen C. Neal 和 John O. Dabiri，至少每季度开会，并聘请独立外部专家提供法律、国家安全和贸易合规支持。\n\nNVIDIA 随后宣布扩大国家安全与出口管制合规计划，加强对芯片销售、部署和访问的全球监管，并称正在全球范围实施美国商务部新的远程访问规则。TechCrunch 报道，NVIDIA 新设首席合规官、首席安全官等高管职位，并要求所有非美国 neocloud 客户使用其开源监控软件 Fleet Intelligence。该软件用于追踪 GPU 部署后的活动，可提供实时完整性与证明数据以核验 GPU 位置，但不直接向 NVIDIA 提供数据，也无法单方面识别走私库存；NVIDIA 称相关要求旨在使数据更易被监管机构核验。\n\n后续报道称，首席合规官、首席安全官和一名全球情报与国家安全副总裁被归入 CEO 黄仁勋管理，其中合规…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/660af131-7796-42c8-9ef5-bd6b6d372142"
+    },
+    {
+      "rank": 10,
+      "title": "谷歌CEO回应账号误封并宣布扩大SMS验证",
+      "list_title": "谷歌CEO回应账号误封并宣布扩大SMS验证",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "谷歌CEO桑达尔·皮查伊确认，一名用户的账号被临时封禁，原因是自动化账号安全信号，与使用 Antigravity 无关；该账号已经解封。\n\n皮查伊称，从次日开始，谷歌将在此类场景中扩大 SMS 验证的使用，让更多人无需等待人工支持，就能在数秒内解决问题，并承诺后续还有更多改进。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/f7c59047-8182-4d2b-9893-0b5be2f6ec22"
+    }
+  ]
+}
