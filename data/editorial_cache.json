@@ -1285,29 +1285,29 @@
       "generated_at": "2026-11-30 08:01"
     },
     "weekly:2026-W49": {
-      "input_hash": "e4cedd630c32b74c762909138c8232f38af7b8f75f02d631d3c32bd1434b7e91",
+      "input_hash": "fbabfd5e9bf8fdeec8987dd4106695ef29bddad4741d2d5f5f284b69026bda33",
       "editorial": {
-        "editorial_title": "工业AI下沉端侧，支付合规现松动",
-        "mainline": "欧洲工业AI融资转向微控制器端物理仿真，嵌入式智能需求从云端下沉至设备端；同时印度UPI市场份额上限或推迟，第三方支付App合规压力暂缓，支付网关与生态服务商需重估策略。两端变化指向同一判断：基础设施与合规红利正在向更贴近交易与设备的环节转移。",
+        "editorial_title": "工业AI下沉端侧，支付合规多线松动",
+        "mainline": "欧洲工业AI融资转向微控制器端物理仿真，AWS同步推出代码缺陷检测工具，端侧智能与开发工具链同步下沉；与此同时，马耳他支付牌照与中亚支付合作推进，UPI份额上限期限或推迟，支付合规窗口在多个市场出现松动。两条线共同指向：基础设施与合规红利正在向更细颗粒度的本地化场景迁移。",
         "themes": {
-          "ai_infra": "Newtwen将物理仿真模型塞进MCU并获融资，Ixana同步推进AI可穿戴芯片，AWS则用代码缺陷检测工具补开发链路。算力从云向端侧迁移，嵌入式芯片与工业软件的合作窗口正在打开。",
-          "expansion": "Kakao合作让江原道小微商户销售增两倍，CJ OliveNetworks扩大Braze在Naver部署，Grab联合SUTD与IMDA推中小企业AI培训。平台生态正把地方商户数字化做成可复制的合作模板。",
-          "payments": "Ambak拿A轮扩五城，印度房贷分销数字化加速；Tamatem与Xsolla补中亚支付通道。Shopify允许第三方支付并行启用自有支付，叠加美信用卡利率上限动议，支付渠道合作与合规边界同步收紧。",
-          "compliance": "NPCI或推迟UPI市场份额上限期限，第三方支付App的份额合规压力暂缓；Meta放宽帖子标记了结EC投诉，LinkedIn收紧个人数据访问，尼日利亚核验系统标记175万假设备。监管节奏分化，支付网关需重估合规策略。",
-          "developer": "Databricks Ventures投资Empirical Security补齐安全湖仓能力，济州半导体注资河内存储芯片后端，FlyerFT拿融资扩财富管理AI平台。数据平台厂商正用战投把安全与芯片后端纳入生态版图。",
-          "operations": "Rocket.new因虚增收入崩盘，东南亚AI初创营收质量风险暴露，尽调需强化收入真实性核查；Shopify同期新增工程与平台岗位，组织投入仍在向平台能力倾斜。"
+          "ai_infra": "Newtwen将物理仿真模型塞进微控制器并获€7.5M融资，Ixana同步拿下$19M做AI可穿戴芯片，端侧智能的算力载体正从云端向MCU和穿戴芯片分散。Featherless推出按秒计费AMD GPU云，AWS发布Project C2代码缺陷检测工具，供给端在计费颗粒度和开发工具链上同步细化。",
+          "expansion": "Kakao与江原道小微企业合作推动销售增200%，CJ OliveNetworks扩大Braze在Naver服务部署，韩国平台生态正把流量与营销工具打包输出给地方商户。乐天移动将海外免费数据升至10GB，Adyen与On联合Kiva设100万美元女性基金，区域扩张从流量合作延伸到通信权益与金融普惠。",
+          "payments": "Verto获马耳他支付牌照，为欧洲合规展业提供跳板；Tamatem与Xsolla合作拓展中亚支付，Ambak获$15M A轮扩张五城，支付网络正沿地中海与中亚两条走廊铺开。美两党瞄准信用卡利率上限，则给消费信贷类支付产品的定价模型带来政策变数。",
+          "developer": "新加坡整合创业扶持入口但未新增资金，申请路径简化而资金总量不变，资源分配优先级成为初创企业的新变量。Databricks Ventures投资Empirical Security，济州半导体$19.5M投资河内存储芯片后端，资本在安全与半导体后端环节继续做区域分散。马来西亚避开美国最重关税但仍受质询，出口合规成本并未消失。",
+          "compliance": "NPCI或推迟UPI市场份额上限期限，第三方支付App的份额合规压力暂缓，支付网关与UPI生态服务商的策略需重新评估。Mint Security获3500万美元融资，Meta放宽帖子标记以了结EC投诉，尼日利亚手机核验系统标记175万部假设备，合规与安全投入正从平台内容向设备核验和支付份额两端扩散。",
+          "operations": "Rocket.new因虚增收入崩盘，东南亚AI初创的收入质量风险被摆上台面，投资尽调中营收真实性核查的权重上升。Shopify新增3个工程与平台相关职位，头部平台仍在补强工程能力，与初创端的收入信任危机形成对照。"
         },
         "theme_titles": {
-          "ai_infra": "工业AI物理仿真下沉至微控制器端",
-          "expansion": "韩平台赋能地方商户，东南亚复制AI培训",
-          "payments": "印度房贷分销扩张，Shopify支付策略生变",
-          "compliance": "UPI份额上限或推迟，支付合规压力暂缓",
-          "developer": "Databricks战投补安全湖仓，存储芯片后端吸金",
-          "operations": "东南亚AI收入造假警示，Shopify扩工程岗"
+          "ai_infra": "工业AI下沉微控制器，GPU云转向按秒计费",
+          "expansion": "韩平台赋能地方小微，乐天移动海外数据扩至10GB",
+          "payments": "马耳他支付牌照落地，中亚支付通道被打开",
+          "developer": "新加坡创业扶持改单一入口，济州半导体落子河内",
+          "compliance": "UPI份额上限期限或推迟，尼日利亚核验175万假设备",
+          "operations": "东南亚AI初创虚增收入崩盘，Shopify增工程岗位"
         }
       },
       "channel": "DeepSeek",
-      "generated_at": "2026-12-01 16:37"
+      "generated_at": "2026-12-02 01:07"
     }
   }
 }
