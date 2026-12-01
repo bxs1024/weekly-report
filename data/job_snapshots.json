@@ -1,11 +1,27 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T16:28:36.000305+08:00",
+  "generated_at": "2026-12-02T00:59:03.353467+08:00",
   "entities": {
     "grab": {
       "entity": "Grab",
-      "observed_at": "2026-12-01T16:28:36.000305+08:00",
+      "observed_at": "2026-12-02T00:59:03.353467+08:00",
       "jobs": [
+        {
+          "id": "744000164509489",
+          "title": "Data Analyst - Integrity & Risk",
+          "url": "https://www.grab.careers/en/jobs/744000164509489/data-analyst-integrity-risk/",
+          "function_tags": [
+            "compliance"
+          ]
+        },
+        {
+          "id": "744000164501801",
+          "title": "Lead Data Infrastructure Engineer",
+          "url": "https://www.grab.careers/en/jobs/744000164501801/lead-data-infrastructure-engineer/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
         {
           "id": "744000164492899",
           "title": "Senior Software Engineer",
@@ -136,26 +152,12 @@
           "function_tags": [
             "engineering"
           ]
-        },
-        {
-          "id": "744000163983559",
-          "title": "Software Engineer, Mobile (Android)",
-          "url": "https://www.grab.careers/en/jobs/744000163983559/software-engineer-mobile-android/",
-          "function_tags": [
-            "engineering"
-          ]
-        },
-        {
-          "id": "744000163969499",
-          "title": "Regional Marketing Manager, Brand & Social",
-          "url": "https://www.grab.careers/en/jobs/744000163969499/regional-marketing-manager-brand-social/",
-          "function_tags": []
         }
       ]
     },
     "stripe": {
       "entity": "Stripe",
-      "observed_at": "2026-12-01T16:28:36.000305+08:00",
+      "observed_at": "2026-12-02T00:59:03.353467+08:00",
       "jobs": [
         {
           "id": "8144196",
@@ -207,7 +209,7 @@
     },
     "shopify": {
       "entity": "Shopify",
-      "observed_at": "2026-12-01T16:28:36.000305+08:00",
+      "observed_at": "2026-12-02T00:59:03.353467+08:00",
       "jobs": [
         {
           "id": "62d779d3-51c8-4b0a-ab2e-1a440276bb37",

@@ -8358,5 +8358,45 @@
   "score": 5,
   "first_seen": "2026-11-30",
   "samples": 1
+ },
+ "adyen|strategy|1m": {
+  "score": 4,
+  "first_seen": "2026-12-01",
+  "samples": 1
+ },
+ "pure|funding|13m": {
+  "score": 5,
+  "first_seen": "2026-12-01",
+  "samples": 1
+ },
+ "mint security|funding|35m": {
+  "score": 5,
+  "first_seen": "2026-12-01",
+  "samples": 1
+ },
+ "kernel|funding|60m": {
+  "score": 5,
+  "first_seen": "2026-12-01",
+  "samples": 1
+ },
+ "amazon|strategy|13000m": {
+  "score": 9,
+  "first_seen": "2026-12-01",
+  "samples": 1
+ },
+ "at and t|strategy|aws": {
+  "score": 5,
+  "first_seen": "2026-12-01",
+  "samples": 1
+ },
+ "avra|funding|6m": {
+  "score": 4,
+  "first_seen": "2026-12-01",
+  "samples": 1
+ },
+ "cerave|strategy|3500m": {
+  "score": 4,
+  "first_seen": "2026-12-01",
+  "samples": 1
  }
 }
