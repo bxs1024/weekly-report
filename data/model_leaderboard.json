@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:09:28+08:00",
+  "generated_at": "2026-12-01T20:32:20+08:00",
   "fetched_date": "2026-12-01",
   "source": {
     "name": "AIHOT 大模型排行榜",
@@ -38,7 +38,7 @@
       "name": "Gemini 4 Carbon",
       "provider": "Google",
       "release_date": "2026-10-28",
-      "completeness": "31 项评测 覆盖 73%",
+      "completeness": "32 项评测 覆盖 77%",
       "cache_price": "¥1.33",
       "input_price": "¥26.61",
       "output_price": "¥133.05",
@@ -438,7 +438,7 @@
       "cache_price": "¥0.2",
       "input_price": "¥2",
       "output_price": "¥6.65",
-      "consensus_score": 62.2,
+      "consensus_score": 62.1,
       "detail_url": "https://aihot.virxact.com/leaderboard/inkling-2-small"
     },
     {
@@ -498,7 +498,7 @@
       "cache_price": "¥0.1",
       "input_price": "¥1",
       "output_price": "¥4",
-      "consensus_score": 60.1,
+      "consensus_score": 60.0,
       "detail_url": "https://aihot.virxact.com/leaderboard/minimax-m-3-1-flash"
     },
     {
@@ -558,7 +558,7 @@
       "cache_price": "¥0.0665",
       "input_price": "¥0.67",
       "output_price": "¥3.33",
-      "consensus_score": 59.1,
+      "consensus_score": 59.0,
       "detail_url": "https://aihot.virxact.com/leaderboard/gpt-6-luna"
     },
     {
