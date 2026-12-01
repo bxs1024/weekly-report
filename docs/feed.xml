@@ -1,92 +1,124 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>全球互联网百晓生 · 事件流</title>
-  <subtitle>高价值事件推送，日报日期：2026-11-30</subtitle>
+  <subtitle>高价值事件推送，日报日期：2026-12-01</subtitle>
   <id>tag:weekly-report,2026:main</id>
-  <updated>2026-11-30T09:31:48Z</updated>
+  <updated>2026-12-01T08:37:40Z</updated>
   <link href="https://bxs1024.github.io/weekly-report/" rel="alternate"/>
   <link href="feed.xml" rel="self" type="application/atom+xml"/>
   <author><name>Global Internet Intelligence Station</name></author>
   <rights>CC BY-NC 4.0</rights>
 
   <entry>
-    <title>济州半导体$19.5M投资河内存储芯片后端</title>
-    <link href="https://e27.co/jeju-semiconductor-buys-into-hanois-chip-ambitions-with-a-us19-5m-bet-on-memory-back-end-20261130/"/>
-    <id>tag:weekly-report,2026:event-8095059b</id>
-    <published>2026-11-30T00:00:00Z</published>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Jeju Semiconductor buys into Hanoi’s chip ambitions with a US$19.5M bet on memory back-end&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;韩国济州半导体以1950万美元投资河内存储芯片后端项目，布局越南芯片产业&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;韩国半导体厂商向越南转移存储芯片封测环节，东南亚半导体供应链重构带来设备与材料采购机会&lt;/p&gt;&lt;p&gt;标签：资金流向 | 类型：ma | 地区：北美 | 来源：e27 东南亚科技产业分析&lt;/p&gt;</summary>
+    <title>Newtwen获€7.5M融资做微控制器物理AI</title>
+    <link href="https://thenextweb.com/news/newtwen-7-5m-twin-fabrica-physical-ai"/>
+    <id>tag:weekly-report,2026:event-58b98f38</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Newtwen raises €7.5M to put real-time physics models on microcontrollers&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;德国初创公司Newtwen完成750万欧元融资，投资方包括Twin和Fabrica，用于将实时物理模型部署到微控制器上&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;欧洲工业AI边缘计算赛道早期融资，物理仿真模型下沉到MCU意味着工业设备端侧智能需求上升，嵌入式芯片与工业软件合作窗口打开&lt;/p&gt;&lt;p&gt;标签：资金流向 | 类型：funding | 地区：欧洲 | 来源：The Next Web&lt;/p&gt;</summary>
   </entry>
   <entry>
-    <title>Prosus、Khazanah支持新加坡VC筹建$100M AI基金</title>
-    <link href="https://www.techinasia.com/news/prosus-khazanah-arm-singapore-vc-eyeing-100m-ai-fund"/>
-    <id>tag:weekly-report,2026:event-a4517f76</id>
-    <published>2026-11-30T00:00:00Z</published>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Prosus, Khazanah arm back Singapore VC eyeing $100m AI fund&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;Prosus与Khazanah旗下机构支持一家新加坡风投，该风投正筹备规模1亿美元的AI基金&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;东南亚AI基金获南非与马来西亚资本加持，区域AI初创融资渠道扩容，利好本地AI基础设施采购&lt;/p&gt;&lt;p&gt;标签：资金流向 | 类型：funding | 地区：亚太 | 来源：Tech in Asia&lt;/p&gt;</summary>
+    <title>Ixana确认$19M融资做AI可穿戴芯片</title>
+    <link href="https://www.techinasia.com/news/chip-startup-ixana-confirms-19m-funding-ai-wearables"/>
+    <id>tag:weekly-report,2026:event-7d7d853b</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;US chip startup Ixana confirms $19m funding for AI wearables&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;美国芯片初创公司Ixana确认获得1900万美元融资，用于AI可穿戴设备芯片&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;北美AI可穿戴芯片早期融资，低功耗芯片赛道竞争加剧，可穿戴OEM与传感器供应链存在配套合作机会&lt;/p&gt;&lt;p&gt;标签：资金流向 | 类型：funding | 地区：北美 | 来源：Tech in Asia&lt;/p&gt;</summary>
   </entry>
   <entry>
-    <title>AFRIDATA获拉各斯自贸区合作推进$1B数据中心</title>
-    <link href="https://techcabal.com/2026/11/30/afridata-lagos-free-zone-1bn-data-centre/"/>
-    <id>tag:weekly-report,2026:event-ba591385</id>
-    <published>2026-11-30T00:00:00Z</published>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;AFRIDATA secures Lagos Free Zone partnership for proposed $1bn data centre project&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;AFRIDATA与拉各斯自贸区达成合作，推进其拟建的10亿美元数据中心项目&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;非洲超大规模数据中心项目落地，服务器、制冷、电力设备供应链采购需求将释放&lt;/p&gt;&lt;p&gt;标签：合作机会 | 类型：strategy | 地区：非洲 | 来源：TechCabal&lt;/p&gt;</summary>
+    <title>Ambak获$15M A轮融资扩张五城</title>
+    <link href="https://inc42.com/buzz/home-loan-marketplace-ambak-raises-15-mn-to-expand-into-five-new-cities-home-loan-marketplace-ambak-has-raised-15-mn-in-a-series-a-round-co-led-by-z47-and-quona-capital/"/>
+    <id>tag:weekly-report,2026:event-dbcf4b9c</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Home Loan Marketplace Ambak Raises $15 Mn To Expand Into Five New Cities&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;印度房贷撮合平台Ambak完成1500万美元A轮融资，由Z47和Quona Capital联合领投，用于拓展至五个新城市&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;印度房贷分销数字化赛道获风投加注，城市扩张带动房贷渠道合作与银行API对接需求，住房金融科技合作窗口打开&lt;/p&gt;&lt;p&gt;标签：合作机会 | 类型：funding | 地区：亚太 | 来源：Inc42&lt;/p&gt;</summary>
   </entry>
   <entry>
-    <title>东南亚非新加坡种子轮融资较2022年降88%</title>
-    <link href="https://e27.co/seed-rounds-outside-singapore-have-fallen-88-per-cent-since-2022-and-the-recovery-hasnt-reached-them-20261130/"/>
-    <id>tag:weekly-report,2026:event-ffc20d4f</id>
-    <published>2026-11-30T00:00:00Z</published>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Seed rounds outside Singapore have fallen 88 per cent since 2022, and the recovery hasn’t reached them&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;数据显示新加坡以外东南亚地区种子轮融资自2022年以来下降88%，且尚未随整体市场复苏&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;东南亚早期融资地域分化加剧，新加坡以外市场创业生态资金枯竭，VC布局需重新评估&lt;/p&gt;&lt;p&gt;标签：警示信号 | 类型：industry_report | 地区：亚太 | 来源：e27 东南亚科技产业分析&lt;/p&gt;</summary>
+    <title>KICKS CREW获$15M拓展卡牌防伪业务</title>
+    <link href="https://e27.co/kicks-crew-raises-us15m-to-take-its-anti-fake-playbook-from-sneakers-to-trading-cards-20261201/"/>
+    <id>tag:weekly-report,2026:event-1e8277b4</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;KICKS CREW raises US$15M to take its anti-fake playbook from sneakers to trading cards&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;球鞋与卡牌鉴定平台KICKS CREW完成1500万美元融资，将防伪能力从球鞋扩展至交易卡牌&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;北美潮品防伪平台获融资并向卡牌品类扩张，鉴定技术与电商渠道合作机会增加&lt;/p&gt;&lt;p&gt;标签：资金流向 | 类型：funding | 地区：北美 | 来源：e27 东南亚科技产业分析&lt;/p&gt;</summary>
   </entry>
   <entry>
-    <title>Briqs获€1.5M融资做白标支付融资</title>
-    <link href="https://www.finextra.com/newsarticle/48830/briqs-raises-15m-to-let-payment-companies-offer-financing-under-their-own-brand?utm_medium=rssfinextra&amp;utm_source=finextrafeed"/>
-    <id>tag:weekly-report,2026:event-f95db2e6</id>
-    <published>2026-11-30T00:00:00Z</published>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Briqs raises €1.5m to let payment companies offer financing under their own brand&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;Briqs完成150万欧元融资，帮助支付公司以自有品牌提供融资服务&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;欧洲嵌入式金融白标方案获小额融资，为支付公司提供自有品牌信贷能力，利好支付SaaS集成商&lt;/p&gt;&lt;p&gt;标签：资金流向 | 类型：funding | 地区：全球 | 来源：Finextra&lt;/p&gt;</summary>
+    <title>Aries Global获General Catalyst $500M非稀释融资</title>
+    <link href="https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"/>
+    <id>tag:weekly-report,2026:event-45180987</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;AI rollup初创公司Aries Global从General Catalyst获得5亿美元非稀释性融资&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;全球AI rollup模式获大额非稀释资金，预示AI企业整合与并购活动升温，利好AI基础设施与并购顾问服务&lt;/p&gt;&lt;p&gt;标签：资金流向 | 类型：funding | 地区：全球 | 来源：TechCrunch&lt;/p&gt;</summary>
   </entry>
   <entry>
-    <title>Rocket.new因虚增收入崩盘警示东南亚AI投资</title>
-    <link href="https://e27.co/vibe-revenue-rocket-news-collapse-is-a-warning-southeast-asias-ai-investors-cannot-ignore-20261130/"/>
-    <id>tag:weekly-report,2026:event-d485ab8c</id>
-    <published>2026-11-30T00:00:00Z</published>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Vibe revenue: Rocket.new’s collapse is a warning Southeast Asia’s AI investors cannot ignore&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;东南亚AI公司Rocket.new因依赖虚增收入（vibe revenue）而崩盘，引发对该地区AI投资逻辑的警示&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;东南亚AI初创收入质量风险暴露，投资尽调需强化营收真实性核查，AI赛道估值承压&lt;/p&gt;&lt;p&gt;标签：警示信号 | 类型：strategy | 地区：东南亚 | 来源：e27 东南亚科技产业分析&lt;/p&gt;</summary>
+    <title>Reonic获€40M B轮融资做安装商AI代理</title>
+    <link href="https://thenextweb.com/news/reonic-40m-series-b-ai-installers"/>
+    <id>tag:weekly-report,2026:event-6bcf6b37</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Reonic raises €40M to put AI agents to work for installers&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;德国能源软件公司Reonic完成4000万欧元B轮融资，用于为安装服务商提供AI代理工具&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;欧洲新能源安装服务商数字化赛道升温，AI代理切入光伏/热泵安装流程，能源安装SaaS渠道与AI工具集成存在合作机会&lt;/p&gt;&lt;p&gt;标签：合作机会 | 类型：funding | 地区：欧洲 | 来源：The Next Web&lt;/p&gt;</summary>
   </entry>
   <entry>
-    <title>The Recursive发布CEE-阿联酋AI走廊首份报告</title>
-    <link href="https://www.therecursive.com/the-recursive-publishes-the-first-ever-report-on-the-ai-corridor-between-cee-and-the-uae/"/>
-    <id>tag:weekly-report,2026:event-1e67fe52</id>
-    <published>2026-11-30T00:00:00Z</published>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;The Recursive Publishes the First-Ever Report on the AI Corridor Between CEE and the UAE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;The Recursive发布首份关于中东欧与阿联酋之间AI走廊的研究报告，梳理两地区AI合作与投资流向&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;中东欧与海湾AI合作通道首次被系统化梳理，ICT厂商可据此定位跨境合作与算力采购机会&lt;/p&gt;&lt;p&gt;标签：合作机会 | 类型：industry_report | 地区：中东 | 来源：The Recursive&lt;/p&gt;</summary>
+    <title>NPCI或推迟UPI市场份额上限期限</title>
+    <link href="https://inc42.com/buzz/npci-likely-to-defer-upi-market-cap-deadline-amid-mdr-uncertainty-report/"/>
+    <id>tag:weekly-report,2026:event-dfdfa7d8</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;NPCI Likely To Defer UPI Market Cap Deadline Amid MDR Uncertainty: Report&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;据报道，印度支付机构NPCI因MDR费率不确定，可能推迟UPI市场份额上限的截止期限&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;印度UPI市场份额监管节奏生变，第三方支付App的份额合规压力暂缓，支付网关与UPI生态服务商的合规策略需重新评估&lt;/p&gt;&lt;p&gt;标签：警示信号 | 类型：strategy | 地区：亚太 | 来源：Inc42&lt;/p&gt;</summary>
   </entry>
   <entry>
-    <title>小鹏目标2027年领跑人形机器人销售并收AI费</title>
-    <link href="https://www.techinasia.com/xpeng-aims-lead-humanoid-robot-sales-2027-plans-ai-fees"/>
-    <id>tag:weekly-report,2026:event-ab4b152d</id>
-    <published>2026-11-30T00:00:00Z</published>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Xpeng aims to lead humanoid robot sales in 2027, plans AI fees&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;小鹏汽车计划2027年成为人形机器人销量领先者，并计划对AI能力收取费用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;中国车企跨界人形机器人并探索AI订阅收费，为传感器、伺服部件供应商和AI软件生态带来增量需求&lt;/p&gt;&lt;p&gt;标签：合作机会 | 类型：strategy | 地区：亚太 | 来源：Tech in Asia&lt;/p&gt;</summary>
+    <title>马来西亚大型企业TMS选型指南发布</title>
+    <link href="https://e27.co/transport-management-system-large-enterprises-malaysia-20261201/"/>
+    <id>tag:weekly-report,2026:event-8999bc83</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Choosing a Future-Ready Transport Management System for Large Enterprises in Malaysia&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;文章面向马来西亚大型企业，提供未来就绪型运输管理系统（TMS）的选型指南&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;东南亚物流数字化采购需求上升，TMS选型内容反映马来西亚企业软件采购窗口&lt;/p&gt;&lt;p&gt;标签：背景补充 | 类型：other | 地区：亚太 | 来源：e27 东南亚科技产业分析&lt;/p&gt;</summary>
   </entry>
   <entry>
-    <title>e27盘点2026年度32位贡献者观点</title>
-    <link href="https://e27.co/top-contributors-of-2026-32-voices-on-why-judgement-still-matters-in-the-age-of-ai-20261130/"/>
-    <id>tag:weekly-report,2026:event-799d6005</id>
-    <published>2026-11-30T00:00:00Z</published>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Top contributors of 2026: 32 voices on why judgement still matters in the age of AI&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;e27发布2026年度贡献者盘点，32位作者撰文讨论AI时代人类判断力的价值&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;东南亚科技媒体年度内容盘点，反映区域AI讨论焦点从技术转向治理与判断力&lt;/p&gt;&lt;p&gt;标签：背景补充 | 类型：other | 地区：东南亚 | 来源：e27 东南亚科技产业分析&lt;/p&gt;</summary>
+    <title>评论：Saylor持续买入下比特币与MSCI关系</title>
+    <link href="https://e27.co/does-bitcoin-really-need-msci-if-saylor-keeps-buying-20261201/"/>
+    <id>tag:weekly-report,2026:event-d141e11a</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Does Bitcoin really need MSCI if Saylor keeps buying?&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;文章讨论在Saylor持续买入比特币的背景下，比特币是否仍需要MSCI指数纳入&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;加密资产指数化与机构资金配置议题，影响东南亚加密交易平台与资管产品设计&lt;/p&gt;&lt;p&gt;标签：背景补充 | 类型：other | 地区：东南亚 | 来源：e27 东南亚科技产业分析&lt;/p&gt;</summary>
   </entry>
   <entry>
-    <title>全球AI视野 Top5 · 2026-11-30</title>
+    <title>东南亚企业AI采用率升至40%</title>
+    <link href="https://www.techinasia.com/news/southeast-asian-businesses-ai-adoption-rises-40-aws"/>
+    <id>tag:weekly-report,2026:event-8e88bb75</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Southeast Asian businesses’ AI adoption rises to 40%: AWS&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;AWS发布数据显示东南亚企业AI采用率升至40%&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;东南亚企业AI渗透率快速提升，云厂商数据背书下AI基础设施采购与本地化部署需求扩大，AWS生态伙伴与区域云服务商受益&lt;/p&gt;&lt;p&gt;标签：背景补充 | 类型：industry_report | 地区：亚太 | 来源：Tech in Asia&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>AWS发布Project C2代码缺陷检测工具</title>
+    <link href="https://www.techinasia.com/news/aws-unveils-project-c2-catch-code-bugs-ai-models"/>
+    <id>tag:weekly-report,2026:event-d0bf0a87</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;AWS unveils Project C2 to catch code bugs AI models miss&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;AWS推出Project C2工具，用于捕捉AI模型遗漏的代码缺陷&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;AWS在AI代码质量工具链上加码，补位AI生成代码的可靠性缺口，代码审计与DevSecOps工具集成商可对接AWS生态&lt;/p&gt;&lt;p&gt;标签：合作机会 | 类型：strategy | 地区：亚太 | 来源：Tech in Asia&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>观点：小企业或成AI利润最大受益者</title>
+    <link href="https://e27.co/the-littlest-companies-could-have-the-biggest-ai-profits-20261129/"/>
+    <id>tag:weekly-report,2026:event-6650644c</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;The littlest companies could have the biggest AI profits&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;文章观点认为小型企业可能在AI应用上获得最高利润回报&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;东南亚中小企业AI应用盈利议题，指向轻量AI工具与SaaS渠道的分发机会&lt;/p&gt;&lt;p&gt;标签：背景补充 | 类型：other | 地区：东南亚 | 来源：e27 东南亚科技产业分析&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>Shopify在本周新增3个工程与平台相关职位</title>
+    <link href="https://www.shopify.com/careers/engineering-manager-ml-optimization_e2ebc967-ea93-47a6-9b5a-948bb9e0e0b6"/>
+    <id>tag:weekly-report,2026:event-6a6d3c30</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Shopify集中新增3个工程与平台岗位&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;集中招聘显示Shopify正在加强工程与平台能力建设，形成可核验的组织投入信号&lt;/p&gt;&lt;p&gt;标签：组织变化 | 类型：strategy | 地区：全球 | 公司：Shopify | 来源：Shopify Jobs&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>全球AI视野 Top5 · 2026-12-01</title>
     <link href="https://aihot.virxact.com/hot"/>
-    <id>tag:weekly-report,2026:aihot-12592d9a</id>
-    <published>2026-11-30T00:00:00Z</published>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;全球 AI 视野 · 数据截至 2026-11-30T12:43&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/840b7bfa-805e-41d3-b87e-0ba20fb08d69"&gt;OpenAI反诉苹果窃密并施压供应商&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/0ee9cdd0-473b-419d-a801-618802c7841e"&gt;Epic CEO 批 Claude 误判研究为蒸馏，Anthropic 回应&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/ee73cd5a-f9fb-4e58-8835-c9b40881edfe"&gt;马斯克称谷歌有意扩大租用SpaceX算力&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/04ee4171-a508-4e8c-afaf-ce1cf5492560"&gt;数学家警告AI或威胁RSA加密&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/f7c59047-8182-4d2b-9893-0b5be2f6ec22"&gt;谷歌CEO回应账号误封并宣布扩大SMS验证&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</summary>
+    <id>tag:weekly-report,2026:aihot-3231fa52</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;全球 AI 视野 · 数据截至 2026-12-01T09:09&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/03c0909d-80e6-4593-803c-f10a5af664bd"&gt;Amodei 提 AI 立法五原则，Anthropic 推迟预训练&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/f4ad855d-fcbb-4f2a-ac53-d30005635b8c"&gt;Cursor 更名 Grok Build 并宣布从零重写&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/5fd6c55d-2625-4c34-b193-0d3f9321e118"&gt;AWS 推出 Quick 三款 AI 办公应用&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/7725a22c-7e48-4d81-a01f-683363dd2322"&gt;OpenAI 提出为超级智能设智能上限&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/8c2d62ab-5ea6-49e2-9a3c-010dafdd0523"&gt;Anthropic发布格密码论文，称无现实影响&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</summary>
   </entry>
 </feed>

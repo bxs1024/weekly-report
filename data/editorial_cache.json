@@ -1285,21 +1285,29 @@
       "generated_at": "2026-11-30 08:01"
     },
     "weekly:2026-W49": {
-      "input_hash": "272d628dd6f035da6416ac865c8243d0a60d5d9887a691566ba0cb7066c730ec",
+      "input_hash": "e4cedd630c32b74c762909138c8232f38af7b8f75f02d631d3c32bd1434b7e91",
       "editorial": {
-        "editorial_title": "亚洲科技出海转向生态合作与AI走廊",
-        "mainline": "韩国IT服务商将营销自动化工具嵌入Naver生态，Grab联合政府机构培训中小企业AI，显示亚洲科技出海正从单点扩张转向本地生态绑定。同时，CEE-阿联酋AI走廊首份报告发布，为跨境算力采购与合作提供系统化地图。",
+        "editorial_title": "工业AI下沉端侧，支付合规现松动",
+        "mainline": "欧洲工业AI融资转向微控制器端物理仿真，嵌入式智能需求从云端下沉至设备端；同时印度UPI市场份额上限或推迟，第三方支付App合规压力暂缓，支付网关与生态服务商需重估策略。两端变化指向同一判断：基础设施与合规红利正在向更贴近交易与设备的环节转移。",
         "themes": {
-          "expansion": "CJ OliveNetworks扩大Braze在Naver服务部署，Grab联合SUTD与IMDA推出中小企业AI培训，显示平台与政府正成为出海落地关键节点。同期东南亚非新加坡种子轮融资较2022年降88%，倒逼企业转向生态合作而非独立扩张。",
-          "ai_infra": "The Recursive发布CEE-阿联酋AI走廊首份报告，系统梳理中东欧与海湾合作通道。小鹏目标2027年领跑人形机器人销售并收AI费，Prosus、Khazanah支持新加坡VC筹建1亿美元AI基金，显示亚洲资本正沿此走廊布局算力与AI应用。"
+          "ai_infra": "Newtwen将物理仿真模型塞进MCU并获融资，Ixana同步推进AI可穿戴芯片，AWS则用代码缺陷检测工具补开发链路。算力从云向端侧迁移，嵌入式芯片与工业软件的合作窗口正在打开。",
+          "expansion": "Kakao合作让江原道小微商户销售增两倍，CJ OliveNetworks扩大Braze在Naver部署，Grab联合SUTD与IMDA推中小企业AI培训。平台生态正把地方商户数字化做成可复制的合作模板。",
+          "payments": "Ambak拿A轮扩五城，印度房贷分销数字化加速；Tamatem与Xsolla补中亚支付通道。Shopify允许第三方支付并行启用自有支付，叠加美信用卡利率上限动议，支付渠道合作与合规边界同步收紧。",
+          "compliance": "NPCI或推迟UPI市场份额上限期限，第三方支付App的份额合规压力暂缓；Meta放宽帖子标记了结EC投诉，LinkedIn收紧个人数据访问，尼日利亚核验系统标记175万假设备。监管节奏分化，支付网关需重估合规策略。",
+          "developer": "Databricks Ventures投资Empirical Security补齐安全湖仓能力，济州半导体注资河内存储芯片后端，FlyerFT拿融资扩财富管理AI平台。数据平台厂商正用战投把安全与芯片后端纳入生态版图。",
+          "operations": "Rocket.new因虚增收入崩盘，东南亚AI初创营收质量风险暴露，尽调需强化收入真实性核查；Shopify同期新增工程与平台岗位，组织投入仍在向平台能力倾斜。"
         },
         "theme_titles": {
-          "expansion": "韩企嵌入Naver生态，东南亚融资骤降倒逼合作",
-          "ai_infra": "CEE-阿联酋AI走廊首份报告发布，亚洲资本跟进"
+          "ai_infra": "工业AI物理仿真下沉至微控制器端",
+          "expansion": "韩平台赋能地方商户，东南亚复制AI培训",
+          "payments": "印度房贷分销扩张，Shopify支付策略生变",
+          "compliance": "UPI份额上限或推迟，支付合规压力暂缓",
+          "developer": "Databricks战投补安全湖仓，存储芯片后端吸金",
+          "operations": "东南亚AI收入造假警示，Shopify扩工程岗"
         }
       },
       "channel": "DeepSeek",
-      "generated_at": "2026-11-30 17:31"
+      "generated_at": "2026-12-01 16:37"
     }
   }
 }
