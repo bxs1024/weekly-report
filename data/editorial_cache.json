@@ -1285,29 +1285,29 @@
       "generated_at": "2026-11-30 08:01"
     },
     "weekly:2026-W49": {
-      "input_hash": "50c56af2f554662f7097c7f895d425c7f8cf6379e2b7b4f1136f8c1c12892f98",
+      "input_hash": "992c9c407bd78907b810c2b208ea7700da6d6e9933a3fc74381b38be0c2e214d",
       "editorial": {
-        "editorial_title": "AI工具链下沉与区域支付合规收紧",
-        "mainline": "腾讯开放3D生成模型，AI资产生产工具向游戏电商场景渗透；同时Jumia在埃及推分期、Verto获马耳他牌照，非洲与欧洲支付本地化加速，但英国监管要求卡组织披露财报、欧盟AI禁令生效，合规成本正成为出海BD的硬约束。",
+        "editorial_title": "中东出行战局升温，AI合规与支付本地化并进",
+        "mainline": "韩国出行平台在中东正面交锋，沙特导航与停车场景成为新入口；同时欧盟AI禁令生效、英国收紧卡组织财报要求，合规成本正从边缘议题变为出海准入变量。",
         "themes": {
-          "ai_infra": "腾讯发布Hy3D 3.6模型，将3D资产生成能力开放给游戏与电商场景；Seon扩展AI代理检测工具，Thales Alenia与Cisco合作把计算推向轨道。工具链与检测层同步扩张，出海企业可借力降低3D内容生产成本，但需同步部署AI代理风控。",
-          "expansion": "Kakao与江原道小微企业合作推动销售增200%，验证平台赋能地方商户的复制路径；乐天移动将海外免费数据升至10GB，CJ OliveNetworks扩大Braze在Naver部署。韩国平台生态正把本地生活与电商能力打包输出，出海BD可关注地方商户数字化合作切口。",
-          "payments": "Jumia联手mylo在埃及上线分期付款，非洲电商支付方式走向多元化；Verto获马耳他支付牌照，Ambak融资扩张五城。英国监管要求Visa和Mastercard提交详细财报，卡组织成本透明度上升，本地收单与分期合作窗口正在打开。",
-          "compliance": "Extension AI加入Kakao与Toss漏洞赏金计划，AI安全测试正嵌入韩国头部平台与金融体系；欧盟AI脱衣应用禁令生效并设最高3500万欧元罚款。NPCI或推迟UPI市场份额上限，印度支付合规节奏出现松动，企业级AI安全评估需求同步上升。",
-          "developer": "新加坡整合创业扶持入口但未新增资金，申请路径简化而资源总量不变；Databricks Ventures投资Empirical Security，济州半导体以1950万美元投资河内存储芯片后端。马来西亚避开美国最重关税但仍受质询，亚太初创与半导体布局在合规与资金间重新排序。",
-          "operations": "Rocket.new因虚增收入崩盘，东南亚AI初创收入质量风险暴露，尽调需强化营收真实性核查；Grab新增5个工程与平台职位，Shopify新增3个同类岗位。AI赛道估值承压之际，头部平台仍在补强工程能力，组织扩张与收入质量分化并行。"
+          "ai_infra": "腾讯发布Hy3D 3.6降低3D资产生产门槛，游戏与电商工具链合作窗口打开；Thales Alenia与Cisco将计算推向轨道，Seon扩展AI代理检测，基础设施竞争从地面延伸至太空与风控层。",
+          "expansion": "Kakao Mobility在沙特上线停车地图应用，直接对标Naver，韩国两大平台在中东出行导航赛道短兵相接；OpenAI接入Salesforce工作流，平台合作正从工具集成转向业务流程嵌入。",
+          "payments": "Jumia联手mylo在埃及上线分期付款，非洲电商支付方式向本地化信贷倾斜；Verto获马耳他牌照、Ambak融资扩五城，而英国要求Visa和Mastercard提交详细财报，欧洲卡组织监管压力外溢。",
+          "compliance": "Extension AI加入Kakao与Toss漏洞赏金计划，AI安全测试正嵌入韩国头部平台与金融体系；欧盟AI脱衣应用禁令以最高3500万欧元罚款落地，亚马逊下架未获批AI玩具，合规审查从内容层压向硬件与平台。",
+          "developer": "新加坡整合创业扶持入口但未新增资金，申请路径简化而资源总量不变，分配优先级成为关键；济州半导体1950万美元投资河内存储芯片后端，Databricks Ventures押注安全初创，东南亚制造与资本流向同步调整。",
+          "operations": "Rocket.new因虚增收入崩盘，东南亚AI初创营收质量风险暴露，投资尽调需强化真实性核查；Grab与Shopify同期新增工程与平台岗位，头部平台仍在扩编，与暴雷事件形成冷热分化。"
         },
         "theme_titles": {
-          "ai_infra": "腾讯开放3D生成模型，轨道计算与AI检测同步扩围",
-          "expansion": "Kakao地方小微销售增200%，乐天海外数据升至10GB",
-          "payments": "Jumia埃及推分期，Verto获马耳他牌照",
-          "compliance": "欧盟AI脱衣禁令生效，韩平台接入漏洞赏金",
-          "developer": "新加坡创业扶持改单一入口，济州半导体投河内后端",
-          "operations": "Rocket.new虚增收入崩盘，Grab与Shopify扩招工程岗"
+          "ai_infra": "腾讯开源3D生成模型，轨道计算与AI检测同步扩围",
+          "expansion": "Kakao Mobility沙特推停车地图，与Naver正面争夺中东入口",
+          "payments": "Jumia埃及推分期付款，非洲电商支付本地化提速",
+          "compliance": "欧盟AI脱衣应用禁令生效，韩国平台漏洞赏金接入AI安全商",
+          "developer": "新加坡创业扶持改单一入口不增预算，济州半导体落子河内",
+          "operations": "Rocket.new虚增收入崩盘，东南亚AI投资尽调收紧"
         }
       },
       "channel": "DeepSeek",
-      "generated_at": "2026-12-02 23:11"
+      "generated_at": "2026-12-03 06:29"
     }
   }
 }
