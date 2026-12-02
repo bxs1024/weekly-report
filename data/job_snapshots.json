@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T23:01:08.375809+08:00",
+  "generated_at": "2026-12-03T06:21:35.794455+08:00",
   "entities": {
     "grab": {
       "entity": "Grab",
-      "observed_at": "2026-12-02T23:01:08.375809+08:00",
+      "observed_at": "2026-12-03T06:21:35.794455+08:00",
       "jobs": [
         {
           "id": "744000164777169",
@@ -153,7 +153,7 @@
     },
     "stripe": {
       "entity": "Stripe",
-      "observed_at": "2026-12-02T23:01:08.375809+08:00",
+      "observed_at": "2026-12-03T06:21:35.794455+08:00",
       "jobs": [
         {
           "id": "8144196",
@@ -205,7 +205,7 @@
     },
     "shopify": {
       "entity": "Shopify",
-      "observed_at": "2026-12-02T23:01:08.375809+08:00",
+      "observed_at": "2026-12-03T06:21:35.794455+08:00",
       "jobs": [
         {
           "id": "62d779d3-51c8-4b0a-ab2e-1a440276bb37",
@@ -231,6 +231,14 @@
           "url": "https://www.shopify.com/careers/applied-ml-engineering-genai-ai-agent_ea6c6b0b-a935-40b8-96ea-f61e882901d9",
           "function_tags": [
             "ai",
+            "engineering"
+          ]
+        },
+        {
+          "id": "7ebb28da-0f4a-40ae-b41f-f5de60f3ca2a",
+          "title": "CAN Software Engineering Internships Summer 2027 Remote - Americas",
+          "url": "https://www.shopify.com/careers/can-software-engineering-internships-summer-2027_7ebb28da-0f4a-40ae-b41f-f5de60f3ca2a",
+          "function_tags": [
             "engineering"
           ]
         },
@@ -402,15 +410,6 @@
           "id": "f84cfe1e-3f98-4394-be55-24f042a660c7",
           "title": "Senior Privacy Compliance Engineer Remote - Americas",
           "url": "https://www.shopify.com/careers/senior-privacy-compliance-engineer_f84cfe1e-3f98-4394-be55-24f042a660c7",
-          "function_tags": [
-            "engineering",
-            "compliance"
-          ]
-        },
-        {
-          "id": "386f306c-05fb-4232-85c1-a4bbf5a20997",
-          "title": "Senior Security Compliance Engineer Remote - Americas",
-          "url": "https://www.shopify.com/careers/senior-security-compliance-engineer_386f306c-05fb-4232-85c1-a4bbf5a20997",
           "function_tags": [
             "engineering",
             "compliance"
