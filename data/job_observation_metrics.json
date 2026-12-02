@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-02T00:59:03.353467+08:00",
+  "observed_at": "2026-12-02T23:01:08.375809+08:00",
   "source_count": 3,
   "raw_count": 50,
   "source_stats": {
@@ -8,17 +8,19 @@
       "region": "亚太",
       "status": "ok",
       "fetch_status": "success",
-      "count": 4,
+      "count": 10,
       "inventory_count": 19,
-      "signal_count": 0,
-      "added_count": 2,
-      "removed_count": 2,
+      "signal_count": 1,
+      "added_count": 5,
+      "removed_count": 5,
       "clusters": {
-        "compliance": 1,
-        "engineering": 1
+        "engineering": 2,
+        "sales": 1
       },
       "removed_clusters": {
-        "engineering": 1
+        "compliance": 1,
+        "engineering": 3,
+        "sales": 1
       }
     },
     "Stripe Jobs": {
@@ -48,6 +50,99 @@
       "removed_clusters": {}
     }
   },
-  "candidate_signals": [],
-  "promoted_count": 0
+  "candidate_signals": [
+    {
+      "candidate_id": "jobs-12c15d461cc7b8bb",
+      "entity_id": "grab",
+      "entity": "Grab",
+      "region": "亚太",
+      "sector": "mobility_payment",
+      "source_type": "jobs_snapshot",
+      "signal_type": "function_buildout",
+      "cluster": "engineering",
+      "window": "2026-W49",
+      "window_start": "2026-12-02",
+      "window_end": "2026-12-02",
+      "detected_at": "2026-12-02T23:01:08.375809+08:00",
+      "baseline_count": 19,
+      "current_count": 19,
+      "added_count": 5,
+      "removed_count": 5,
+      "clusters": {
+        "engineering": 2,
+        "sales": 1
+      },
+      "removed_clusters": {
+        "compliance": 1,
+        "engineering": 3,
+        "sales": 1
+      },
+      "evidence_refs": [
+        {
+          "job_id": "744000164777169",
+          "title": "Process Governance, Manager",
+          "url": "https://www.grab.careers/en/jobs/744000164777169/process-governance-manager/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000164771430",
+          "title": "Senior Software Engineer",
+          "url": "https://www.grab.careers/en/jobs/744000164771430/senior-software-engineer/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000164769759",
+          "title": "Associate, Business Development",
+          "url": "https://www.grab.careers/en/jobs/744000164769759/associate-business-development/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000164738789",
+          "title": "Lead Software Engineer, Backend",
+          "url": "https://www.grab.careers/en/jobs/744000164738789/lead-software-engineer-backend/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000164721489",
+          "title": "Lead Data Scientist (Analytics), OmniCommerce",
+          "url": "https://www.grab.careers/en/jobs/744000164721489/lead-data-scientist-analytics-omnicommerce/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000164509489",
+          "title": "Data Analyst - Integrity & Risk",
+          "url": "https://www.grab.careers/en/jobs/744000164509489/data-analyst-integrity-risk/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000164492899",
+          "title": "Senior Software Engineer",
+          "url": "https://www.grab.careers/en/jobs/744000164492899/senior-software-engineer/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000164219239",
+          "title": "Assistant Manager, Sales Enablement",
+          "url": "https://www.grab.careers/en/jobs/744000164219239/assistant-manager-sales-enablement/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000164217009",
+          "title": "Specialist, Enterprise Architecture",
+          "url": "https://www.grab.careers/en/jobs/744000164217009/specialist-enterprise-architecture/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000164164259",
+          "title": "Senior Software Engineer, Mobile (iOS)",
+          "url": "https://www.grab.careers/en/jobs/744000164164259/senior-software-engineer-mobile-ios/",
+          "change": "removed"
+        }
+      ],
+      "status": "qualified",
+      "rejection_reason": "",
+      "promoted_event_id": ""
+    }
+  ],
+  "promoted_count": 1
 }
