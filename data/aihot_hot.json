@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:45:28+08:00",
+  "generated_at": "2026-12-03T22:32:25+08:00",
   "fetched_date": "2026-12-03",
   "source": {
     "name": "AIHOT 热点榜",
@@ -9,113 +9,113 @@
   "items": [
     {
       "rank": 1,
+      "title": "八家科技公司联合支持后量子密码迁移",
+      "list_title": "八家科技公司联合支持后量子密码迁移",
+      "heat": null,
+      "heat_change": "↑ 18 %",
+      "sources": [],
+      "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 与 Oracle 发表联合声明，强烈支持美国政府敦促各组织迁移至 NIST 后量子密码（PQC）标准算法的指引，并呼吁尽快加速迁移。声明称，这些公司正协助各组织与政府在互联网上落实这一变更；声明未给出具体迁移时间表，也未说明各公司分工。\n\n据 Rohan Paul 报道，声明发布于美国安全机构周三发出指导意见之后，背景是一家美国 AI 公司披露了削弱现有部分加密算法的发现；该机构称这些发现暂不构成即时和广泛威胁，但仍敦促加快迁移。Cloudflare CEO Matthew Prince 称，向抗量子密码学过渡一事不容低估，并敦促各方尽快迁移加密系统。\n\nGoogle CEO Sundar Pichai 转发声明并表示乐见行业共同推动这一过渡；其被引内容称 Google 自 2015 年起推动这一转变，并支持 NSA 的指导意见。该转发帖将 SpaceX 也列为联合声明方，与声明原文的八家公司名单不一致。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/9c67dafc-5476-4894-b0bc-1fbff7cf74b8"
+    },
+    {
+      "rank": 2,
       "title": "Amazon 发布首个开源权重模型 Ergo",
       "list_title": "Amazon 发布首个开源权重模型 Ergo",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↓ 13 %",
       "sources": [],
       "summary": "Amazon Frontier Model Research 发布首个自研开源权重模型 Ergo，权重已上架 Hugging Face，可通过 SGLang 和 vLLM 下载后自行部署。该模型为 1.1 万亿总参数、每 token 激活 550 亿参数的 MoE 模型，面向软件开发与自主智能体，支持 100 万 token 上下文；SGLang 与 Miles 团队称发布当天即提供推理和强化学习后训练支持。Hugging Face CEO Clément Delangue 称 Ergo 已登上该平台趋势榜第一。\n\nAmazon 称，在 AWS Bedrock 上使用自研 Trainium3 芯片运行时，Ergo 输出速度超过 400 tokens/秒，turbo 模式可达 2,200 tokens/秒。据 IT之家报道，Amazon 还称其比 Kimi K3.1 Pro 快 50%、成本低约 10%，每百万输入 tokens 收费 1 美元、每百万输出 tokens 收费 3 美元。\n\n据 The Decoder 报道，Ergo 附带转售限制：…",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/0ff167e3-98d9-4102-b8fe-9b56fa172386"
     },
     {
-      "rank": 2,
-      "title": "OpenAI 将 Dots 扩展至全球付费计划",
-      "list_title": "OpenAI 将 Dots 扩展至全球付费计划",
-      "heat": null,
-      "heat_change": "↑ 2354 %",
-      "sources": [],
-      "summary": "OpenAI 于 12 月 2 日宣布，主动式个人助理 Dots 已面向全球 Plus、Pro、Business Standard 和 Business Premium 计划开放，并在 Enterprise 默认开启；覆盖范围包括欧盟、英国、冰岛、挪威、瑞士和列支敦士登，目前正在 ChatGPT 中逐步推出。此前 11 月 20 日，OpenAI 核心产品负责人 Thibault Sottiaux 称，Dots 仅在一小部分 Plus 用户中测试，同时向所有 Business Standard 用户开放。\n\nOpenAI 在安全与系统卡中称，Dots 底层由 GPT-6.2 Sol 驱动，该模型在生物和化学领域的能力被定为 High 级别。OpenAI 称，Enterprise 团队可在 2027 年 1 月 13 日前免费试用 Dots，从 1 月 14 日起开始计费；Wallet 功能面向美国 Plus 和 Pro 用户提供。TechCrunch 报道称，通过短信与 Dots 交互的能力仍仅限美国、加拿大和墨西哥的部分 Pro 用户。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/9ba36bba-3cd1-40c9-b311-35e022a99425"
-    },
-    {
       "rank": 3,
-      "title": "Anthropic格密码论文引多方回应：现有加密仍安全",
-      "list_title": "Anthropic格密码论文引多方回应：现有加密仍安全",
+      "title": "OpenAI 撤回断供，GPT 6 系列继续供应 Grok Build",
+      "list_title": "OpenAI 撤回断供，GPT 6 系列继续供应 Grok Build",
       "heat": null,
-      "heat_change": "↓ 17 %",
+      "heat_change": "",
       "sources": [],
-      "summary": "Anthropic 发布四篇格密码理论论文，提出一种量子算法，理论上能比已有方法更快求解 ML-KEM 和 ML-DSA 背后的数学问题。Anthropic 称，该算法只对远大于现实使用的超大密钥成立；对真实密钥长度，它仍显著慢于现有方法，对当今安全系统没有现实影响。\n\n由 21 名密码学家组成的密码学事件审查小组（CIRG）评估认为，该攻击远未达到破解 NIST 后量子标准的程度，ML-KEM 和 ML-DSA 仍然安全；若用于现实参数，所需计算量远超已知攻击，且须依赖极大规模量子计算机。Cloudflare 也发文称，该研究纯属理论，不影响已部署的后量子密码系统。IBM 密码学团队称，该攻击成本随 ring degree 增长明显放缓，属理论密码分析的重要进展。\n\n《华尔街日报》报道称，Claude 似乎仅靠提示词就找到了这一算法，并称若结果成立，正在铺开的紧凑型抗量子加密可能需换用更大密钥的版本；该报道同时指出，攻击需要大型量子计算机且常数过大，目前不构成威胁。a16z 研究合伙人 Justin Thaler 则分析了该算法对格基证明系统的…",
+      "summary": "OpenAI 与 SpaceX 达成新协议，撤回此前切断 Grok Build（前身为 Cursor）访问其模型的决定。OpenAI 称，包括 Astra（GPT-6 Astra，11 月 30 日发布）在内的 OpenAI 模型将继续在 Grok Build 中可用，并将把 Astra 模型开放给更多开发者和企业。\n\nGrok Build 方面称，整个 GPT 6 系列（Astra、Sol 6.2）现已在该平台可用，平台支持多种第三方模型供用户选择。\n\n据 Rohan Paul 转述，新协议收紧了 OpenAI 模型及其输出内容的使用限制。目前披露的信息未说明可用地区、是否收费或调用额度等条件。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/8c2d62ab-5ea6-49e2-9a3c-010dafdd0523"
+      "story_url": "https://aihot.virxact.com/story/3f6ff8b8-072c-4dcc-a5f1-8778696713d8"
     },
     {
       "rank": 4,
-      "title": "英伟达联合SpaceX发布太空AI计算平台Kyber Galaxy",
-      "list_title": "英伟达联合SpaceX发布太空AI计算平台Kyber Galaxy",
-      "heat": null,
-      "heat_change": "↓ 16 %",
-      "sources": [],
-      "summary": "英伟达在GTC华盛顿特区发布NVIDIA Space Computing平台，核心是与SpaceX联合设计的Kyber Galaxy轨道数据中心系统，基于Vera Rubin NVL72，通过NVLink连接72块Rubin GPU和36颗Vera CPU，功耗约220kW。英伟达称，该系统把地面服务器的算力密度压缩到约三分之一体积，采用无线缆、抗辐射设计，并通过散热器向太空真空散热。\n\n搭载该系统的轨道数据中心将集成至SpaceX卫星，依靠太阳能供电、部署在近地轨道，具备单粒子翻转恢复能力。英伟达称，Kyber Galaxy预计2027年向客户开放，双方计划2027年通过SpaceX火箭发射。SpaceX称，最具经济吸引力的算力部署地点将是太空。\n\nThe Decoder称，其中许多功能仍在开发中，发布时未给出确定的交付承诺；上述性能与发射安排尚未见实际在轨验证。后续报道对CPU数量有不同说法：Rohan Paul称系统装32颗Vera CPU，与前述36颗不一致。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/f97b9a06-2447-4438-9704-de9f48e34000"
-    },
-    {
-      "rank": 5,
       "title": "Google发布Gemini 4 Live与实时翻译模型",
       "list_title": "Google发布Gemini 4 Live与实时翻译模型",
       "heat": null,
-      "heat_change": "↑ 813 %",
+      "heat_change": "↓ 12 %",
       "sources": [],
-      "summary": "Google发布Gemini 4 Live和Gemini 4 Live Translate两款实时音频模型，已在Google AI Studio和Gemini API上线。Gemini 4 Live把快速默认对话与可选的后台深度思考放在同一端点，并新增主动视频能力，可观看摄像头或屏幕、只在有帮助时开口。Sundar Pichai称其首音频时间比Gemini 3.8 Live快3倍以上（0.39秒）；Artificial Analysis实测High思考级别在Tau Voice 2.0客服语音智能体评测得79.6%，高于Gemini 3.8 Live Extended Thinking的65.1%。Translate支持70多种语言，启动等待时间缩短约一半。\n\n语音方面，Gemini 4 Live默认保留即时声音复刻，并可通过speechConfig选用超过2000种预设音色；通过Voices API创建的语音不受支持。自定义声音复刻仅面向Gemini API的Tier 3项目，且不支持设计音色。Token定价与Gemini 3.8 Live一致，…",
+      "summary": "Google发布Gemini 4 Live和Gemini 4 Live Translate两款实时音频模型，已在Google AI Studio和Gemini API上线。Gemini 4 Live把快速默认对话与可选的后台深度思考放在同一端点，并新增主动视频能力，可观看摄像头或屏幕、只在有帮助时开口。Sundar Pichai称其首音频时间比Gemini 3.8 Live快3倍以上（0.39秒）；Artificial Analysis实测High思考级别在Tau Voice 2.0客服语音智能体评测得79.6%，高于Gemini 3.8 Live Extended Thinking的65.1%，但该机构称其排名第四。Translate支持70多种语言，启动等待时间缩短约一半。\n\n语音方面，Gemini 4 Live默认保留即时声音复刻，并可通过speechConfig选用超过2000种预设音色；通过Voices API创建的语音不受支持。自定义声音复刻仅面向Gemini API的Tier 3项目，且不支持设计音色。Token定价与Gemini …",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/0debe83c-baba-4dcd-99f7-dff16f586384"
     },
     {
+      "rank": 5,
+      "title": "OpenAI 将 Dots 扩展至全球付费计划",
+      "list_title": "OpenAI 将 Dots 扩展至全球付费计划",
+      "heat": null,
+      "heat_change": "↓ 15 %",
+      "sources": [],
+      "summary": "OpenAI 宣布将主动式个人助理 Dots 纳入全球 ChatGPT Plus、Pro、Business 和 Enterprise 计划，并覆盖欧盟、英国、冰岛、挪威、瑞士和列支敦士登，正在 ChatGPT 中逐步推出。此前该功能仅限每月 100 美元的 Pro、Business Premium 和 Enterprise 用户，11 月起先向少量 Plus 用户测试，并向所有 Business Standard 用户开放。\n\n配套能力有地域和套餐限制：ChatGPT Wallet 仅面向美国的 Plus 和 Pro 用户，用于授权 Dots 代为购买；Enterprise 团队可免费试用至 2027 年 1 月 13 日，1 月 14 日起计费。\n\n据 TechCrunch 报道，文字短信方式使用 Dots 仍仅限美国、加拿大和墨西哥的部分 Pro 用户。另有报道称 Dots 由 GPT-6.2 Sol 驱动，OpenAI 将该模型在生物和化学领域的能力定为 High 级别。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/9ba36bba-3cd1-40c9-b311-35e022a99425"
+    },
+    {
       "rank": 6,
-      "title": "Google DeepMind 开源细胞响应预测模型 CellGemma",
-      "list_title": "Google DeepMind 开源细胞响应预测模型 CellGemma",
-      "heat": null,
-      "heat_change": "",
-      "sources": [],
-      "summary": "Google DeepMind 发布开源基础模型 CellGemma，用于预测人类细胞对候选治疗的响应，以 Apache 2.0 许可开放权重，可在 Hugging Face、Google Colab 和 Google AI Studio 获取。据 Google 介绍，模型基于 Gemma 4 E4B 架构，训练数据超过 5.64 亿个细胞状态，覆盖小分子药物、细胞因子、CRISPR 基因扰动和真实治疗四类干预，可在单张工作站 GPU 上本地运行虚拟筛选；MarkTechPost 称完整 bf16 精度约需 18 GB 显存。\n\nGoogle 称，模型规模为上一代模型的 1/6，却比简单统计平均值多捕捉近 50% 的真实生物信号。研究人员与学术伙伴用它运行了超过 100 万次虚拟模拟，覆盖近 2 万个基因和 1.5 万种药物，筛选能让肿瘤细胞表面标志物对免疫系统可见的候选药物；实验室中用候选药物预处理耐药甲状腺癌细胞后，工程化免疫细胞在 48 小时内将其清除。上述性能与实验结果均为发布方说法，尚未见独立验证。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/e5f57401-b8fe-4ac8-8f86-e1fb1251a765"
-    },
-    {
-      "rank": 7,
-      "title": "Cursor 更名 Grok Build 并宣布从零重写",
-      "list_title": "Cursor 更名 Grok Build 并宣布从零重写",
-      "heat": null,
-      "heat_change": "↓ 20 %",
-      "sources": [],
-      "summary": "SpaceXSI 宣布将 Cursor 更名为 Grok Build，并称已从零重写，速度提升 3–10 倍、内存占用更低。官方称两个品牌统一为 Grok Build 名称，但保留 Cursor 标志；Cursor 桌面应用现为 Grok Build Desktop，终端中由 Grok Build TUI 运行新的 harness，IDE、云端 agents 和第三方模型照常工作。\n\nMatt Palmer 称工具理念不变，Grok Build 并非只能使用 Grok 模型，用户仍可自选模型。Grok Bot 工程负责人 Lauren Tan 称，重写复用了 Grok Bot 的客户端框架 dune，概念验证由 @paulr_co 用 Projects 中的 agent 集群独自完成，从启动到功能完全对等约 6 周，其余团队随后通过多人 Projects 协作打磨。\n\n据 The Decoder 报道，SpaceXSI 今年 8 月完成对 Cursor 的收购后，将 Cursor 与旗下 AI 编码产品合并到 Grok 品牌下；使用 Cursor…",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/f4ad855d-fcbb-4f2a-ac53-d30005635b8c"
-    },
-    {
-      "rank": 8,
       "title": "黄仁勋复任英伟达CEO，将出席两院听证会",
       "list_title": "黄仁勋复任英伟达CEO，将出席两院听证会",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↑ 19 %",
       "sources": [],
       "summary": "黄仁勋因个人事务辞任英伟达CEO后不到两周复任，并定于12月3日出席美国参议院银行委员会听证会。该委员会主管AI芯片等敏感技术的出口管制政策。复任前，他已同意于12月1日出席美国众议院外交事务委员会及情报委员会相关听证会。\n\n据Bloomberg报道，黄仁勋在宣誓后承认部分英伟达AI芯片被转运至中国，此前的否认立场出现转变。众议院外交事务委员会民主党首席成员Gregory Meeks透露，该承认是在一场超过11小时的闭门问询中作出的。\n\n有分析认为，黄仁勋复职后，美国国会审查与出口管制收紧将成为后续关注主线：12月起共和党国会将举行闭门访谈、法务问询与参议院银行委员会公开听证，明年1月新国会宣誓后由民主党接手审查。出口管制方面，美国商务部已将Megaspeed及关联7个实体列入实体清单，管制逻辑从单一算力门槛转向全链路封堵。该分析还预计FY27 NDAA纳入芯片条款概率为55%。",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/e111ede8-ce2f-4f96-b649-2c280406507e"
     },
     {
+      "rank": 7,
+      "title": "Anthropic格密码论文引多方回应：现有加密仍安全",
+      "list_title": "Anthropic格密码论文引多方回应：现有加密仍安全",
+      "heat": null,
+      "heat_change": "↓ 22 %",
+      "sources": [],
+      "summary": "Anthropic 发布四篇格密码理论论文，提出一种量子算法，理论上能以渐近更快的速度求解 ML-KEM 和 ML-DSA 背后的数学问题。但该算法仅适用于远超现实使用的超大密钥；对现实密钥长度，它仍显著慢于已有方法。Anthropic 称结果对当今安全系统没有实际影响。\n\n由 21 名密码学家组成的密码学事件审查小组（CIRG）评估后认定，该攻击远未达到破解 NIST 后量子标准的程度，ML-KEM 和 ML-DSA 仍然安全；若用于现实参数，所需计算量远超以往已知攻击，且依赖规模极其庞大的量子计算机。Cloudflare 和 IBM 也分别回应称，现有部署不受影响，该研究属于理论密码分析进展。\n\n此前有报道称，Claude 仅靠提示词就找到了相关算法，并称这可能迫使抗量子加密换用更大密钥；后续报道澄清，Anthropic 并未发布由 Claude 模型发现的针对 ML-KEM 和 ML-DSA 的攻击，论文也未给出攻破现有密码体系的实用方法。该攻击目前不构成威胁，因为它需要大型量子计算机，且常数过大、无法实用。NSA 随后建议国家安全系统运营…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/8c2d62ab-5ea6-49e2-9a3c-010dafdd0523"
+    },
+    {
+      "rank": 8,
+      "title": "英伟达联合SpaceX发布太空AI计算平台Kyber Galaxy",
+      "list_title": "英伟达联合SpaceX发布太空AI计算平台Kyber Galaxy",
+      "heat": null,
+      "heat_change": "↓ 29 %",
+      "sources": [],
+      "summary": "英伟达在GTC华盛顿特区发布NVIDIA Space Computing平台，核心是与SpaceX联合设计的Kyber Galaxy轨道数据中心系统，基于Vera Rubin NVL72，通过NVLink连接72块Rubin GPU和36颗Vera CPU，功耗约220kW。英伟达称，该系统把地面服务器的算力密度压缩到约三分之一体积，采用无线缆、抗辐射设计，并通过散热器向太空真空散热。\n\n搭载该系统的轨道数据中心将集成至SpaceX卫星，依靠太阳能供电、部署在近地轨道，具备单粒子翻转恢复能力。英伟达称，Kyber Galaxy预计2027年向客户开放，双方计划2027年通过SpaceX火箭发射。SpaceX称，最具经济吸引力的算力部署地点将是太空。\n\nThe Decoder称，其中许多功能仍在开发中，发布时未给出确定的交付承诺；上述性能与发射安排尚未见实际在轨验证。后续报道对CPU数量有不同说法：Rohan Paul称系统装32颗Vera CPU，与前述36颗不一致。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/f97b9a06-2447-4438-9704-de9f48e34000"
+    },
+    {
       "rank": 9,
-      "title": "Meta Muse Charm 定价 299 美元并在美国开售",
-      "list_title": "Meta Muse Charm 定价 299 美元并在美国开售",
+      "title": "Meta Muse Charm 售价 299 美元，美国限量开售",
+      "list_title": "Meta Muse Charm 售价 299 美元，美国限量开售",
       "heat": null,
       "heat_change": "",
       "sources": [],
-      "summary": "Meta 已公布 Muse Charm 售价 299 美元并开放订购，12 月 1 日起在美国销售，12 月 3 日起进入 Meta 自有门店，用户也可在 Muse 应用中向 AI 助手下单。此前 The Information 报道称定价 300 美元，Meta 发言人对 TechCrunch 未否认；最终公布价格比该报道低 1 美元。\n\n设备大小接近秒表，需与 iPhone 或 Android 手机配对，内置 12 个月 Verizon 5G 服务，续航最长 24 小时，配备前后摄像头，具备 IP54 防溅防尘能力。用户可随身携带 Muse AI 智能体的人格化实体，通过语音进行对话、提问和下达指令。Meta 称 Muse 应用累计下载数百万，月活超过 1000 万。\n\n据 The Decoder 报道，销售目前仅限美国，欧盟暂不可用；Bloomberg 称重度用户需付费订阅。",
+      "summary": "Meta 正式公布随身 AI 设备 Muse Charm 售价 299 美元，12 月 1 日起在美国开售，12 月 3 日起进入 Meta Lab 门店限量发售，用户也可在 Muse 应用中向 AI 助手下单。此前 The Information 报道称定价 300 美元，Meta 发言人对 TechCrunch 未否认；最终价格比该报道低 1 美元。\n\n设备大小接近秒表，需与 iPhone 或 Android 手机配对，含 12 个月 Verizon 5G 服务，续航最长 24 小时，配备前后摄像头和指纹传感器，具备 IP54 防溅防尘能力。用户可通过语音与 Muse 智能体对话、提问和下达指令。Meta 称 Muse 应用累计下载数百万，月活超过 1000 万。\n\n据 The Decoder 报道，销售目前仅限美国，欧盟暂不可用；Meta 称设备面向 18 岁以上用户，12 个月后需付费套餐，Bloomberg 称重度用户需付费订阅。",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/2463d589-e0e9-4642-b52b-8056a255d3e2"
     },
     {
       "rank": 10,
-      "title": "DeepSeek开源昇腾平台生产级推理代码",
-      "list_title": "DeepSeek开源昇腾平台生产级推理代码",
+      "title": "Google DeepMind 开源细胞响应预测模型 CellGemma",
+      "list_title": "Google DeepMind 开源细胞响应预测模型 CellGemma",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↓ 16 %",
       "sources": [],
-      "summary": "DeepSeek 于 12 月 1 日开源 DeepInfer 在华为昇腾平台上的生产级推理代码，对核心算子、通信与内存管理、推理流程与任务调度做了系统性优化。\n\nDeepSeek 称，这套代码已承接 DeepSeek V4.1 Flash 的大规模用户流量，在昇腾上实现全球第一梯队的低延迟和经济性；IT之家报道称，DeepSeek-V4.1-Flash 线上首字时延 P50 为 277ms。",
+      "summary": "Google DeepMind 发布开源基础模型 CellGemma，用于预测人类细胞对候选治疗的响应，以 Apache 2.0 许可开放权重，可在 Hugging Face、Google Colab 和 Google AI Studio 获取。据 Google 介绍，模型基于 Gemma 4 E4B 架构，训练数据超过 5.64 亿个细胞状态，覆盖小分子药物、细胞因子、CRISPR 基因扰动和真实治疗四类干预，可在单张工作站 GPU 上本地运行虚拟筛选；MarkTechPost 称完整 bf16 精度约需 18 GB 显存。\n\nGoogle 称，模型规模为上一代模型的 1/6，却比简单统计平均值多捕捉近 50% 的真实生物信号。研究人员与学术伙伴用它运行了超过 100 万次虚拟模拟，覆盖近 2 万个基因和 1.5 万种药物，筛选能让肿瘤细胞表面标志物对免疫系统可见的候选药物；实验室中用候选药物预处理耐药甲状腺癌细胞后，工程化免疫细胞在 48 小时内将其清除。上述性能与实验结果均为发布方说法，尚未见独立验证。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/ce060ce8-bcba-430b-b64b-ea0bb9cb2991"
+      "story_url": "https://aihot.virxact.com/story/e5f57401-b8fe-4ac8-8f86-e1fb1251a765"
     }
   ]
 }
