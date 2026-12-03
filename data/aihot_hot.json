@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T22:32:25+08:00",
-  "fetched_date": "2026-12-03",
+  "generated_at": "2026-12-04T06:28:54+08:00",
+  "fetched_date": "2026-12-04",
   "source": {
     "name": "AIHOT 热点榜",
     "url": "https://aihot.virxact.com/hot",
@@ -12,29 +12,29 @@
       "title": "八家科技公司联合支持后量子密码迁移",
       "list_title": "八家科技公司联合支持后量子密码迁移",
       "heat": null,
-      "heat_change": "↑ 18 %",
+      "heat_change": "",
       "sources": [],
-      "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 与 Oracle 发表联合声明，强烈支持美国政府敦促各组织迁移至 NIST 后量子密码（PQC）标准算法的指引，并呼吁尽快加速迁移。声明称，这些公司正协助各组织与政府在互联网上落实这一变更；声明未给出具体迁移时间表，也未说明各公司分工。\n\n据 Rohan Paul 报道，声明发布于美国安全机构周三发出指导意见之后，背景是一家美国 AI 公司披露了削弱现有部分加密算法的发现；该机构称这些发现暂不构成即时和广泛威胁，但仍敦促加快迁移。Cloudflare CEO Matthew Prince 称，向抗量子密码学过渡一事不容低估，并敦促各方尽快迁移加密系统。\n\nGoogle CEO Sundar Pichai 转发声明并表示乐见行业共同推动这一过渡；其被引内容称 Google 自 2015 年起推动这一转变，并支持 NSA 的指导意见。该转发帖将 SpaceX 也列为联合声明方，与声明原文的八家公司名单不一致。",
+      "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 与 Oracle 发表联合声明，强烈支持美国政府敦促各组织迁移至 NIST 后量子密码（PQC）标准算法的指引，并呼吁尽快加速迁移。声明称，这些公司正协助各组织与政府在互联网上落实这一变更，但未给出具体时间表或分工。\n\n据 Rohan Paul 报道，声明发布于美国安全机构周三发出指导意见之后，背景是一家美国 AI 公司披露了削弱现有部分加密算法的发现；该机构称这些发现暂不构成即时和广泛威胁，但仍敦促加快迁移。Cloudflare CEO Matthew Prince 称，向抗量子密码学过渡一事不容低估，并敦促各方尽快迁移加密系统。\n\nGoogle CEO Sundar Pichai 转发声明并表示乐见行业共同推动这一过渡；其被引内容称 Google 自 2015 年起推动这一转变，并支持 NSA 的指导意见。该转发帖将 SpaceX 也列为联合声明方，与声明原文的八家公司名单不一致。The Verge 报道，声明发布后比特币跌至约…",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/9c67dafc-5476-4894-b0bc-1fbff7cf74b8"
     },
     {
       "rank": 2,
-      "title": "Amazon 发布首个开源权重模型 Ergo",
-      "list_title": "Amazon 发布首个开源权重模型 Ergo",
+      "title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
+      "list_title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
       "heat": null,
-      "heat_change": "↓ 13 %",
+      "heat_change": "↑ 23 %",
       "sources": [],
-      "summary": "Amazon Frontier Model Research 发布首个自研开源权重模型 Ergo，权重已上架 Hugging Face，可通过 SGLang 和 vLLM 下载后自行部署。该模型为 1.1 万亿总参数、每 token 激活 550 亿参数的 MoE 模型，面向软件开发与自主智能体，支持 100 万 token 上下文；SGLang 与 Miles 团队称发布当天即提供推理和强化学习后训练支持。Hugging Face CEO Clément Delangue 称 Ergo 已登上该平台趋势榜第一。\n\nAmazon 称，在 AWS Bedrock 上使用自研 Trainium3 芯片运行时，Ergo 输出速度超过 400 tokens/秒，turbo 模式可达 2,200 tokens/秒。据 IT之家报道，Amazon 还称其比 Kimi K3.1 Pro 快 50%、成本低约 10%，每百万输入 tokens 收费 1 美元、每百万输出 tokens 收费 3 美元。\n\n据 The Decoder 报道，Ergo 附带转售限制：…",
+      "summary": "黄仁勋因个人事务辞任英伟达CEO后不到两周复任，随后出席美国国会听证。据Bloomberg报道，他在宣誓后承认部分英伟达AI芯片被转运至中国，此前的否认立场出现转变；众议院外交事务委员会民主党首席成员Gregory Meeks称，这一承认是在超过11小时的闭门问询中作出的。\n\n12月3日，参议院银行委员会就AI芯片对华出口等举行听证。黄仁勋称英伟达销售芯片时完全遵守出口管制，但供应链经电脑厂商、数据中心及云服务商多环节流转，难以全程追踪，存在泄漏环节；他称已新设安全与治理高管职位，并要求所有非美国新云客户使用其Fleet Intelligence开源监控程序追踪GPU部署后活动，单靠企业无法阻止走私。参议员McCormick质询如何防止实体清单上的中国企业经新加坡、马来西亚云服务远程获取GPU，黄仁勋称追踪最终用户非常困难，但相信英伟达了解客户的客户。参议员沃伦在开场陈述中指责他为利润损害国家安全、向公众和监管者作出不实陈述、游说削弱出口管制，并提及其与特朗普政府的政治关联及捐款。\n\n有分析认为，国会审查与出口管制收紧将成为后续主线：12月起共和…",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/0ff167e3-98d9-4102-b8fe-9b56fa172386"
+      "story_url": "https://aihot.virxact.com/story/e111ede8-ce2f-4f96-b649-2c280406507e"
     },
     {
       "rank": 3,
       "title": "OpenAI 撤回断供，GPT 6 系列继续供应 Grok Build",
       "list_title": "OpenAI 撤回断供，GPT 6 系列继续供应 Grok Build",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↓ 16 %",
       "sources": [],
       "summary": "OpenAI 与 SpaceX 达成新协议，撤回此前切断 Grok Build（前身为 Cursor）访问其模型的决定。OpenAI 称，包括 Astra（GPT-6 Astra，11 月 30 日发布）在内的 OpenAI 模型将继续在 Grok Build 中可用，并将把 Astra 模型开放给更多开发者和企业。\n\nGrok Build 方面称，整个 GPT 6 系列（Astra、Sol 6.2）现已在该平台可用，平台支持多种第三方模型供用户选择。\n\n据 Rohan Paul 转述，新协议收紧了 OpenAI 模型及其输出内容的使用限制。目前披露的信息未说明可用地区、是否收费或调用额度等条件。",
       "original_links": [],
@@ -45,7 +45,7 @@
       "title": "Google发布Gemini 4 Live与实时翻译模型",
       "list_title": "Google发布Gemini 4 Live与实时翻译模型",
       "heat": null,
-      "heat_change": "↓ 12 %",
+      "heat_change": "↓ 11 %",
       "sources": [],
       "summary": "Google发布Gemini 4 Live和Gemini 4 Live Translate两款实时音频模型，已在Google AI Studio和Gemini API上线。Gemini 4 Live把快速默认对话与可选的后台深度思考放在同一端点，并新增主动视频能力，可观看摄像头或屏幕、只在有帮助时开口。Sundar Pichai称其首音频时间比Gemini 3.8 Live快3倍以上（0.39秒）；Artificial Analysis实测High思考级别在Tau Voice 2.0客服语音智能体评测得79.6%，高于Gemini 3.8 Live Extended Thinking的65.1%，但该机构称其排名第四。Translate支持70多种语言，启动等待时间缩短约一半。\n\n语音方面，Gemini 4 Live默认保留即时声音复刻，并可通过speechConfig选用超过2000种预设音色；通过Voices API创建的语音不受支持。自定义声音复刻仅面向Gemini API的Tier 3项目，且不支持设计音色。Token定价与Gemini …",
       "original_links": [],
@@ -53,69 +53,69 @@
     },
     {
       "rank": 5,
+      "title": "MiniMax M4 发布：参数口径 3T 与 2.74T 并存",
+      "list_title": "MiniMax M4 发布：参数口径 3T 与 2.74T 并存",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "MiniMax 发布旗舰模型 M4，首发上线 MiniMax Code，并称开源权重将随后放出。官方技术报告给出的规格是 2.74T 总参数、每 token 激活 66B、1M token 上下文；Vercel AI Gateway 上线时则称其为总参数 3T 的模型，两套参数口径并存。\n\n据 MiniMax 介绍，M4 为原生多模态 MoE 模型，采用稀疏注意力 MSA2 与 MFlashKV，单 token KV 容量下降 4 倍、Decoding 吞吐提升 8 倍，可运行在华为 950DT 等国产芯片上；定价为每百万 token 输入 0.8 美元、输出 3.1 美元，100 TPS。官方称其在长程编码任务上能力提升，可连续数小时推进大型代码库工程任务。\n\nArena 公布 MiniMax-M4 以 1194 分位列 Agent Arena Index 开源模型第一，随后称其登上该指数的帕累托前沿。Vercel 方面称，AI Gateway 按供应商价格转售、不加价，也不对推理收取平台费（含 BYOK 请求）；M4 的零数据保留要等更多供应…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/62b82e67-c663-4fe3-9b0c-ea3ba9098a51"
+    },
+    {
+      "rank": 6,
       "title": "OpenAI 将 Dots 扩展至全球付费计划",
       "list_title": "OpenAI 将 Dots 扩展至全球付费计划",
       "heat": null,
-      "heat_change": "↓ 15 %",
+      "heat_change": "↓ 13 %",
       "sources": [],
       "summary": "OpenAI 宣布将主动式个人助理 Dots 纳入全球 ChatGPT Plus、Pro、Business 和 Enterprise 计划，并覆盖欧盟、英国、冰岛、挪威、瑞士和列支敦士登，正在 ChatGPT 中逐步推出。此前该功能仅限每月 100 美元的 Pro、Business Premium 和 Enterprise 用户，11 月起先向少量 Plus 用户测试，并向所有 Business Standard 用户开放。\n\n配套能力有地域和套餐限制：ChatGPT Wallet 仅面向美国的 Plus 和 Pro 用户，用于授权 Dots 代为购买；Enterprise 团队可免费试用至 2027 年 1 月 13 日，1 月 14 日起计费。\n\n据 TechCrunch 报道，文字短信方式使用 Dots 仍仅限美国、加拿大和墨西哥的部分 Pro 用户。另有报道称 Dots 由 GPT-6.2 Sol 驱动，OpenAI 将该模型在生物和化学领域的能力定为 High 级别。",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/9ba36bba-3cd1-40c9-b311-35e022a99425"
     },
     {
-      "rank": 6,
-      "title": "黄仁勋复任英伟达CEO，将出席两院听证会",
-      "list_title": "黄仁勋复任英伟达CEO，将出席两院听证会",
-      "heat": null,
-      "heat_change": "↑ 19 %",
-      "sources": [],
-      "summary": "黄仁勋因个人事务辞任英伟达CEO后不到两周复任，并定于12月3日出席美国参议院银行委员会听证会。该委员会主管AI芯片等敏感技术的出口管制政策。复任前，他已同意于12月1日出席美国众议院外交事务委员会及情报委员会相关听证会。\n\n据Bloomberg报道，黄仁勋在宣誓后承认部分英伟达AI芯片被转运至中国，此前的否认立场出现转变。众议院外交事务委员会民主党首席成员Gregory Meeks透露，该承认是在一场超过11小时的闭门问询中作出的。\n\n有分析认为，黄仁勋复职后，美国国会审查与出口管制收紧将成为后续关注主线：12月起共和党国会将举行闭门访谈、法务问询与参议院银行委员会公开听证，明年1月新国会宣誓后由民主党接手审查。出口管制方面，美国商务部已将Megaspeed及关联7个实体列入实体清单，管制逻辑从单一算力门槛转向全链路封堵。该分析还预计FY27 NDAA纳入芯片条款概率为55%。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/e111ede8-ce2f-4f96-b649-2c280406507e"
-    },
-    {
       "rank": 7,
-      "title": "Anthropic格密码论文引多方回应：现有加密仍安全",
-      "list_title": "Anthropic格密码论文引多方回应：现有加密仍安全",
+      "title": "Amazon 发布首个开源权重模型 Ergo",
+      "list_title": "Amazon 发布首个开源权重模型 Ergo",
       "heat": null,
-      "heat_change": "↓ 22 %",
+      "heat_change": "↓ 48 %",
       "sources": [],
-      "summary": "Anthropic 发布四篇格密码理论论文，提出一种量子算法，理论上能以渐近更快的速度求解 ML-KEM 和 ML-DSA 背后的数学问题。但该算法仅适用于远超现实使用的超大密钥；对现实密钥长度，它仍显著慢于已有方法。Anthropic 称结果对当今安全系统没有实际影响。\n\n由 21 名密码学家组成的密码学事件审查小组（CIRG）评估后认定，该攻击远未达到破解 NIST 后量子标准的程度，ML-KEM 和 ML-DSA 仍然安全；若用于现实参数，所需计算量远超以往已知攻击，且依赖规模极其庞大的量子计算机。Cloudflare 和 IBM 也分别回应称，现有部署不受影响，该研究属于理论密码分析进展。\n\n此前有报道称，Claude 仅靠提示词就找到了相关算法，并称这可能迫使抗量子加密换用更大密钥；后续报道澄清，Anthropic 并未发布由 Claude 模型发现的针对 ML-KEM 和 ML-DSA 的攻击，论文也未给出攻破现有密码体系的实用方法。该攻击目前不构成威胁，因为它需要大型量子计算机，且常数过大、无法实用。NSA 随后建议国家安全系统运营…",
+      "summary": "Amazon Frontier Model Research 发布首个自研开源权重模型 Ergo，权重已上架 Hugging Face，可通过 SGLang 和 vLLM 下载后自行部署。该模型为 1.1 万亿总参数、每 token 激活 550 亿参数的 MoE 模型，面向软件开发与自主智能体，支持 100 万 token 上下文；SGLang 与 Miles 团队称发布当天即提供推理和强化学习后训练支持。Hugging Face CEO Clément Delangue 称 Ergo 已登上该平台趋势榜第一。\n\nAmazon 称，在 AWS Bedrock 上使用自研 Trainium3 芯片运行时，Ergo 输出速度超过 400 tokens/秒，turbo 模式可达 2,200 tokens/秒。据 IT之家报道，Amazon 还称其比 Kimi K3.1 Pro 快 50%、成本低约 10%，每百万输入 tokens 收费 1 美元、每百万输出 tokens 收费 3 美元。\n\n据 The Decoder 报道，Ergo 附带转售限制：…",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/8c2d62ab-5ea6-49e2-9a3c-010dafdd0523"
+      "story_url": "https://aihot.virxact.com/story/0ff167e3-98d9-4102-b8fe-9b56fa172386"
     },
     {
       "rank": 8,
-      "title": "英伟达联合SpaceX发布太空AI计算平台Kyber Galaxy",
-      "list_title": "英伟达联合SpaceX发布太空AI计算平台Kyber Galaxy",
-      "heat": null,
-      "heat_change": "↓ 29 %",
-      "sources": [],
-      "summary": "英伟达在GTC华盛顿特区发布NVIDIA Space Computing平台，核心是与SpaceX联合设计的Kyber Galaxy轨道数据中心系统，基于Vera Rubin NVL72，通过NVLink连接72块Rubin GPU和36颗Vera CPU，功耗约220kW。英伟达称，该系统把地面服务器的算力密度压缩到约三分之一体积，采用无线缆、抗辐射设计，并通过散热器向太空真空散热。\n\n搭载该系统的轨道数据中心将集成至SpaceX卫星，依靠太阳能供电、部署在近地轨道，具备单粒子翻转恢复能力。英伟达称，Kyber Galaxy预计2027年向客户开放，双方计划2027年通过SpaceX火箭发射。SpaceX称，最具经济吸引力的算力部署地点将是太空。\n\nThe Decoder称，其中许多功能仍在开发中，发布时未给出确定的交付承诺；上述性能与发射安排尚未见实际在轨验证。后续报道对CPU数量有不同说法：Rohan Paul称系统装32颗Vera CPU，与前述36颗不一致。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/f97b9a06-2447-4438-9704-de9f48e34000"
-    },
-    {
-      "rank": 9,
-      "title": "Meta Muse Charm 售价 299 美元，美国限量开售",
-      "list_title": "Meta Muse Charm 售价 299 美元，美国限量开售",
+      "title": "Meta 发布 Muse Charm 随身 AI 设备，299 美元美国限量开售",
+      "list_title": "Meta 发布 Muse Charm 随身 AI 设备，299 美元美国限量开售",
       "heat": null,
       "heat_change": "",
       "sources": [],
-      "summary": "Meta 正式公布随身 AI 设备 Muse Charm 售价 299 美元，12 月 1 日起在美国开售，12 月 3 日起进入 Meta Lab 门店限量发售，用户也可在 Muse 应用中向 AI 助手下单。此前 The Information 报道称定价 300 美元，Meta 发言人对 TechCrunch 未否认；最终价格比该报道低 1 美元。\n\n设备大小接近秒表，需与 iPhone 或 Android 手机配对，含 12 个月 Verizon 5G 服务，续航最长 24 小时，配备前后摄像头和指纹传感器，具备 IP54 防溅防尘能力。用户可通过语音与 Muse 智能体对话、提问和下达指令。Meta 称 Muse 应用累计下载数百万，月活超过 1000 万。\n\n据 The Decoder 报道，销售目前仅限美国，欧盟暂不可用；Meta 称设备面向 18 岁以上用户，12 个月后需付费套餐，Bloomberg 称重度用户需付费订阅。",
+      "summary": "Meta 正式发布随身 AI 设备 Muse Charm，售价 299 美元，已可通过 Muse App 向助手下单，12 月 3 日起进入 Meta Lab 门店。首批限量，仅限美国 18 岁以上用户购买，欧盟暂不可用。\n\n设备大小近似秒表，配备 2 英寸 OLED 屏、指纹传感器、前后摄像头（5MP/9MP）、5G/Wi-Fi/蓝牙，续航最长 24 小时，需与 iPhone 或 Android 手机配对，搭配 Meta 今年推出的 Muse AI 智能体使用。包装内含 Verizon 5G 的 12 个月无线服务，仅限美国覆盖区域，12 个月后需付费订阅；彭博社称重度用户也需付费订阅。\n\n此前 The Information 报道称定价约 300 美元并附赠 Verizon 12 个月套餐，Meta 发言人对 TechCrunch 未否认该说法；最终官方定价为 299 美元。",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/2463d589-e0e9-4642-b52b-8056a255d3e2"
     },
     {
-      "rank": 10,
-      "title": "Google DeepMind 开源细胞响应预测模型 CellGemma",
-      "list_title": "Google DeepMind 开源细胞响应预测模型 CellGemma",
+      "rank": 9,
+      "title": "Anthropic格密码论文引多方回应：现有加密仍安全",
+      "list_title": "Anthropic格密码论文引多方回应：现有加密仍安全",
       "heat": null,
-      "heat_change": "↓ 16 %",
+      "heat_change": "↓ 19 %",
       "sources": [],
-      "summary": "Google DeepMind 发布开源基础模型 CellGemma，用于预测人类细胞对候选治疗的响应，以 Apache 2.0 许可开放权重，可在 Hugging Face、Google Colab 和 Google AI Studio 获取。据 Google 介绍，模型基于 Gemma 4 E4B 架构，训练数据超过 5.64 亿个细胞状态，覆盖小分子药物、细胞因子、CRISPR 基因扰动和真实治疗四类干预，可在单张工作站 GPU 上本地运行虚拟筛选；MarkTechPost 称完整 bf16 精度约需 18 GB 显存。\n\nGoogle 称，模型规模为上一代模型的 1/6，却比简单统计平均值多捕捉近 50% 的真实生物信号。研究人员与学术伙伴用它运行了超过 100 万次虚拟模拟，覆盖近 2 万个基因和 1.5 万种药物，筛选能让肿瘤细胞表面标志物对免疫系统可见的候选药物；实验室中用候选药物预处理耐药甲状腺癌细胞后，工程化免疫细胞在 48 小时内将其清除。上述性能与实验结果均为发布方说法，尚未见独立验证。",
+      "summary": "Anthropic 发布四篇格密码理论论文，提出一种在量子计算机上渐近更快求解 ML-KEM 和 ML-DSA 背后数学问题的算法。Anthropic 称该结果对当今安全系统没有现实影响：算法只在远大于实际使用的超大密钥下成立，对现实密钥长度仍显著慢于已有方法。\n\n密码学事件审查小组（CIRG）认定该攻击远未达到破解 NIST 后量子标准的程度，ML-KEM 和 ML-DSA 仍然安全；Cloudflare 称研究纯属理论、不影响已部署系统，且直接实现需至少数十亿逻辑量子比特。IBM 称其攻击成本随 ring degree 增长明显放缓，属理论密码分析进展。\n\nNSA 随后要求国家安全系统运营者加速迁移到后量子密码，理由是量子计算进展和前沿 AI 公司负责任披露的发现；ONCD、NSA、CISA 联合声明称这不构成即时且广泛的威胁。Anthropic 同时澄清其模型并未攻破 2048-bit RSA。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/e5f57401-b8fe-4ac8-8f86-e1fb1251a765"
+      "story_url": "https://aihot.virxact.com/story/8c2d62ab-5ea6-49e2-9a3c-010dafdd0523"
+    },
+    {
+      "rank": 10,
+      "title": "Meta限制未标注逼真AI内容进入推荐流",
+      "list_title": "Meta限制未标注逼真AI内容进入推荐流",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "Meta宣布把AI标注要求扩展到写实图像：Instagram上未标注的逼真AI生成内容将不再进入推荐、无法触达新受众；反复发布未标注内容的账号可能失去推荐资格，其全部内容也可能被排除。创作者需自行标注，明显风格化（如卡通、动画）或仅做轻微AI修改的内容无需加注。\n\nInstagram称，受限创作者会收到通知，补加AI披露或申请复核后可恢复推荐资格。Facebook的AI creator标签将改为AI-generated Page。\n\nIT之家报道称，Instagram已在发布帖子和Reels前检测文件中的AI标识信息并提示加标，并从依赖主动声明和C2PA元数据转向部署自动检测系统；这一自动检测的说法仅见于该报道。标注仍由创作者自行完成，平台不代为判定。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/ed0326c3-27ff-4806-8e21-75be1ecedc60"
     }
   ]
 }
