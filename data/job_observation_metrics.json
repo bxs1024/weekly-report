@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-04T03:27:26.121959+08:00",
+  "observed_at": "2026-12-04T09:42:54.851665+08:00",
   "source_count": 3,
   "raw_count": 50,
   "source_stats": {
@@ -8,245 +8,50 @@
       "region": "亚太",
       "status": "ok",
       "fetch_status": "success",
-      "count": 26,
+      "count": 0,
       "inventory_count": 19,
-      "signal_count": 1,
-      "added_count": 13,
-      "removed_count": 13,
-      "clusters": {
-        "engineering": 2,
-        "partnerships": 3
-      },
-      "removed_clusters": {
-        "operations": 2,
-        "ai": 1,
-        "engineering": 3,
-        "payments": 1,
-        "sales": 2,
-        "partnerships": 1,
-        "compliance": 1
-      }
+      "signal_count": 0,
+      "added_count": 0,
+      "removed_count": 0,
+      "clusters": {},
+      "removed_clusters": {}
     },
     "Stripe Jobs": {
       "method": "jobs_snapshot",
       "region": "全球",
       "status": "ok",
       "fetch_status": "success",
-      "count": 0,
+      "count": 2,
       "inventory_count": 6,
       "signal_count": 0,
-      "added_count": 0,
-      "removed_count": 0,
-      "clusters": {},
-      "removed_clusters": {}
+      "added_count": 1,
+      "removed_count": 1,
+      "clusters": {
+        "ai": 1
+      },
+      "removed_clusters": {
+        "ai": 1
+      }
     },
     "Shopify Jobs": {
       "method": "jobs_snapshot",
       "region": "全球",
       "status": "ok",
       "fetch_status": "success",
-      "count": 0,
+      "count": 2,
       "inventory_count": 25,
       "signal_count": 0,
-      "added_count": 0,
-      "removed_count": 0,
-      "clusters": {},
-      "removed_clusters": {}
-    }
-  },
-  "candidate_signals": [
-    {
-      "candidate_id": "jobs-2ce50b4104ffed36",
-      "entity_id": "grab",
-      "entity": "Grab",
-      "region": "亚太",
-      "sector": "mobility_payment",
-      "source_type": "jobs_snapshot",
-      "signal_type": "function_buildout",
-      "cluster": "partnerships",
-      "window": "2026-W49",
-      "window_start": "2026-12-04",
-      "window_end": "2026-12-04",
-      "detected_at": "2026-12-04T03:27:26.121959+08:00",
-      "baseline_count": 19,
-      "current_count": 19,
-      "added_count": 13,
-      "removed_count": 13,
+      "added_count": 1,
+      "removed_count": 1,
       "clusters": {
-        "engineering": 2,
-        "partnerships": 3
-      },
-      "removed_clusters": {
-        "operations": 2,
-        "ai": 1,
-        "engineering": 3,
-        "payments": 1,
-        "sales": 2,
-        "partnerships": 1,
+        "engineering": 1,
         "compliance": 1
       },
-      "evidence_refs": [
-        {
-          "job_id": "744000165021339",
-          "title": "Senior Software Engineer, iOS - Consumer Experience",
-          "url": "https://www.grab.careers/en/jobs/744000165021339/senior-software-engineer-ios-consumer-experience/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000164998040",
-          "title": "Assistant Manager, Marketing, GrabRentals",
-          "url": "https://www.grab.careers/en/jobs/744000164998040/assistant-manager-marketing-grabrentals/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000164996558",
-          "title": "Manager, Deliveries Strategy",
-          "url": "https://www.grab.careers/en/jobs/744000164996558/manager-deliveries-strategy/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000164973629",
-          "title": "Community Engagement Executive, Batam",
-          "url": "https://www.grab.careers/en/jobs/744000164973629/community-engagement-executive-batam/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000164973154",
-          "title": "Software Engineering Manager II - Transaction Platform",
-          "url": "https://www.grab.careers/en/jobs/744000164973154/software-engineering-manager-ii-transaction-platform/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000164966539",
-          "title": "Lead Product Manager",
-          "url": "https://www.grab.careers/en/jobs/744000164966539/lead-product-manager/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000164957479",
-          "title": "Country GrabKios Commercial Manager",
-          "url": "https://www.grab.careers/en/jobs/744000164957479/country-grabkios-commercial-manager/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000164953159",
-          "title": "Accounting & Reporting Manager, GrabInsure",
-          "url": "https://www.grab.careers/en/jobs/744000164953159/accounting-reporting-manager-grabinsure/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000164952445",
-          "title": "Actuary, GrabInsure",
-          "url": "https://www.grab.careers/en/jobs/744000164952445/actuary-grabinsure/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000164952849",
-          "title": "Assistant Manager, FMCG, Client Partner",
-          "url": "https://www.grab.careers/en/jobs/744000164952849/assistant-manager-fmcg-client-partner/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000164950319",
-          "title": "Marketing Partnership Manager",
-          "url": "https://www.grab.careers/en/jobs/744000164950319/marketing-partnership-manager/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000164948369",
-          "title": "Intern, Special Projects & Strategy",
-          "url": "https://www.grab.careers/en/jobs/744000164948369/intern-special-projects-strategy/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000164947209",
-          "title": "Partner Acquisition & Engagement Associate",
-          "url": "https://www.grab.careers/en/jobs/744000164947209/partner-acquisition-engagement-associate/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000164490899",
-          "title": "Intern, People Experience",
-          "url": "https://www.grab.careers/en/jobs/744000164490899/intern-people-experience/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000164490580",
-          "title": "Associate, Strategy & Planning, Grab Food ID",
-          "url": "https://www.grab.careers/en/jobs/744000164490580/associate-strategy-planning-grab-food-id/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000164489819",
-          "title": "Intern, Driver Operations",
-          "url": "https://www.grab.careers/en/jobs/744000164489819/intern-driver-operations/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000164481239",
-          "title": "Senior Principal Machine Learning Engineer (Fulfilment)",
-          "url": "https://www.grab.careers/en/jobs/744000164481239/senior-principal-machine-learning-engineer-fulfilment/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000164478620",
-          "title": "Senior Data Engineer",
-          "url": "https://www.grab.careers/en/jobs/744000164478620/senior-data-engineer/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000164470169",
-          "title": "Specialist, Key Account Management - Payment & Loyalty",
-          "url": "https://www.grab.careers/en/jobs/744000164470169/specialist-key-account-management-payment-loyalty/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000164469740",
-          "title": "Business Development Specialist",
-          "url": "https://www.grab.careers/en/jobs/744000164469740/business-development-specialist/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000164469979",
-          "title": "Merchant Sales Executive, GrabMart & GrabPay",
-          "url": "https://www.grab.careers/en/jobs/744000164469979/merchant-sales-executive-grabmart-grabpay/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000164457409",
-          "title": "Senior Software Engineer, Mobile (Android)",
-          "url": "https://www.grab.careers/en/jobs/744000164457409/senior-software-engineer-mobile-android/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000164456039",
-          "title": "Manager, Agency Partner",
-          "url": "https://www.grab.careers/en/jobs/744000164456039/manager-agency-partner/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000164275050",
-          "title": "Strategic & Planning Digital & Sustainability, Associate",
-          "url": "https://www.grab.careers/en/jobs/744000164275050/strategic-planning-digital-sustainability-associate/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000164262119",
-          "title": "Communications Senior Manager (Product)",
-          "url": "https://www.grab.careers/en/jobs/744000164262119/communications-senior-manager-product/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000164224599",
-          "title": "Manager, Enterprise Risk & Business Continuity",
-          "url": "https://www.grab.careers/en/jobs/744000164224599/manager-enterprise-risk-business-continuity/",
-          "change": "removed"
-        }
-      ],
-      "status": "rejected",
-      "rejection_reason": "source_reset_suspected",
-      "promoted_event_id": ""
+      "removed_clusters": {
+        "engineering": 1
+      }
     }
-  ],
+  },
+  "candidate_signals": [],
   "promoted_count": 0
 }
