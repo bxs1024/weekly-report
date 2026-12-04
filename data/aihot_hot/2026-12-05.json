@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-05T04:21:10+08:00",
+  "fetched_date": "2026-12-05",
+  "source": {
+    "name": "AIHOT 热点榜",
+    "url": "https://aihot.virxact.com/hot",
+    "note": "过去 48 小时最热的 AI 事件，按精选报道与讨论热度实时排序。本页为全球 AI 视野补充，点击跳转原始来源。"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "title": "八家科技公司联合支持后量子密码迁移",
+      "list_title": "八家科技公司联合支持后量子密码迁移",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 与 Oracle 发表联合声明，强烈支持美国政府敦促各组织迁移至 NIST 后量子密码（PQC）标准算法的指引，并呼吁尽快加速迁移。声明称，这些公司正协助各组织与政府在互联网上落实这一变更，但未给出具体时间表或分工。\n\n据 Rohan Paul 报道，声明发布于美国安全机构周三发出指导意见之后，背景是一家美国 AI 公司披露了削弱现有部分加密算法的发现；该机构称这些发现暂不构成即时和广泛威胁，但仍敦促加快迁移。Cloudflare CEO Matthew Prince 称，向抗量子密码学过渡一事不容低估，并敦促各方尽快迁移加密系统。\n\nGoogle CEO Sundar Pichai 转发声明并表示乐见行业共同推动这一过渡；其被引内容称 Google 自 2015 年起推动这一转变，并支持 NSA 的指导意见。该转发帖将 SpaceX 也列为联合声明方，与声明原文的八家公司名单不一致。The Verge 报道，声明发布后比特币跌至约…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/9c67dafc-5476-4894-b0bc-1fbff7cf74b8"
+    },
+    {
+      "rank": 2,
+      "title": "千问开源 Qwen4-35B-A3B，vLLM 首日支持",
+      "list_title": "千问开源 Qwen4-35B-A3B，vLLM 首日支持",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "阿里千问团队开源 Qwen4 系列首个开放权重模型 Qwen4-35B-A3B，采用 Apache 2.0 协议，权重上架 Hugging Face 和 ModelScope，全球开发者、科研机构和企业可免费下载、部署和商用。模型为原生多模态 MoE，支持文本、图像、视频输入和 1M token 上下文。\n\nvLLM 团队与 Inferact 宣布 Day-0 支持，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 以及阿里 T-Head 众武 PPU；Hugging Face 也提供首日支持。千问称其 API 已在 qwen_cloud 上线；Vercel 宣布该模型上线 AI Gateway，称按供应商定价不加价、推理不收平台费（含 BYOK 请求）。\n\n关于参数规模，千问称总参数 35B、激活 3B；Hugging Face 博客则称约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数。千问称其性能超过稠密模型 Qwen3.8-27B，并以约 1/3 的体积比肩 Q…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/e086f6c3-bf88-4034-b10b-8db26c5bc0b4"
+    },
+    {
+      "rank": 3,
+      "title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
+      "list_title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "英伟达CEO黄仁勋复任后首次赴美国国会作证，承认部分英伟达AI芯片被转运至中国，与其此前否认的立场相反。据众议院外交事务委员会民主党首席成员Gregory Meeks透露，这一承认是在一场超过11小时的闭门问询中宣誓作出的。\n\n在12月3日参议院银行委员会听证会上，黄仁勋称英伟达销售芯片时完全遵守出口管制，但供应链经电脑厂商、数据中心及云服务商等多环节流转，难以全程追踪。参议员Elizabeth Warren就该公司对华芯片销售、出口管制游说及政治捐款提出质疑；参议员Dave McCormick质询如何防止实体清单上的中国企业通过新加坡和马来西亚云服务远程获取GPU，黄仁勋回应称追踪最终用户非常困难，但相信英伟达了解客户的客户。黄仁勋还首次确认与前Megaspeed CEO Alice Huang存在关系，后者公司因涉嫌向中国转移AI芯片正受联邦调查。\n\n黄仁勋表示，英伟达已新设安全与治理高管职位，并要求所有非美国新云客户使用其Fleet Intelligence开源监控程序追踪GPU部署后的活动，同时强调单靠企业无法阻止走私，需要行业与政府合作…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/e111ede8-ce2f-4f96-b649-2c280406507e"
+    },
+    {
+      "rank": 4,
+      "title": "MiniMax M4 发布：参数口径 3T 与 2.74T 并存",
+      "list_title": "MiniMax M4 发布：参数口径 3T 与 2.74T 并存",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "MiniMax 发布旗舰模型 M4，首发上线 MiniMax Code，并称开源权重将在完成内部与第三方安全评估后放出，希望在未来几周内完成。官方技术报告给出的规格是 2.74T 总参数、每 token 激活 66B、1M token 上下文；Vercel AI Gateway 上线时则称其为总参数 3T 的模型，两套参数口径并存。\n\n据 MiniMax 介绍，M4 为原生多模态 MoE 模型，采用稀疏注意力 MSA2 与 MFlashKV，单 token KV 容量下降 4 倍、Decoding 吞吐提升 8 倍，可运行在华为 950DT 等国产芯片上；API 定价为每百万 token 输入 0.8 美元、输出 3.1 美元、缓存输入 0.05 美元，100 TPS。官方称其在长程编码任务上能力提升，可连续数小时推进大型代码库工程任务。\n\nArena 公布 MiniMax-M4 以 1194 分位列 Agent Arena Index 开源模型第一，随后称其登上该指数的帕累托前沿。Vercel 方面称，AI Gateway 按供应商价格转售、不…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/62b82e67-c663-4fe3-9b0c-ea3ba9098a51"
+    },
+    {
+      "rank": 5,
+      "title": "OpenAI 撤回断供，GPT 6 系列继续供应 Grok Build",
+      "list_title": "OpenAI 撤回断供，GPT 6 系列继续供应 Grok Build",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "OpenAI 与 SpaceX 达成新协议，撤回此前切断 Grok Build（前身为 Cursor）访问其模型的决定。OpenAI 称，包括 Astra（GPT-6 Astra，11 月 30 日发布）在内的 OpenAI 模型将继续在 Grok Build 中可用，并将把 Astra 模型开放给更多开发者和企业。\n\nGrok Build 方面称，整个 GPT 6 系列（Astra、Sol 6.2）现已在该平台可用，平台支持多种第三方模型供用户选择。\n\n据 Rohan Paul 转述，新协议收紧了 OpenAI 模型及其输出内容的使用限制。目前披露的信息未说明可用地区、是否收费或调用额度等条件。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/3f6ff8b8-072c-4dcc-a5f1-8778696713d8"
+    },
+    {
+      "rank": 6,
+      "title": "Cognition融资超30亿美元，估值780亿",
+      "list_title": "Cognition融资超30亿美元，估值780亿",
+      "heat": null,
+      "heat_change": "↓ 18 %",
+      "sources": [],
+      "summary": "AI 编程助手 Devin 的开发方 Cognition 宣布，以 780 亿美元估值完成超过 30 亿美元融资，由 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir 领投。这是该公司迄今规模最大的一轮融资。\n\nCognition 称，自 9 月上一轮融资以来，Devin 每日合并 PR 增长 95%，run-rate 从约 9 亿美元增至超 14 亿美元；约 20% 的 Devin 会话涉及安全工作，近两个月 Devin Security 扫描增长 5 倍。Citi 已在 14000 名工程师中部署 Devin，节省 30% 技术供应商支出。\n\nKarina Nguyen 预测，Cognition 将在 2028 年底前 IPO。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/47d77e42-44f0-4930-aa40-77e8a9b80a9e"
+    },
+    {
+      "rank": 7,
+      "title": "DeepSeek发布AI风险管理政策，设三级发布标准",
+      "list_title": "DeepSeek发布AI风险管理政策，设三级发布标准",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "DeepSeek 在官网透明度中心发布《DeepSeek AI 系统性风险管理政策摘要》，建立覆盖模型全生命周期的系统性风险评估与管理框架，并按能力高低设定三级模型发布标准。\n\n按该政策，能力低于当前最强开源权重模型的 L1 级模型可上线服务并公开权重；达到或超过最强开源权重模型、但未达全球前沿水平的 L2 级模型，发布前须做红线分析、实施风险缓解措施并获明确批准，开源权重发布还须完成无护栏评测并考虑分阶段发布；达到或超过全球前沿水平的 L3 级模型，除非能证明剩余风险与安全红线之间有充分安全裕度并完成内部记录，否则不得公开模型权重。\n\n上述分级与限制均出自 DeepSeek 这份政策摘要的表述。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/b45e61db-deda-4dda-8dc2-37d692af63b7"
+    },
+    {
+      "rank": 8,
+      "title": "抖音开放平台推出官方CLI工具，可接入AI Agent代发内容",
+      "list_title": "抖音开放平台推出官方CLI工具，可接入AI Agent代发内容",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "抖音开放平台12月3日宣布推出官方命令行工具，开放抖音CLI、AI分身CLI和兴趣卡CLI三项能力。用户可将抖音账号接入AI Agent，通过自然语言指令完成作品分析、视频投稿和评论互动。\n\n官方优先支持Codex、豆包等Agent平台，其他能执行命令行的Agent也可按开放文档接入。抖音CLI目前仅支持个人账号，暂不支持企业号；单次扫码授权有效期为1天，过期需重新扫码。授权后，第三方工具可读取浏览记录、搜索历史等数据，并代为发布内容和评论。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/9f71d9c9-fa6a-435f-a525-8cfd1ab0adf3"
+    },
+    {
+      "rank": 9,
+      "title": "Mistral发布首个物理基础模型Crashtral",
+      "list_title": "Mistral发布首个物理基础模型Crashtral",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "Mistral AI 发布首个物理基础模型 Mistral Crash Dynamics（Crashtral），称可在数秒内预测整车正面碰撞的完整轨迹，包括结构运动、变形和应力传递，替代传统有限元分析数小时至最长 24 小时的仿真。CEO Arthur Mensch 称，模型为 1.5B 参数，基于 8 种车型的 40K+ 次仿真预训练，对未见过的碰撞场景达到毫米级精度；MarkTechPost 报道另有 29M 和 358M 版本。这些效果来自 Mistral 方面的说法，尚未经独立验证。\n\n模型目前以早期预览形式向部分合作伙伴开放，论文已发布在 arXiv，计划于 2027 年 1 月在 Hugging Face 公开模型权重。据 IT之家报道，单个 NVIDIA H200 GPU 即可在 3,000 万节点网格上微调，四个 H200 可处理 6,000 万节点大型网络。Mistral 另展示了 Vibe 在现有工程工作流中运行皮卡碰撞分析、识别前车架缺陷并给出加固方案的案例。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/b2b4f803-8b09-46bb-9ebe-10399ed12d49"
+    },
+    {
+      "rank": 10,
+      "title": "DoorDash披露遭AI工具攻击的数据泄露事件",
+      "list_title": "DoorDash披露遭AI工具攻击的数据泄露事件",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "DoorDash披露，其系统在11月遭网络攻击，攻击者使用自动化AI工具入侵，导致绝大多数用户的姓名、邮箱、电话和配送地址等信息泄露；少量Dasher的配送次数和推荐奖励信息也可能被访问。\n\nDoorDash称，完整银行信息和密码未被获取，用户无需修改密码，但需警惕钓鱼活动。公司表示已立即响应，并配合执法部门与独立网络安全公司处理。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/8cce5b20-aeea-4891-b245-a874aa455e44"
+    }
+  ]
+}
