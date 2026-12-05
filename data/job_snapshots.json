@@ -1,11 +1,45 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T09:42:54.851665+08:00",
+  "generated_at": "2026-12-05T08:50:03.619876+08:00",
   "entities": {
     "grab": {
       "entity": "Grab",
-      "observed_at": "2026-12-04T09:42:54.851665+08:00",
+      "observed_at": "2026-12-05T08:50:03.619876+08:00",
       "jobs": [
+        {
+          "id": "744000165197891",
+          "title": "Intern [GIP] - Marketing (Batam)",
+          "url": "https://www.grab.careers/en/jobs/744000165197891/intern-gip-marketing-batam/",
+          "function_tags": []
+        },
+        {
+          "id": "744000165185071",
+          "title": "Senior Specialist, OneGrab Strategic project Insights & Planning",
+          "url": "https://www.grab.careers/en/jobs/744000165185071/senior-specialist-onegrab-strategic-project-insights-planning/",
+          "function_tags": []
+        },
+        {
+          "id": "744000165163919",
+          "title": "Intern, Driver Operations",
+          "url": "https://www.grab.careers/en/jobs/744000165163919/intern-driver-operations/",
+          "function_tags": [
+            "operations"
+          ]
+        },
+        {
+          "id": "744000165162929",
+          "title": "Community Engagement Executive, Batam",
+          "url": "https://www.grab.careers/en/jobs/744000165162929/community-engagement-executive-batam/",
+          "function_tags": []
+        },
+        {
+          "id": "744000165160139",
+          "title": "Senior Product Designer, Business & Transcation Platform",
+          "url": "https://www.grab.careers/en/jobs/744000165160139/senior-product-designer-business-transcation-platform/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
         {
           "id": "744000165021339",
           "title": "Senior Software Engineer, iOS - Consumer Experience",
@@ -24,12 +58,6 @@
           "id": "744000164996558",
           "title": "Manager, Deliveries Strategy",
           "url": "https://www.grab.careers/en/jobs/744000164996558/manager-deliveries-strategy/",
-          "function_tags": []
-        },
-        {
-          "id": "744000164973629",
-          "title": "Community Engagement Executive, Batam",
-          "url": "https://www.grab.careers/en/jobs/744000164973629/community-engagement-executive-batam/",
           "function_tags": []
         },
         {
@@ -115,34 +143,12 @@
           "function_tags": [
             "sales"
           ]
-        },
-        {
-          "id": "744000164738789",
-          "title": "Lead Software Engineer, Backend",
-          "url": "https://www.grab.careers/en/jobs/744000164738789/lead-software-engineer-backend/",
-          "function_tags": [
-            "engineering"
-          ]
-        },
-        {
-          "id": "744000164721489",
-          "title": "Lead Data Scientist (Analytics), OmniCommerce",
-          "url": "https://www.grab.careers/en/jobs/744000164721489/lead-data-scientist-analytics-omnicommerce/",
-          "function_tags": []
-        },
-        {
-          "id": "744000164501801",
-          "title": "Lead Data Infrastructure Engineer",
-          "url": "https://www.grab.careers/en/jobs/744000164501801/lead-data-infrastructure-engineer/",
-          "function_tags": [
-            "engineering"
-          ]
         }
       ]
     },
     "stripe": {
       "entity": "Stripe",
-      "observed_at": "2026-12-04T09:42:54.851665+08:00",
+      "observed_at": "2026-12-05T08:50:03.619876+08:00",
       "jobs": [
         {
           "id": "8144196",
@@ -185,16 +191,26 @@
           "function_tags": []
         },
         {
-          "id": "8172510",
-          "title": "Abuse Investigator",
-          "url": "https://stripe.com/careers/listing/abuse-investigator/8172510",
-          "function_tags": []
+          "id": "8345653",
+          "title": "Account Executive (Commercial Grower, Japan)",
+          "url": "https://stripe.com/careers/listing/account-executive-commercial-grower-japan/8345653",
+          "function_tags": [
+            "sales"
+          ]
+        },
+        {
+          "id": "8345657",
+          "title": "Account Executive (SMB Grower, Japan )",
+          "url": "https://stripe.com/careers/listing/account-executive-smb-grower-japan/8345657",
+          "function_tags": [
+            "sales"
+          ]
         }
       ]
     },
     "shopify": {
       "entity": "Shopify",
-      "observed_at": "2026-12-04T09:42:54.851665+08:00",
+      "observed_at": "2026-12-05T08:50:03.619876+08:00",
       "jobs": [
         {
           "id": "62d779d3-51c8-4b0a-ab2e-1a440276bb37",

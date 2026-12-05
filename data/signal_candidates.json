@@ -1,7 +1,136 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T09:42:54.851665+08:00",
+  "generated_at": "2026-12-05T08:50:03.619876+08:00",
   "candidates": [
+    {
+      "candidate_id": "jobs-ae9b029d3ded588b",
+      "entity_id": "grab",
+      "entity": "Grab",
+      "region": "亚太",
+      "sector": "mobility_payment",
+      "source_type": "jobs_snapshot",
+      "signal_type": "function_buildout",
+      "cluster": "operations",
+      "window": "2026-W49",
+      "window_start": "2026-12-05",
+      "window_end": "2026-12-05",
+      "detected_at": "2026-12-05T08:50:03.619876+08:00",
+      "baseline_count": 19,
+      "current_count": 20,
+      "added_count": 5,
+      "removed_count": 4,
+      "clusters": {
+        "operations": 1,
+        "engineering": 1
+      },
+      "removed_clusters": {
+        "engineering": 2
+      },
+      "evidence_refs": [
+        {
+          "job_id": "744000165197891",
+          "title": "Intern [GIP] - Marketing (Batam)",
+          "url": "https://www.grab.careers/en/jobs/744000165197891/intern-gip-marketing-batam/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000165185071",
+          "title": "Senior Specialist, OneGrab Strategic project Insights & Planning",
+          "url": "https://www.grab.careers/en/jobs/744000165185071/senior-specialist-onegrab-strategic-project-insights-planning/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000165163919",
+          "title": "Intern, Driver Operations",
+          "url": "https://www.grab.careers/en/jobs/744000165163919/intern-driver-operations/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000165162929",
+          "title": "Community Engagement Executive, Batam",
+          "url": "https://www.grab.careers/en/jobs/744000165162929/community-engagement-executive-batam/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000165160139",
+          "title": "Senior Product Designer, Business & Transcation Platform",
+          "url": "https://www.grab.careers/en/jobs/744000165160139/senior-product-designer-business-transcation-platform/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000164973629",
+          "title": "Community Engagement Executive, Batam",
+          "url": "https://www.grab.careers/en/jobs/744000164973629/community-engagement-executive-batam/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000164738789",
+          "title": "Lead Software Engineer, Backend",
+          "url": "https://www.grab.careers/en/jobs/744000164738789/lead-software-engineer-backend/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000164721489",
+          "title": "Lead Data Scientist (Analytics), OmniCommerce",
+          "url": "https://www.grab.careers/en/jobs/744000164721489/lead-data-scientist-analytics-omnicommerce/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000164501801",
+          "title": "Lead Data Infrastructure Engineer",
+          "url": "https://www.grab.careers/en/jobs/744000164501801/lead-data-infrastructure-engineer/",
+          "change": "removed"
+        }
+      ],
+      "status": "accumulating",
+      "rejection_reason": "insufficient_cluster_strength",
+      "promoted_event_id": ""
+    },
+    {
+      "candidate_id": "jobs-0fc30b733a19fc40",
+      "entity_id": "stripe",
+      "entity": "Stripe",
+      "region": "全球",
+      "sector": "payment_developer_platform",
+      "source_type": "jobs_snapshot",
+      "signal_type": "function_buildout",
+      "cluster": "sales",
+      "window": "2026-W49",
+      "window_start": "2026-12-05",
+      "window_end": "2026-12-05",
+      "detected_at": "2026-12-05T08:50:03.619876+08:00",
+      "baseline_count": 6,
+      "current_count": 7,
+      "added_count": 2,
+      "removed_count": 1,
+      "clusters": {
+        "sales": 2
+      },
+      "removed_clusters": {},
+      "evidence_refs": [
+        {
+          "job_id": "8345653",
+          "title": "Account Executive (Commercial Grower, Japan)",
+          "url": "https://stripe.com/careers/listing/account-executive-commercial-grower-japan/8345653",
+          "change": "added"
+        },
+        {
+          "job_id": "8345657",
+          "title": "Account Executive (SMB Grower, Japan )",
+          "url": "https://stripe.com/careers/listing/account-executive-smb-grower-japan/8345657",
+          "change": "added"
+        },
+        {
+          "job_id": "8172510",
+          "title": "Abuse Investigator",
+          "url": "https://stripe.com/careers/listing/abuse-investigator/8172510",
+          "change": "removed"
+        }
+      ],
+      "status": "accumulating",
+      "rejection_reason": "insufficient_cluster_strength",
+      "promoted_event_id": ""
+    },
     {
       "candidate_id": "jobs-2ce50b4104ffed36",
       "entity_id": "grab",
