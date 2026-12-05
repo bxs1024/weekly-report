@@ -250459,7 +250459,7 @@
     },
     {
       "title": "Rakuten Travel Launches Special Offer for Theme Park Partner Hotels - TRAICY Global",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tc2pKZ0NBRkxvQTZ1RXQ0b2dOUkRJQVczQXhXRUxGVVMyR1F2QmFnbWZVSE9mRkswclRoOTN3M0R0VjB3Njc2dWNEc19PMWNVcFd6WA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EcnloWWt5Vzh2bEM2bWxnbGxQVVVzRndFNWYtcHdINXl3bm1vbmNILUdmZ3FqX3pzUndMeVZXcTR0Rm5IMTlQd3FoMnRRV3gxeE5heQ?oc=5",
       "source": "Google News",
       "region": "亚太",
       "event_types": [
@@ -250467,12 +250467,12 @@
       ],
       "level": "C",
       "score": 4,
-      "summary_short": "Rakuten Travel推出主题公园酒店特别优惠",
-      "content_overview": "Rakuten Travel为合作的主题公园酒店推出特别优惠活动。",
-      "reason": "日本电商巨头乐天旗下旅游平台推出主题公园酒店优惠，亚太旅游复苏带动酒店和旅游科技合作机会。",
-      "impact": "亚太主题公园运营商、酒店预订平台、旅游科技公司",
-      "insight_label": "背景补充",
-      "trend_topic": "亚太旅游复苏",
+      "summary_short": "乐天旅游推出主题公园合作酒店专属优惠",
+      "content_overview": "日本乐天旅游（Rakuten Travel）针对主题公园合作酒店推出特别优惠活动，以拉动主题公园周边住宿预订",
+      "reason": "日本OTA通过主题公园酒店捆绑促销争夺旅游预订流量，住宿分销渠道合作机会值得关注",
+      "impact": "日本主题公园周边酒店、OTA住宿分销合作方",
+      "insight_label": "合作机会",
+      "trend_topic": "日本OTA旅游促销",
       "companies": [],
       "is_company": true,
       "company_name": "Rakuten",
@@ -250560,7 +250560,10 @@
       "group_size": 1,
       "event_heat": 0,
       "event_source_count": 0,
-      "event_report_count": 1
+      "event_report_count": 1,
+      "merged_from": [
+        "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EcnloWWt5Vzh2bEM2bWxnbGxQVVVzRndFNWYtcHdINXl3bm1vbmNILUdmZ3FqX3pzUndMeVZXcTR0Rm5IMTlQd3FoMnRRV3gxeE5heQ?oc=5"
+      ]
     },
     {
       "title": "Grab to acquire majority stake in Atome Financial, accelerating growth and profitability of Financial Services segment",
@@ -600955,11 +600958,11 @@
       "level": "B",
       "score": 6,
       "summary_short": "乐天证券第三次数据泄露报告涉未脱敏客户数据",
-      "content_overview": "乐天证券被曝使用未脱敏客户数据且跳过例外申报，这是其第三次数据泄露报告",
-      "reason": "日本券商数据治理连续失守，金融数据安全合规供应商和审计服务需求上升",
-      "impact": "日本券商合规部门、金融数据安全供应商、乐天证券客户",
+      "content_overview": "乐天证券被曝在测试中使用未脱敏客户数据且未按规定提交例外申报，这是其第三次数据泄露相关报告",
+      "reason": "日本券商数据治理连续失守，金融数据合规与安全供应商需求上升，同业合规风险警示",
+      "impact": "日本金融机构合规部门、金融数据安全供应商",
       "insight_label": "警示信号",
-      "trend_topic": "日本金融数据合规风险",
+      "trend_topic": "日本金融数据合规",
       "companies": [],
       "is_company": true,
       "company_name": "Rakuten",
@@ -601044,7 +601047,10 @@
       "ai_score_2": 38,
       "ai_score_avg": 38,
       "ai_score_model": "方舟 V4 Flash",
-      "ai_score_prompt_version": "b2bddf678302"
+      "ai_score_prompt_version": "b2bddf678302",
+      "merged_from": [
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2ZjTEhTajZTcjFueGJ4OGcyVVJXbFFIYmFMZy1KeFNZRjVFTE9qdUhsS3N2eDNVZU5XQVRocEFCUUlEdnFaVTJlTGZIZ3ljTEtJenpxWnFmVkczeUlYVHNKTzYyZ0VaeXJYS0hEeE1mc01fNU03R0pmdVlRUWE0RE9LLWhKUGtMTU5nUmJ3M25XYm8?oc=5"
+      ]
     },
     {
       "title": "MELI Stock Falls 1.36% to $1,476.17 - JournalArta",
@@ -601355,10 +601361,10 @@
       ],
       "level": "C",
       "score": 4,
-      "summary_short": "IBM开源CoFrNets低参数AI建模方法",
-      "content_overview": "IBM开源CoFrNets（连续分数网络）方法，可用更少参数构建AI模型",
-      "reason": "欧洲IBM开源低参数AI建模技术，降低算力门槛，利好边缘AI与轻量化模型集成商",
-      "impact": "边缘AI厂商、模型压缩工具商、开源AI社区",
+      "summary_short": "IBM开源CoFrNets少参数AI建模方法",
+      "content_overview": "IBM开源CoFrNets（Continued Fraction Networks），一种用更少参数构建AI模型的方法",
+      "reason": "IBM开源低参数AI建模框架，降低算力门槛，为边缘AI与轻量化模型集成商带来合作机会",
+      "impact": "边缘AI厂商、轻量化模型集成商、算力受限企业",
       "insight_label": "合作机会",
       "trend_topic": "轻量化AI模型开源",
       "companies": [],
@@ -601441,7 +601447,10 @@
       "ai_score_2": 38,
       "ai_score_avg": 48,
       "ai_score_model": "方舟 V4 Flash",
-      "ai_score_prompt_version": "b2bddf678302"
+      "ai_score_prompt_version": "b2bddf678302",
+      "merged_from": [
+        "https://thenextweb.com/news/ibm-cofrnets-open-source-continued-fraction-networks"
+      ]
     },
     {
       "title": "This startup builds AI characters that remember your life",
@@ -602532,9 +602541,9 @@
       "level": "C",
       "score": 5,
       "summary_short": "Movistar Sports与KOI达成电竞合作",
-      "content_overview": "西班牙电信旗下Movistar Sports与KOI电竞俱乐部达成新的合作交易",
-      "reason": "欧洲电信运营商加码电竞内容合作，体育内容版权与流媒体分发合作机会增加",
-      "impact": "欧洲电竞俱乐部、内容分发平台、电信运营商内容部门",
+      "content_overview": "西班牙电信旗下Movistar Sports与KOI电竞俱乐部达成新的游戏电竞合作",
+      "reason": "欧洲电信运营商通过电竞内容合作拓展年轻用户与体育内容生态，内容分发合作机会增加",
+      "impact": "欧洲电信运营商、电竞内容平台、体育媒体合作方",
       "insight_label": "合作机会",
       "trend_topic": "欧洲电信电竞内容布局",
       "companies": [],
@@ -602617,7 +602626,10 @@
       "ai_score_2": 42,
       "ai_score_avg": 43,
       "ai_score_model": "方舟 V4 Flash",
-      "ai_score_prompt_version": "b2bddf678302"
+      "ai_score_prompt_version": "b2bddf678302",
+      "merged_from": [
+        "https://www.mobileworldlive.com/telefonica/movistar-sports-fresh-koi-gaming-deal/"
+      ]
     },
     {
       "title": "Meta opens door to Muse-powered smartphone",
@@ -603046,12 +603058,12 @@
       ],
       "level": "B",
       "score": 6,
-      "summary_short": "K-Scouter成进入韩国市场入口",
-      "content_overview": "e27分析文章介绍K-Scouter作为进入韩国市场的入口工具，建议企业以市场需求为进入理由",
-      "reason": "东南亚企业进入韩国市场的渠道工具出现，跨境市场准入合作机会显现",
-      "impact": "东南亚出海企业、韩国市场准入服务商",
+      "summary_short": "e27分析K-Scouter与韩国市场进入策略",
+      "content_overview": "东南亚科技媒体e27发布分析文章，讨论K-Scouter作为进入韩国市场的通道工具，但强调企业应以市场规模本身作为进入理由",
+      "reason": "韩国市场准入工具受关注，东南亚科技企业出海韩国的渠道合作机会浮现",
+      "impact": "东南亚科技企业、韩国市场准入服务商",
       "insight_label": "合作机会",
-      "trend_topic": "东南亚企业进军韩国",
+      "trend_topic": "东南亚企业出海韩国",
       "companies": [],
       "is_company": false,
       "company_name": "",
@@ -603146,7 +603158,10 @@
       "ai_score_2": 38,
       "ai_score_avg": 38,
       "ai_score_model": "方舟 V4 Flash",
-      "ai_score_prompt_version": "b2bddf678302"
+      "ai_score_prompt_version": "b2bddf678302",
+      "merged_from": [
+        "https://e27.co/k-scouter-can-open-koreas-door-but-the-market-should-be-your-reason-to-walk-through-it-20261130/"
+      ]
     },
     {
       "title": "How partners use Lakebase Postgres branching on Azure Databricks",
@@ -603887,6 +603902,205 @@
       "ai_score_1": 24,
       "ai_score_2": 22,
       "ai_score_avg": 23,
+      "ai_score_model": "方舟 V4 Flash",
+      "ai_score_prompt_version": "b2bddf678302"
+    },
+    {
+      "title": "Watch Chinese TV Abroad: iQIYI, Tencent Video, and CCTV-5 - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMUWpteE5CV2JQT0NmZEM3VW9xMFM5S3hYY1pXMjRGd0dGQk1mbjdpa1VMaU5MUm1UT1ozTGlVSjhHaXE3alcxbGNHQjJaZjk3QlE3X2NXT3R5MTVrOVJtOXBCQQ?oc=5",
+      "source": "Google News",
+      "region": "中资",
+      "event_types": [
+        "strategy"
+      ],
+      "level": "C",
+      "score": 5,
+      "summary_short": "Gizmodo介绍海外观看爱奇艺腾讯视频等中国内容方式",
+      "content_overview": "Gizmodo发布指南介绍海外观看中国电视内容的方式，涉及爱奇艺、腾讯视频和CCTV-5等平台",
+      "reason": "中国流媒体平台海外内容分发需求上升，海外华人市场CDN与支付通道合作机会显现",
+      "impact": "海外华人用户、流媒体CDN服务商、跨境支付平台",
+      "insight_label": "合作机会",
+      "trend_topic": "中资流媒体出海分发",
+      "companies": [],
+      "is_company": true,
+      "company_name": "Tencent",
+      "canonical_company": "iqiyi",
+      "canonical_key": "",
+      "article_date": "2026-12-04",
+      "date": "2026-12-04",
+      "source_detail": "Gizmodo",
+      "publisher": "Gizmodo",
+      "image_url": "",
+      "published_at": "2026-12-04",
+      "observed_at": "2026-12-05T08:47:12.624753+00:00",
+      "date_source": "rss_published",
+      "date_confidence": "high",
+      "date_parse_warning": "",
+      "date_basis": "published_at",
+      "source_tier": "L5 Google News 补漏源",
+      "source_role": "company_radar",
+      "source_id": "Tencent",
+      "credibility_score": 0,
+      "origin_source_id": "Tencent",
+      "observation_entity_id": "Tencent",
+      "discovery_source": "google_news",
+      "publisher_source": "Gizmodo",
+      "scope_enforced": true,
+      "scope_status": "qualified",
+      "scope_reason": "scope_target_change",
+      "scope_layer": "company_action",
+      "scope_industries": [
+        "ai_infra",
+        "gaming_content",
+        "ads_social"
+      ],
+      "scope_regions": [
+        "中资"
+      ],
+      "scope_match_basis": "source_contract",
+      "report_methodology_visible": false,
+      "vertical": "social_ai_gaming",
+      "bd_triggers": [
+        "扩张窗口"
+      ],
+      "opportunity_direction": "本地化合作 / 渠道伙伴 / 跨境支付 / 云服务",
+      "follow_up_window": "7天内",
+      "bd_priority": "高",
+      "signal_taxonomy": [
+        "general"
+      ],
+      "quality_flags": [],
+      "needs_repair": false,
+      "analysis_source": "ark",
+      "analysis_status": "complete",
+      "content_type": "company_action",
+      "subject_type": "company",
+      "claim_type": "company_action",
+      "confidence_score": 42,
+      "attention_score": 85,
+      "score_breakdown": {
+        "source_authority": 10,
+        "materiality": 20,
+        "decision_relevance": 25,
+        "scope_fit": 20,
+        "novelty": 10,
+        "urgency": 10
+      },
+      "evidence_grade": "D",
+      "action_type": "expansion",
+      "domain": "ai",
+      "signal_type": "company",
+      "signal_change_score": 0,
+      "signal_change_blocked": "no_explicit_change",
+      "signal_change_breakdown": {},
+      "view_status": "main",
+      "view_reason": "qualified_main",
+      "view_priority": "selected",
+      "ai_score_1": 22,
+      "ai_score_2": 22,
+      "ai_score_avg": 22,
+      "ai_score_model": "方舟 V4 Flash",
+      "ai_score_prompt_version": "b2bddf678302"
+    },
+    {
+      "title": "BYD Korea launches year-end event with Kakao Friends' Ryan to mark 10th anniversary - 헤럴드경제",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BdnpzU0xpZUZka05qOUgxUDJlb2xHSGNwR3JtOWJsMXRUTVRWMWJkS25XYUd2bDB5by1PanMyTzhqU3lVekhCZUZPcFd2eGJna0xrekJ4RQ?oc=5",
+      "source": "Google News",
+      "region": "亚太",
+      "event_types": [
+        "strategy"
+      ],
+      "level": "C",
+      "score": 4,
+      "summary_short": "比亚迪韩国联手Kakao Friends办十周年活动",
+      "content_overview": "比亚迪韩国公司为纪念成立十周年，与Kakao Friends的Ryan角色合作推出年终活动",
+      "reason": "中国新能源车企在韩国借IP联名营销，亚太汽车零售与IP授权合作机会显现",
+      "impact": "韩国汽车经销商、IP授权方、新能源车营销服务商",
+      "insight_label": "合作机会",
+      "trend_topic": "中资车企韩国本地化营销",
+      "companies": [],
+      "is_company": true,
+      "company_name": "Kakao",
+      "canonical_company": "byd",
+      "canonical_key": "",
+      "article_date": "2026-12-04",
+      "date": "2026-12-04",
+      "source_detail": "헤럴드경제",
+      "publisher": "헤럴드경제",
+      "image_url": "",
+      "published_at": "2026-12-04",
+      "observed_at": "2026-12-05T08:47:17.729415+00:00",
+      "date_source": "rss_published",
+      "date_confidence": "high",
+      "date_parse_warning": "",
+      "date_basis": "published_at",
+      "source_tier": "L5 Google News 补漏源",
+      "source_role": "company_radar",
+      "source_id": "Kakao",
+      "credibility_score": 0,
+      "origin_source_id": "Kakao",
+      "observation_entity_id": "Kakao",
+      "discovery_source": "google_news",
+      "publisher_source": "헤럴드경제",
+      "scope_enforced": true,
+      "scope_status": "qualified",
+      "scope_reason": "scope_target_change",
+      "scope_layer": "company_action",
+      "scope_industries": [
+        "payments",
+        "ads_social"
+      ],
+      "scope_regions": [
+        "亚太"
+      ],
+      "scope_match_basis": "source_contract",
+      "report_methodology_visible": false,
+      "vertical": "social_payment",
+      "bd_triggers": [
+        "扩张窗口"
+      ],
+      "opportunity_direction": "本地化合作 / 渠道伙伴 / 跨境支付 / 云服务",
+      "follow_up_window": "7天内",
+      "bd_priority": "高",
+      "signal_taxonomy": [
+        "general"
+      ],
+      "quality_flags": [],
+      "needs_repair": false,
+      "analysis_source": "ark",
+      "analysis_status": "complete",
+      "content_type": "company_action",
+      "subject_type": "company",
+      "claim_type": "company_action",
+      "confidence_score": 42,
+      "attention_score": 100,
+      "score_breakdown": {
+        "source_authority": 10,
+        "materiality": 35,
+        "decision_relevance": 25,
+        "scope_fit": 20,
+        "novelty": 10,
+        "urgency": 10
+      },
+      "evidence_grade": "D",
+      "action_type": "product_release",
+      "domain": "payment",
+      "signal_type": "company",
+      "signal_change_score": 72,
+      "signal_change_blocked": "",
+      "signal_change_breakdown": {
+        "change_explicit": 20,
+        "action_type_weight": 24,
+        "scope_fit": 20,
+        "market_impact": 8,
+        "market_impact_confidence": 20
+      },
+      "view_status": "filtered",
+      "view_reason": "out_of_scope_industry",
+      "view_priority": "selected",
+      "ai_score_1": 22,
+      "ai_score_2": 18,
+      "ai_score_avg": 20,
       "ai_score_model": "方舟 V4 Flash",
       "ai_score_prompt_version": "b2bddf678302"
     }
