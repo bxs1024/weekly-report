@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-06T16:30:30.976417+08:00",
+  "observed_at": "2026-12-07T08:03:25.275222+08:00",
   "source_count": 3,
   "raw_count": 52,
   "source_stats": {
@@ -8,13 +8,15 @@
       "region": "亚太",
       "status": "ok",
       "fetch_status": "success",
-      "count": 0,
+      "count": 2,
       "inventory_count": 20,
       "signal_count": 0,
-      "added_count": 0,
-      "removed_count": 0,
+      "added_count": 1,
+      "removed_count": 1,
       "clusters": {},
-      "removed_clusters": {}
+      "removed_clusters": {
+        "sales": 1
+      }
     },
     "Stripe Jobs": {
       "method": "jobs_snapshot",
