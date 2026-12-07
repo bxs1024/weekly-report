@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:53:49+08:00",
+  "generated_at": "2026-12-07T12:50:00+08:00",
   "fetched_date": "2026-12-07",
   "source": {
     "name": "AIHOT 热点榜",
@@ -12,7 +12,7 @@
       "title": "八家科技公司支持后量子密码迁移，OpenAI与Anthropic披露模型发现密码学弱点",
       "list_title": "八家科技公司支持后量子密码迁移，OpenAI与Anthropic披露模型发现密码学弱点",
       "heat": null,
-      "heat_change": "↓ 10 %",
+      "heat_change": "↓ 12 %",
       "sources": [],
       "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 与 Oracle 发表联合声明，支持美国政府敦促各组织迁移至 NIST 后量子密码（PQC）标准算法并尽快加速迁移；声明称这些公司正协助各组织与政府在互联网上落实这一变更，但未给出具体时间表或分工。\n\n背景是美国 NSA、CISA 和 ONCD 警告 AI 模型可能威胁支撑现有加密系统的数学问题，但同时表示目前不存在迫在眉睫的大范围威胁。Anthropic 与 OpenAI 随后联合声明称，两家在测试未发布模型时各自独立发现部分互联网密码学弱点，根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁；两家已限制相关发现的访问、收紧最强模型的安全措施，且不公开方法与确切发现时间，并加强对商用及内部模型的防护，防止其被用于开发针对广泛使用密码学的新攻击。The Decoder 报道称，两家把采用 NIST 后量子标准的计划提前到 2027 年上半年，关键系统将更早切换。\n\nCloudflare CEO Matthew…",
       "original_links": [],
@@ -20,17 +20,28 @@
     },
     {
       "rank": 2,
-      "title": "OpenAI 提超级智能设限，Anthropic 回应指标争议",
-      "list_title": "OpenAI 提超级智能设限，Anthropic 回应指标争议",
+      "title": "OpenAI内部叫停AI攻解密码，NSA拟行业限制",
+      "list_title": "OpenAI内部叫停AI攻解密码，NSA拟行业限制",
       "heat": null,
-      "heat_change": "↓ 10 %",
+      "heat_change": "↑ 194 %",
       "sources": [],
-      "summary": "OpenAI 由 Sam Altman 和 Greg Brockman 联署发文，提出两条超级智能管控原则：对超级智能相对人类的智能水平设可演进的上限，以及跨越能力阈值前须先证明具备足够防护措施。OpenAI 称 perplexity 结合其他评估是建立能力阈值标准最有希望的基础，并宣布将公开其 perplexity 进展；文章呼吁各前沿实验室共同制定共享安全标准。TechCrunch 指出，该文发表于 Anthropic CEO Dario Amodei 提出 AI 前沿限速立法提案数小时后，但未提及政府参与，也未给出任何执行机制。\n\nAnthropic 联合创始人兼首席科学官 Jared Kaplan 随后回应 OpenAI 首席科学家 Jakub Pachocki 以预训练损失作为前沿限速度量的倡议，公开 Claude 历代预训练损失曲线与内部 AECI 数据，并指出损失指标存在三个缺陷，认为单靠损失曲线难以遏制前沿 AI 风险。Pachocki 公开致谢，称将继续共同推进共享安全标准。\n\nRohan Paul 援引数据称，2026 年两家…",
+      "summary": "OpenAI首席研究官陈信翰（Mark Chen）近日通知公司研究人员，不要再使用公司AI尝试解决可能攻破现有密码系统的数学和算法难题。据The Information报道，他在内部消息中警告，加密技术一旦被突破，影响可能比近期迫使大量网站紧急修复的安全漏洞更严重，甚至足以令整个互联网陷入瘫痪。该要求只约束OpenAI内部研究人员，未说明是否涉及对外模型能力或行业通用限制。\n\n据路透社12月6日报道，美国国家安全局（NSA）正考虑对AI企业的密码学研究推出大范围限制，包括要求从业者持美国政府核发的安全许可、限制商用AI用户搜寻加密算法漏洞的能力，以及所有依托AI取得的重大密码破解相关发现须先交NSA审阅。报道称谷歌、OpenAI及Anthropic已暂停相关研究。\n\n两项动向均源于对AI找出加密算法漏洞的担忧，但对象和范围不同：OpenAI的要求针对本公司研究人员，NSA的拟议限制面向AI行业，且尚属考虑阶段。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/7725a22c-7e48-4d81-a01f-683363dd2322"
+      "story_url": "https://aihot.virxact.com/story/783a227a-7ddc-428b-a062-7cec63461f92"
     },
     {
       "rank": 3,
+      "title": "MiniMax闫俊杰称M4重回前沿，内部评分仅50分",
+      "list_title": "MiniMax闫俊杰称M4重回前沿，内部评分仅50分",
+      "heat": null,
+      "heat_change": "↑ 39 %",
+      "sources": [],
+      "summary": "MiniMax 创始人兼 CEO 闫俊杰在 12 月 6 日的 2026 伙伴日活动上称，近期发布的 M4“可能是目前国内最好的模型”，但同一场活动中他也表示，M4 的内部评分只有 50 分。他复盘称，M3 表现不佳后，公司重构了组织、技术与 Infra，让全公司投入大语言模型研发，并把“首先是一家大模型公司”作为明确方向。\n\n闫俊杰还称，为应对国内 HBM 短缺，MiniMax 发明了稀疏注意力机制 MSA，把 KV 计算放到 SSD 里，并很早就跑通了异构算力，让不同专家模型跑在不同算力上。M4 的实际能力表现如何，报道未给出第三方评测或用户数据，上述评价出自闫俊杰本人。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/6aee7ad5-bc18-4d79-a78a-03cb81430b61"
+    },
+    {
+      "rank": 4,
       "title": "谷歌Antigravity周活破500万，将重置Gemini额度",
       "list_title": "谷歌Antigravity周活破500万，将重置Gemini额度",
       "heat": null,
@@ -41,66 +52,55 @@
       "story_url": "https://aihot.virxact.com/story/b2cfd94e-3e8f-4658-8040-eb4250e02ef2"
     },
     {
-      "rank": 4,
-      "title": "YouTube 将纯 AI 音乐排除出 Premium 分成",
-      "list_title": "YouTube 将纯 AI 音乐排除出 Premium 分成",
-      "heat": null,
-      "heat_change": "↑ 57 %",
-      "sources": [],
-      "summary": "YouTube 当地时间 4 日宣布，完全由 AI 生成的音乐不再参与 YouTube Premium 订阅收入分成，上传者无法借此获利；这类内容不会被下架。TechCrunch 称公告未提及切断广告收入，IT之家则报道上传者仍可能通过广告分成获得收入，但需符合平台其他营利政策。\n\n平台同时上线声音模仿检测工具，自动扫描模仿参与计划艺人嗓音的 AI 内容，匹配后艺人可要求下架或保留视频；YouTube 和 YouTube Music 还将在推荐中降权低质 AI 曲目，并给大量使用 AI 制作的歌曲加标签。环球音乐集团称这是重要一步。The Decoder 指出，「完全 AI」的定义仍较为模糊。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/0b9e608e-410f-42c5-9d41-3bcfdeb3f2d8"
-    },
-    {
       "rank": 5,
-      "title": "MiniMax闫俊杰称M4重回前沿，内部评分仅50分",
-      "list_title": "MiniMax闫俊杰称M4重回前沿，内部评分仅50分",
+      "title": "OpenAI 与 Anthropic 就超级智能限速指标交锋",
+      "list_title": "OpenAI 与 Anthropic 就超级智能限速指标交锋",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↓ 36 %",
       "sources": [],
-      "summary": "MiniMax 创始人兼 CEO 闫俊杰在 12 月 6 日的 2026 伙伴日活动上称，近期发布的 M4“可能是目前国内最好的模型”，但同一场活动中他也表示，M4 的内部评分只有 50 分。他复盘称，M3 表现不佳后，公司重构了组织、技术与 Infra，让全公司投入大语言模型研发，并把“首先是一家大模型公司”作为明确方向。\n\n闫俊杰还称，为应对国内 HBM 短缺，MiniMax 发明了稀疏注意力机制 MSA，把 KV 计算放到 SSD 里，并很早就跑通了异构算力，让不同专家模型跑在不同算力上。M4 的实际能力表现如何，报道未给出第三方评测或用户数据，上述评价出自闫俊杰本人。",
+      "summary": "OpenAI 由 Sam Altman 和 Greg Brockman 联署发文，提出两条超级智能管控原则：对超级智能相对人类的智能水平设可演进的上限，以及跨越能力阈值前须先证明具备足够防护措施。OpenAI 称 perplexity 结合其他评估是建立能力阈值标准最有希望的基础，并宣布将公开其 perplexity 进展；文章呼吁各前沿实验室共同制定共享安全标准。TechCrunch 指出，该文发表于 Anthropic CEO Dario Amodei 提出 AI 前沿限速立法提案数小时后，但未提及政府参与，也未给出任何执行机制。\n\nAnthropic 联合创始人兼首席科学官 Jared Kaplan 随后回应 OpenAI 首席科学家 Jakub Pachocki 以预训练损失作为前沿限速度量的倡议，公开 Claude 历代预训练损失曲线与内部 AECI 数据，并指出损失指标存在三个缺陷，认为单靠损失曲线难以遏制前沿 AI 风险。Pachocki 公开致谢，称将继续共同推进共享安全标准。\n\nRohan Paul 援引数据称，2026 年两家…",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/6aee7ad5-bc18-4d79-a78a-03cb81430b61"
+      "story_url": "https://aihot.virxact.com/story/7725a22c-7e48-4d81-a01f-683363dd2322"
     },
     {
       "rank": 6,
-      "title": "美众议院就间谍风险与内控问题问询英伟达",
-      "list_title": "美众议院就间谍风险与内控问题问询英伟达",
+      "title": "FBI警告AI代理自动化攻击政府网络",
+      "list_title": "FBI警告AI代理自动化攻击政府网络",
       "heat": null,
-      "heat_change": "↓ 20 %",
+      "heat_change": "↑ 116 %",
       "sources": [],
-      "summary": "美国众议院情报委员会主席 Rick Crawford 致信 Nvidia CEO 黄仁勋，要求其 12 月 9 日出席涉密闭门听证，内容涉及 Nvidia 防范外国间谍活动的安全协议及情报机构在保护尖端技术中的角色。黄仁勋此前已在外交事务及中国问题委员会接受公开问询，此次转为涉密。\n\n同期 Nvidia 错过向 SEC 提交 10-Q 季报的常规期限，CFO Colette Kress 提交延迟申报通知申请延期，预计在 5 天宽限期内即 12 月 9 日前提交。通知称公司正调查高管关系及出口管制合规问题，并承认财务报告内部控制存在“重大缺陷”，原因是高管未营造适当的“高层基调”；公司还将重新评估中国台湾地区受控产品的出货合规性。\n\n据 12 月 4 日公布的会议记录，黄仁勋在众议院两个委员会闭门问询中披露，英伟达每年评估约 50 至 100 家公司，交易决策通常由业务拓展、财务和法务部门共同作出，涉及供应链伙伴时他会较早介入；他称曾建议取得 Groq 技术授权，交易价值 200 亿美元，并称过去几年已向 OpenAI、Anthropic、Core…",
+      "summary": "美国联邦调查局（FBI）12月5日发布公共安全公告，警告黑客至少自2026年10月起利用ARTEX等AI智能体，对政府、警方和基础设施网络发起自动化攻击，安全圈称之为“黑色十月”。\n\n据FBI称，这些智能体可覆盖从首次扫描到窃取数据的全流程：自动完成子域发现、浏览器登录测试、密码喷洒、劫持服务账户与API token，并将配置错误串联成管理员权限。FBI敦促相关机构启用自动化响应。\n\n公告未说明受影响机构的具体数量或地域范围。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/fe8cb724-4bef-464e-a1c1-297efe93d16d"
+      "story_url": "https://aihot.virxact.com/story/25f73205-303f-4cab-8f7c-41eae35496fb"
     },
     {
       "rank": 7,
-      "title": "Gemini API 累计处理 100 万亿 Neon tokens",
-      "list_title": "Gemini API 累计处理 100 万亿 Neon tokens",
+      "title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
+      "list_title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
       "heat": null,
-      "heat_change": "↓ 16 %",
+      "heat_change": "↓ 14 %",
       "sources": [],
-      "summary": "Google CEO Sundar Pichai 称，Gemini 4 Neon 发布两周以来，该模型在 Gemini API 上的累计 token 用量突破 100 万亿，比此前任何模型都快 50%。Logan Kilpatrick 也发布了同一数字。\n\nPichai 同时称，自 Gemini 4 发布以来，Google AI Ultra 付费订阅数翻倍以上，Gemini 应用使用量创历史新高，@Antigravity 日活跃用户增长 60% 以上且仍在上升。这些增长数字均来自 Pichai 的说法。",
+      "summary": "英伟达CEO黄仁勋复任后首次赴美国国会作证，承认部分英伟达AI芯片被转运至中国，与其此前否认的立场相反。据众议院外交事务委员会民主党首席成员Gregory Meeks透露，这一承认是在一场超过11小时的闭门问询中宣誓作出的。\n\n在12月3日参议院银行委员会听证会上，黄仁勋称英伟达销售芯片时完全遵守出口管制，但供应链经电脑厂商、数据中心及云服务商等多环节流转，难以全程追踪。参议员Elizabeth Warren就该公司对华芯片销售、出口管制游说及政治捐款提出质疑；参议员Dave McCormick质询如何防止实体清单上的中国企业通过新加坡和马来西亚云服务远程获取GPU，黄仁勋回应称追踪最终用户非常困难，但相信英伟达了解客户的客户。黄仁勋还首次确认与前Megaspeed CEO Alice Huang存在关系，后者公司因涉嫌向中国转移AI芯片正受联邦调查。\n\n黄仁勋表示，英伟达已新设安全与治理高管职位，并要求所有非美国新云客户使用其Fleet Intelligence开源监控程序追踪GPU部署后的活动，同时强调单靠企业无法阻止走私，需要行业与政府合作…",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/2f7c910a-55ed-4d71-8ab8-531ca6fb43d4"
+      "story_url": "https://aihot.virxact.com/story/e111ede8-ce2f-4f96-b649-2c280406507e"
     },
     {
       "rank": 8,
-      "title": "OpenAI否认已证明P=BQP传闻",
-      "list_title": "OpenAI否认已证明P=BQP传闻",
+      "title": "纳德拉撰文提出智能的两条前沿",
+      "list_title": "纳德拉撰文提出智能的两条前沿",
       "heat": null,
-      "heat_change": "↓ 16 %",
+      "heat_change": "↑ 11 %",
       "sources": [],
-      "summary": "OpenAI 首席研究官 Mark Chen 发文澄清，OpenAI 并未证明 P=BQP，也否认了所称向情报界披露该算法的传言。该传闻由 Martin Shkreli 提出，OpenAI 称其缺乏依据。\n\nP=BQP 若成立，可能影响广泛使用的加密与数字签名方案，包括 RSA 与 Bitcoin 所依赖的机制。目前这一结论并未被 OpenAI 证实。\n\nChen 同时提醒，不要让传闻掩盖美国政府加快向后量子密码迁移的指引；他称 OpenAI 正与其他实验室及美国政府合作，负责任地共享相关发现。",
+      "summary": "微软 CEO Satya Nadella 发表长文，提出智能存在两条前沿：构建智能的前沿，以及用智能创造经济价值的前沿。文章围绕如何推进“成本到产出”的前沿展开论述。\n\n该文为 Nadella 本人的观点阐述，报道未给出可核验的具体主张或结论。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/8eb7845e-9782-4d5e-9117-001e46100ea0"
+      "story_url": "https://aihot.virxact.com/story/4ea7046d-7b08-4431-b2b1-1dea9ea0e2ec"
     },
     {
       "rank": 9,
       "title": "OpenAI称模型证伪光滑四维庞加莱猜想，评审未完成",
       "list_title": "OpenAI称模型证伪光滑四维庞加莱猜想，评审未完成",
       "heat": null,
-      "heat_change": "↓ 16 %",
+      "heat_change": "",
       "sources": [],
       "summary": "OpenAI 宣称其 AI 模型证伪了光滑四维庞加莱猜想，这是广义庞加莱猜想中最后一个未决情形。公司以 12 月 4 日的六份手稿及 alphaXiv 预印本呈现结果，独立评审仍在进行。\n\n目前该结论仅来自 OpenAI 一方的说法，尚未经独立评审确认。光滑四维庞加莱猜想是否成立，需以评审结果为准。",
       "original_links": [],
@@ -108,14 +108,14 @@
     },
     {
       "rank": 10,
-      "title": "Greg Brockman 谈品味、愿景、能动性与判断力",
-      "list_title": "Greg Brockman 谈品味、愿景、能动性与判断力",
+      "title": "摩尔线程交付2万卡GPU智算集群并点亮",
+      "list_title": "摩尔线程交付2万卡GPU智算集群并点亮",
       "heat": null,
-      "heat_change": "↑ 92 %",
+      "heat_change": "↑ 33 %",
       "sources": [],
-      "summary": "Greg Brockman 就品味、愿景、能动性与判断力发表看法，但报道未给出可核实的具体主张、行动或结论。",
+      "summary": "摩尔线程公告称，其 MTT S5000 全功能 GPU 累计 20,000 卡订单已全部完成交付，用于终端客户主导建设的大型智算集群。该集群已全部上架、点亮，后续主要用于大模型训练，并支持推理任务。\n\n摩尔线程称，这是其智算 GPU 产品截至目前在单体智算集群层面最大规模的批量交付。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/cf6a2ce4-4fd1-47df-a6f3-262935e7eda6"
+      "story_url": "https://aihot.virxact.com/story/376e8c42-9b9c-471b-9a0a-a971c6524dd3"
     }
   ]
 }
