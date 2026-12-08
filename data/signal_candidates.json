@@ -1,7 +1,203 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T17:24:23.482872+08:00",
+  "generated_at": "2026-12-08T14:03:10.082797+08:00",
   "candidates": [
+    {
+      "candidate_id": "jobs-65e8037f094b54d6",
+      "entity_id": "grab",
+      "entity": "Grab",
+      "region": "亚太",
+      "sector": "mobility_payment",
+      "source_type": "jobs_snapshot",
+      "signal_type": "function_buildout",
+      "cluster": "engineering",
+      "window": "2026-W50",
+      "window_start": "2026-12-08",
+      "window_end": "2026-12-08",
+      "detected_at": "2026-12-08T14:03:10.082797+08:00",
+      "baseline_count": 20,
+      "current_count": 18,
+      "added_count": 8,
+      "removed_count": 10,
+      "clusters": {
+        "operations": 1,
+        "engineering": 2,
+        "payments": 1
+      },
+      "removed_clusters": {
+        "payments": 1,
+        "operations": 1,
+        "engineering": 2
+      },
+      "evidence_refs": [
+        {
+          "job_id": "744000165898800",
+          "title": "Intern, Driver Operations",
+          "url": "https://www.grab.careers/en/jobs/744000165898800/intern-driver-operations/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000165868573",
+          "title": "Commercial Lead (F&B)",
+          "url": "https://www.grab.careers/en/jobs/744000165868573/commercial-lead-fb/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000165774779",
+          "title": "Intern, Special Projects & Strategy",
+          "url": "https://www.grab.careers/en/jobs/744000165774779/intern-special-projects-strategy/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000165727429",
+          "title": "Software Engineer, Backend - Payments",
+          "url": "https://www.grab.careers/en/jobs/744000165727429/software-engineer-backend-payments/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000165720569",
+          "title": "Manager, Regional Business Finance (Deliveries Segment)",
+          "url": "https://www.grab.careers/en/jobs/744000165720569/manager-regional-business-finance-deliveries-segment/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000165718829",
+          "title": "Lead, Market Expansion",
+          "url": "https://www.grab.careers/en/jobs/744000165718829/lead-market-expansion/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000165713239",
+          "title": "Finance Associate, RTR - General Ledger",
+          "url": "https://www.grab.careers/en/jobs/744000165713239/finance-associate-rtr-general-ledger/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000165705764",
+          "title": "Senior Insider Threat Engineer",
+          "url": "https://www.grab.careers/en/jobs/744000165705764/senior-insider-threat-engineer/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000165672519",
+          "title": "Commercial Lead (F&B)",
+          "url": "https://www.grab.careers/en/jobs/744000165672519/commercial-lead-fb/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000165590463",
+          "title": "Associate, GFB (GrabForBusiness) Planning",
+          "url": "https://www.grab.careers/en/jobs/744000165590463/associate-gfb-grabforbusiness-planning/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000165572260",
+          "title": "Senior Data Scientist (Analytics) - Financial Services",
+          "url": "https://www.grab.careers/en/jobs/744000165572260/senior-data-scientist-analytics-financial-services/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000165538369",
+          "title": "Senior Data Scientist",
+          "url": "https://www.grab.careers/en/jobs/744000165538369/senior-data-scientist/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000165197891",
+          "title": "Intern [GIP] - Marketing (Batam)",
+          "url": "https://www.grab.careers/en/jobs/744000165197891/intern-gip-marketing-batam/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000165185071",
+          "title": "Senior Specialist, OneGrab Strategic project Insights & Planning",
+          "url": "https://www.grab.careers/en/jobs/744000165185071/senior-specialist-onegrab-strategic-project-insights-planning/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000165163919",
+          "title": "Intern, Driver Operations",
+          "url": "https://www.grab.careers/en/jobs/744000165163919/intern-driver-operations/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000165162929",
+          "title": "Community Engagement Executive, Batam",
+          "url": "https://www.grab.careers/en/jobs/744000165162929/community-engagement-executive-batam/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000165160139",
+          "title": "Senior Product Designer, Business & Transcation Platform",
+          "url": "https://www.grab.careers/en/jobs/744000165160139/senior-product-designer-business-transcation-platform/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000165021339",
+          "title": "Senior Software Engineer, iOS - Consumer Experience",
+          "url": "https://www.grab.careers/en/jobs/744000165021339/senior-software-engineer-ios-consumer-experience/",
+          "change": "removed"
+        }
+      ],
+      "status": "promoted",
+      "rejection_reason": "",
+      "promoted_event_id": "event-jobs-65e8037f094b54d6"
+    },
+    {
+      "candidate_id": "jobs-e725d499d2821dc2",
+      "entity_id": "shopify",
+      "entity": "Shopify",
+      "region": "全球",
+      "sector": "commerce_saas",
+      "source_type": "jobs_snapshot",
+      "signal_type": "function_buildout",
+      "cluster": "engineering",
+      "window": "2026-W50",
+      "window_start": "2026-12-08",
+      "window_end": "2026-12-08",
+      "detected_at": "2026-12-08T14:03:10.082797+08:00",
+      "baseline_count": 25,
+      "current_count": 25,
+      "added_count": 2,
+      "removed_count": 2,
+      "clusters": {
+        "engineering": 2,
+        "compliance": 1
+      },
+      "removed_clusters": {
+        "engineering": 2,
+        "compliance": 1
+      },
+      "evidence_refs": [
+        {
+          "job_id": "eb62b7c7-e368-4f3a-8cf0-7a9e75b0fc07",
+          "title": "Senior Engineer - Privacy Engineering Remote - Americas",
+          "url": "https://www.shopify.com/careers/senior-engineer-privacy-engineering_eb62b7c7-e368-4f3a-8cf0-7a9e75b0fc07",
+          "change": "added"
+        },
+        {
+          "job_id": "f96be0c6-74b0-4d7f-9384-3ad677b745aa",
+          "title": "Senior Infra Engineer - Events Platform Remote - Americas",
+          "url": "https://www.shopify.com/careers/senior-infra-engineer-events-platform_f96be0c6-74b0-4d7f-9384-3ad677b745aa",
+          "change": "added"
+        },
+        {
+          "job_id": "420e0fb0-a768-4f05-98d4-d8c575845309",
+          "title": "Senior Engineer - Privacy Engineering Remote - Americas",
+          "url": "https://www.shopify.com/careers/senior-engineer-privacy-engineering_420e0fb0-a768-4f05-98d4-d8c575845309",
+          "change": "removed"
+        },
+        {
+          "job_id": "08290809-0e9b-4f8a-9c1a-1d7528e931dc",
+          "title": "Senior Infra Engineer - Events Platform Remote - Americas",
+          "url": "https://www.shopify.com/careers/senior-infra-engineer-events-platform_08290809-0e9b-4f8a-9c1a-1d7528e931dc",
+          "change": "removed"
+        }
+      ],
+      "status": "accumulating",
+      "rejection_reason": "insufficient_cluster_strength",
+      "promoted_event_id": ""
+    },
     {
       "candidate_id": "jobs-6fa917f8f30e1c54",
       "entity_id": "grab",
