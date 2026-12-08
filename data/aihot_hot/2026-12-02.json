@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-02T18:11:39+08:00",
+  "fetched_date": "2026-12-02",
+  "source": {
+    "name": "AIHOT 热点榜",
+    "url": "https://aihot.virxact.com/hot",
+    "note": "过去 48 小时最热的 AI 事件，按精选报道与讨论热度实时排序。本页为全球 AI 视野补充，点击跳转原始来源。"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "title": "Amazon 发布首个开源权重模型 Ergo",
+      "list_title": "Amazon 发布首个开源权重模型 Ergo",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "Amazon Frontier Model Research 发布首个自研开源权重模型 Ergo，权重已上架 Hugging Face，可通过 SGLang 和 vLLM 下载后自行部署。该模型为 1.1 万亿总参数、每 token 激活 550 亿参数的 MoE 模型，面向软件开发与自主智能体，支持 100 万 token 上下文；SGLang 与 Miles 团队称发布当天即提供推理和强化学习后训练支持。\n\nAmazon 称，在 AWS Bedrock 上使用自研 Trainium3 芯片运行时，Ergo 输出速度超过 400 tokens/秒，turbo 模式可达 2,200 tokens/秒。据 IT之家报道，Amazon 还称其比 Kimi K3.1 Pro 快 50%、成本低约 10%，每百万输入 tokens 收费 1 美元、每百万输出 tokens 收费 3 美元。\n\n据 The Decoder 报道，Ergo 附带转售限制：若公司或其关联方在连续 12 个月内合计毛收入超过 2000 万美元，且从事“模型即服务”类业务，须先与 …",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/0ff167e3-98d9-4102-b8fe-9b56fa172386"
+    },
+    {
+      "rank": 2,
+      "title": "Anthropic格密码论文引多方回应：现有加密仍安全",
+      "list_title": "Anthropic格密码论文引多方回应：现有加密仍安全",
+      "heat": null,
+      "heat_change": "↓ 17 %",
+      "sources": [],
+      "summary": "Anthropic 发布四篇格密码理论论文，提出一种量子算法，理论上能比已有方法更快求解 ML-KEM 和 ML-DSA 背后的数学问题。Anthropic 称，该算法只对远大于现实使用的超大密钥成立；对真实密钥长度，它仍显著慢于现有方法，对当今安全系统没有现实影响。\n\n由 21 名密码学家组成的密码学事件审查小组（CIRG）评估认为，该攻击远未达到破解 NIST 后量子标准的程度，ML-KEM 和 ML-DSA 仍然安全；若用于现实参数，所需计算量远超已知攻击，且须依赖极大规模量子计算机。Cloudflare 也发文称，该研究纯属理论，不影响已部署的后量子密码系统。IBM 密码学团队称，该攻击成本随 ring degree 增长明显放缓，属理论密码分析的重要进展。\n\n《华尔街日报》报道称，Claude 似乎仅靠提示词就找到了这一算法，并称若结果成立，正在铺开的紧凑型抗量子加密可能需换用更大密钥的版本；该报道同时指出，攻击需要大型量子计算机且常数过大，目前不构成威胁。a16z 研究合伙人 Justin Thaler 则分析了该算法对格基证明系统的…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/8c2d62ab-5ea6-49e2-9a3c-010dafdd0523"
+    },
+    {
+      "rank": 3,
+      "title": "英伟达联合SpaceX发布太空AI计算平台Kyber Galaxy",
+      "list_title": "英伟达联合SpaceX发布太空AI计算平台Kyber Galaxy",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "英伟达在GTC华盛顿特区发布NVIDIA Space Computing平台，核心是与SpaceX联合设计的Kyber Galaxy轨道数据中心系统，基于Vera Rubin NVL72，通过NVLink连接72块Rubin GPU和36颗Vera CPU，功耗约220kW。英伟达称，该系统把地面服务器的算力密度压缩到约三分之一体积，采用无线缆、抗辐射设计，并通过散热器向太空真空散热。\n\n搭载该系统的轨道数据中心将集成至SpaceX卫星，依靠太阳能供电、部署在近地轨道，具备单粒子翻转恢复能力。英伟达称，Kyber Galaxy预计2027年向客户开放，双方计划2027年通过SpaceX火箭发射。SpaceX称，最具经济吸引力的算力部署地点将是太空。\n\nThe Decoder称，其中许多功能仍在开发中，发布时未给出确定的交付承诺；上述性能与发射安排尚未见实际在轨验证。后续报道对CPU数量有不同说法：Rohan Paul称系统装32颗Vera CPU，与前述36颗不一致。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/f97b9a06-2447-4438-9704-de9f48e34000"
+    },
+    {
+      "rank": 4,
+      "title": "Cursor 更名 Grok Build 并宣布从零重写",
+      "list_title": "Cursor 更名 Grok Build 并宣布从零重写",
+      "heat": null,
+      "heat_change": "↓ 12 %",
+      "sources": [],
+      "summary": "SpaceXSI 宣布将 Cursor 更名为 Grok Build，并称已从零重写，速度提升 3–10 倍、内存占用更低。官方称两个品牌统一为 Grok Build 名称，但保留 Cursor 标志；Cursor 桌面应用现为 Grok Build Desktop，终端中由 Grok Build TUI 运行新的 harness，IDE、云端 agents 和第三方模型照常工作。\n\nMatt Palmer 称工具理念不变，Grok Build 并非只能使用 Grok 模型，用户仍可自选模型。Grok Bot 工程负责人 Lauren Tan 称，重写复用了 Grok Bot 的客户端框架 dune，概念验证由 @paulr_co 用 Projects 中的 agent 集群独自完成，从启动到功能完全对等约 6 周，其余团队随后通过多人 Projects 协作打磨。\n\n据 The Decoder 报道，SpaceXSI 今年 8 月完成对 Cursor 的收购后，将 Cursor 与旗下 AI 编码产品合并到 Grok 品牌下；使用 Cursor…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/f4ad855d-fcbb-4f2a-ac53-d30005635b8c"
+    },
+    {
+      "rank": 5,
+      "title": "Amodei 提 AI 立法五原则，Anthropic 推迟预训练",
+      "list_title": "Amodei 提 AI 立法五原则，Anthropic 推迟预训练",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "Anthropic 首席执行官 Dario Amodei 发布《We Must Pace the Frontier》第二部分，提出五项 AI 立法原则：强制风险评估、独立测试与审计、向评估员开放内部权限、对递归自我改进设限速，以及按能力门槛调控前沿开发节奏。他提议强制 AI 公司在用前沿模型开发下一代模型前等待 60 至 90 天，以确保人类留在决策环中。\n\nAnthropic 自身采取较短的自愿等待期：新训练出的前沿模型 14 天内不得用于辅助研发更强的下一代模型。Amodei 称，公司已将下一代模型预训练从 11 月推迟至少六周至 1 月，以提升模型权重安全与对齐质量；这是主动降速，并非发生安全事故，若 1 月前未达安全标准将继续延后。推迟期间，较小规模的内部研发并未暂停。\n\nAnthropic 同时披露其他自愿行动：暂停前沿模型的广泛发布，并将超过 100 名从事强化学习、预训练和推理的员工转入安全与对齐团队。上述立法建议与公司行动均出自 Amodei 本人的文章，其实际效果尚未得到独立验证。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/03c0909d-80e6-4593-803c-f10a5af664bd"
+    },
+    {
+      "rank": 6,
+      "title": "Google DeepMind 开源细胞响应预测模型 CellGemma",
+      "list_title": "Google DeepMind 开源细胞响应预测模型 CellGemma",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "Google DeepMind 发布开源基础模型 CellGemma，用于预测人类细胞对候选治疗的响应，以 Apache 2.0 许可开放权重，可在 Hugging Face、Google Colab 和 Google AI Studio 获取。据 Google 介绍，模型基于 Gemma 4 E4B 架构，训练数据超过 5.64 亿个细胞状态，覆盖小分子药物、细胞因子、CRISPR 基因扰动和真实治疗四类干预，可在单张工作站 GPU 上本地运行虚拟筛选；MarkTechPost 称完整 bf16 精度约需 18 GB 显存。\n\nGoogle 称，模型规模为上一代模型的 1/6，却比简单统计平均值多捕捉近 50% 的真实生物信号。研究人员与学术伙伴用它运行了超过 100 万次虚拟模拟，覆盖近 2 万个基因和 1.5 万种药物，筛选能让肿瘤细胞表面标志物对免疫系统可见的候选药物；实验室中用候选药物预处理耐药甲状腺癌细胞后，工程化免疫细胞在 48 小时内将其清除。上述性能与实验结果均为发布方说法，尚未见独立验证。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/e5f57401-b8fe-4ac8-8f86-e1fb1251a765"
+    },
+    {
+      "rank": 7,
+      "title": "阶跃星辰发布 Step 5，上线 Qoder、CommandCodeAI 与 OpenRouter",
+      "list_title": "阶跃星辰发布 Step 5，上线 Qoder、CommandCodeAI 与 OpenRouter",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "阶跃星辰正式发布旗舰模型 Step 5，并已在 Qoder、CommandCodeAI 上线，随后以 stepfun/step-5 名称上线 OpenRouter，使用 Step 5 Preview 的开发者可切换到新版本。此前在 Qoder 匿名测试的 HungerG 被确认为 Step 5 早期版本，现已从模型列表下线。在 Qoder 中，用户可在模型选择器选用 Step 5，限时发布价为 0.18x Credits（六折）；在 CommandCodeAI 上，Step 5 定位为面向智能体工作的旗舰模型，MOAT 会员可享 10% 折扣。\n\n阶跃星辰称，Step 5 提供 1M token 上下文窗口，总参数 600B、激活参数 27B，支持多模态，成本优于 Kimi K3.1 Pro 与 Qwen4 Max，并称开放权重即将发布。其 API 支持接入现有智能体框架，定价为每 1M tokens 输入 $1.00（缓存未命中）、$0.10（缓存命中）、输出 $2.70。\n\n阶跃星辰公布的评测显示，Step 5 在 Artificial An…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/3149d335-2d9b-4de3-a506-e8ee14bacdbf"
+    },
+    {
+      "rank": 8,
+      "title": "AWS 推出 Quick 三款 AI 办公应用",
+      "list_title": "AWS 推出 Quick 三款 AI 办公应用",
+      "heat": null,
+      "heat_change": "↓ 18 %",
+      "sources": [],
+      "summary": "亚马逊 AWS 扩展其 AI 工作助手 AWS Quick，新增文字处理 Quick Docs、表格 Quick Sheets 和演示文稿 Quick Slides，让员工与 AI 智能体在云端共同编辑文件，直接对标微软 365 和谷歌 Workspace。智能体可在文件内更新项目、回复评论、调整演示文稿，并以独立光标显示操作位置；编辑建议须由用户接受或拒绝，每次修改记录操作者和信息来源。\n\nQuick Docs 将于 12 月向客户提供预览版，Quick Sheets 和 Quick Slides 的预览版则要等到 2027 年 1 月。\n\n定价说法不一：TechCrunch 称 AWS Quick 起价为每用户每月 20 美元；The Decoder 称三款应用包含在现有的每月 20 美元和 40 美元套餐中；Ars Technica 则称用户须订阅 AWS Quick，对企业客户起价为每用户每月 3 美元。The Verge 表示已询问亚马逊这些应用在预览期结束后是否仅限 AWS 客户使用，尚未得到答复。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/5fd6c55d-2625-4c34-b193-0d3f9321e118"
+    },
+    {
+      "rank": 9,
+      "title": "DeepSeek开源昇腾平台生产级推理代码",
+      "list_title": "DeepSeek开源昇腾平台生产级推理代码",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "DeepSeek 于 12 月 1 日开源 DeepInfer 在华为昇腾平台上的生产级推理代码，对核心算子、通信与内存管理、推理流程与任务调度做了系统性优化。\n\nDeepSeek 称，这套代码已承接 DeepSeek V4.1 Flash 的大规模用户流量，在昇腾上实现全球第一梯队的低延迟和经济性；IT之家报道称，DeepSeek-V4.1-Flash 线上首字时延 P50 为 277ms。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/ce060ce8-bcba-430b-b64b-ea0bb9cb2991"
+    },
+    {
+      "rank": 10,
+      "title": "巴菲特去世 价值投资翻篇了 接下来都是人做选择 Agent 交易✨",
+      "list_title": "巴菲特去世 价值投资翻篇了 接下来都是人做选择 Agent 交易✨",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "报道称巴菲特去世，并由此提出“价值投资翻篇”，认为接下来的投资决策将由人来选择、由 Agent 执行交易。报道未给出这一判断的具体依据或可验证的效果。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/3fd02cda-94e2-4fec-88ff-4523c3527f66"
+    }
+  ]
+}

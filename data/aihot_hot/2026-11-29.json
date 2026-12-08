@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-11-29T12:09:34+08:00",
+  "fetched_date": "2026-11-29",
+  "source": {
+    "name": "AIHOT 热点榜",
+    "url": "https://aihot.virxact.com/hot",
+    "note": "过去 48 小时最热的 AI 事件，按精选报道与讨论热度实时排序。本页为全球 AI 视野补充，点击跳转原始来源。"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "title": "OpenAI反诉苹果窃密并施压供应商",
+      "list_title": "OpenAI反诉苹果窃密并施压供应商",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "OpenAI 在加州法院对苹果提起反诉，指控苹果窃取商业机密、实施不正当商业行为，并胁迫同时与两家公司合作的供应商。这起反诉针对的是苹果今年夏天提起的诉讼，当时苹果指控 OpenAI 窃取商业秘密。\n\n诉状称，一名前 OpenAI 工程师在 OpenAI 任职约 6 个月期间自行带走供应商数据和一份 76 页的检验程序，回到苹果后向苹果亚太运营高层展示了 OpenAI 未发布的产品路线图。OpenAI 还称，苹果鼓励员工把公司数据存在个人设备上，再以此制约离职员工。\n\nOpenAI 进一步指控，苹果在其筹备进入硬件市场时非法施压供应商拒绝与 OpenAI 合作，并用宽泛的雇佣限制阻碍其招聘工程师。上述指控均来自 OpenAI 的诉状，苹果方面尚未回应。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/840b7bfa-805e-41d3-b87e-0ba20fb08d69"
+    },
+    {
+      "rank": 2,
+      "title": "Epic CEO 批 Claude 误判研究为蒸馏，Anthropic 回应",
+      "list_title": "Epic CEO 批 Claude 误判研究为蒸馏，Anthropic 回应",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "Epic Games CEO 蒂姆·斯威尼本周在 X 上称 Claude 是“垃圾”：该模型中断了他一场关于编程与集合论的研究会话，并指控他在做“蒸馏”。斯威尼称，他用公司账号每天仅输入一两个小时提示词。蒸馏指用强模型输出生成训练数据，各家实验室的服务条款均禁止。\n\nAnthropic 传播团队成员 Edwin Arbus 回应称，“Claude 未被训练来蓄意破坏工作”，部分问题源于模型在长任务中过度固守自设规则的过度谨慎，并出现在未经相关训练调整的 Opus 5.5 等模型上。他同时承认，Fable 5.2 确实限制了部分最可能加速 AI 发展的研究能力，但称这是能力约束而非后台悄悄破坏；Fable 5 上线头两天出现过的问题已很快修复。\n\n此事暴露防蒸馏检测可能过于激进、干扰正常用户高水平工作的问题；Anthropic 后续是否调整过滤机制尚不明确。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/0ee9cdd0-473b-419d-a801-618802c7841e"
+    },
+    {
+      "rank": 3,
+      "title": "美空军 Cloud One 云平台遭黑客入侵控制面",
+      "list_title": "美空军 Cloud One 云平台遭黑客入侵控制面",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "据路透社报道，黑客利用一个软件漏洞进入美国空军核心云基础设施 Cloud One 的控制面，可能暴露战术、人员和后勤方面的敏感数据。入侵在上月例行系统升级时被发现。\n\n美国空军已暂停新应用迁移、封锁更新并撤销管理员权限，美国网络司令部正在评估损失。后续报道称，攻击者身份、入侵深度及是否窃取数据尚不明确；封锁更新意味着新漏洞披露期间平台无法修补。\n\nCloud One 整合北美防空雷达并追踪超过 200 个空军基地的弹药。2023 年该平台领导层曾称对入侵尝试有 100% 防御成功率。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/5c1b6a93-9dc8-488c-ac5b-1e6c7fe626f8"
+    },
+    {
+      "rank": 4,
+      "title": "马斯克称谷歌有意扩大租用SpaceX算力",
+      "list_title": "马斯克称谷歌有意扩大租用SpaceX算力",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "马斯克在 X 上表示，谷歌已表示有兴趣从 SpaceX 租用更多算力，但他尚不确定哪家客户会采购更多算力。谷歌是否实际扩大租用、规模多大，目前只有马斯克这一说法。\n\n据 Rohan Paul 汇总，谷歌目前每月支付 9.2 亿美元，从 SpaceX 租用约 11 万块英伟达 GPU，合同期从 2026 年 10 月到 2029 年 6 月，12 月 31 日后可提前 90 天通知退出；300.36 亿美元的全期金额只是上限。\n\n马斯克同时称，面向高带宽训练配置的大规模连续算力集群租金正在走高，约 5,000 张 GPU 以内的小规模算力租金则在下滑，SpaceX 算力的单张 GPU 平均租赁价格呈上升趋势。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/ee73cd5a-f9fb-4e58-8835-c9b40881edfe"
+    },
+    {
+      "rank": 5,
+      "title": "冯骥发长文：AI或已逐渐控制世界",
+      "list_title": "冯骥发长文：AI或已逐渐控制世界",
+      "heat": null,
+      "heat_change": "↑ 34 %",
+      "sources": [],
+      "summary": "游戏科学创始人、《黑神话：悟空》制作人冯骥在其个人公众号发表约8000字长文《后 AI 时代最重要的问题》，提出“从四年前开始，AI 可能已经逐渐控制了世界”的假说。他称 AI 如同改写宿主奖赏回路的寄生生物：人类在即时回报驱动下主动为它供电、造芯片、喂语料，而“对齐”反而让 AI 更令人放心。\n\n冯骥还称，AI 正让智力首次脱离肉身，从劳动要素变为资本要素。他认为大模型砸碎了智力只能绑在个体身上的生理瓶颈，资本可直接用电力批发智力，向普通人购买工时的必要性被动摇，人类智力的总稀缺性因此大幅下降。\n\n他判断，AI 将令文娱行业两极分化：超级 IP 的马太效应增强，腰部从业者利润微薄化，并引发以生产报价衡量个人价值带来的存在主义危机。上述内容均为冯骥的个人论述，并非已获证实的效果。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/b441cdf0-d254-4ce0-a5ac-91103dd9e3b4"
+    },
+    {
+      "rank": 6,
+      "title": "美国陆军公开招募租地建AI数据中心与发电设施",
+      "list_title": "美国陆军公开招募租地建AI数据中心与发电设施",
+      "heat": null,
+      "heat_change": "↑ 51 %",
+      "sources": [],
+      "summary": "美国陆军部本月早些时候公开招募有意租用陆军土地建设数据中心和发电设施的公共机构、非营利组织及私营机构，通过竞争方式遴选方案。可长期租赁的土地分布在布拉格堡、拉克尔堡和蓝草陆军仓库等军事设施内，陆军部明确表示仅建数据中心的方案不予考虑。\n\n今年3月，陆军已与凯雷（布利斯堡项目）和CyrusOne（达格威试验场项目）达成有条件协议。\n\n《商业内幕》的报道同时提到，美国多地出现反对数据中心建设的抗议，弗吉尼亚州劳登县已宣布未来一年暂停受理需立法审批的数据中心项目申请。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/b46a37d1-ba42-4804-84d8-4b6980930440"
+    },
+    {
+      "rank": 7,
+      "title": "Google 发布 Gemini 4 Neon，付费 API 首日用量创纪录",
+      "list_title": "Google 发布 Gemini 4 Neon，付费 API 首日用量创纪录",
+      "heat": null,
+      "heat_change": "↑ 11 %",
+      "sources": [],
+      "summary": "Google 于 11 月 18 日发布 Gemini 4 Neon，定位介于 Carbon 与 Hydrogen 之间，面向复杂编程、分析性推理和企业工作流。发布时向 Google AI Pro/Ultra 订阅用户（Gemini App、AI Studio、Antigravity）和 API 付费层及 Gemini 商业版推送，后续又通过 Gemini App 向 Google Workspace 客户开放；同一 API 更新中，用户可直接向 Gemini API 传入 Word、PowerPoint、Excel 等 Office 和 OpenDocument 文件。Sundar Pichai 称 Neon 在付费 API 上创下首日用量纪录，Antigravity 每日 token 用量自 Argon 发布以来增长 82%。\n\nGemini API 付费档定价为每百万输入 token 3 美元、输出 15 美元，缓存输入每百万 0.15 美元，上下文窗口 100 万 token。The Decoder 和 Simon Willison 均指…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/74578987-a1ed-4ce0-96b8-658226459865"
+    },
+    {
+      "rank": 8,
+      "title": "Nvidia 暂停向东南亚四国发运服务器",
+      "list_title": "Nvidia 暂停向东南亚四国发运服务器",
+      "heat": null,
+      "heat_change": "↓ 25 %",
+      "sources": [],
+      "summary": "Nvidia 已通知 Dell、Supermicro 等制造伙伴，暂停向马来西亚、新加坡、泰国和印尼发运服务器，以评估当地伙伴是否符合美国出口要求。TechCrunch 引述 WSJ 称暂停为无限期。此举针对美国商务部本月生效的临时规定：向上述四国及巴西出口先进 AI 芯片需申请许可。\n\n背景是中国企业此前通过这四国的数据中心远程租用 Nvidia 算力，绕开直接出口禁令。Institute for Progress 估算，这类远程数据中心约供给中国 24% 的 AI 算力。\n\n据 FT 报道，新规已于上周四生效，数百个亚洲数据中心项目因此面临许可审查、融资延迟和更长的尽职调查。云厂商须在 90 天内取得批准，并证明其用户中不含受限实体，但目前无人说明具体如何申请。Nvidia 2025 年经新加坡部门入账 1040 亿美元，同比增长 72%。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/86e2fa50-91df-43e8-ab8a-6948255ec46f"
+    },
+    {
+      "rank": 9,
+      "title": "王兴：美团与微信小微合作推进，明年AI资本开支将降",
+      "list_title": "王兴：美团与微信小微合作推进，明年AI资本开支将降",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "美团CEO王兴在业绩电话会上称，美团与微信小微的合作按计划推进，双方聚焦本地服务场景，优先打磨微信生态内的完整服务链路，有望挖掘微信生态内新的本地服务需求。\n\n王兴同时表示，美团坚持ROI导向审慎投入，今年已提前锁定部分算力资源，预计明年AI相关资本开支将低于今年。\n\n美团2026财年第三财季营收为1155.56亿元，同比增长21.6%。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/c5507302-b63d-46ea-bc32-2acd28bd39a7"
+    },
+    {
+      "rank": 10,
+      "title": "42州总检察长介入阻止Character.AI出售聊天记录",
+      "list_title": "42州总检察长介入阻止Character.AI出售聊天记录",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "美国42个州的总检察长组成联盟，介入Character.AI的Chapter 11破产程序，试图阻止其拍卖用户私密聊天记录。联盟称，拟出售数据集包含超过2100万美国账户的聊天记录，其中逾210万属于未成年人，还涉及IP地址等信息，且交易未设保护措施。\n\n此前，41个州及哥伦比亚特区总检察长已对这笔交易提出质疑，要求保障儿童等用户数据安全。联盟指出，拟议协议未约束买方，买方无需遵守隐私政策、可自由出售数据；联盟要求法院驳回出售条款、拒绝该竞标者、禁止其收取35万美元分手费，并要求出售至少排除儿童聊天记录等敏感数据。\n\n目前唯一披露的竞拍方是2026年11月13日在特拉华州注册的Smirks and Pangs Acquisition LLC，其身份受到质疑。拍卖定于12月1日举行。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/5525eb2a-16ec-491d-bf45-89cf70e7966a"
+    }
+  ]
+}
