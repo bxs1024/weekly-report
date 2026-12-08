@@ -47,15 +47,29 @@ class _EnvIsolated(unittest.TestCase):
 
 
 class TestValvesOff(_EnvIsolated):
-    def test_off_writes_nothing(self):
-        """分闸关 → all_events 一个字段都不多，metrics 里也不留痕。"""
+    def test_off_writes_no_event_field_but_leaves_shutdown_evidence(self):
+        """分闸关 → 事件上一个字段都不多；metrics 只留一条「本层被主动关停」的凭证。
+
+        为什么不再要求 metrics 为空（2026-12-08 改）：留空的话 run_metrics 里没有
+        ai_scoring 这一块，健康检查只能报「查不到 ai_scoring.scored 埋点」——
+        「主动关了」和「埋点坏了」长得一模一样。以前分闸只在救火时关一下，这行
+        告警还有用；现在日常停用 7 天，它会天天刷，刷成墙纸。
+        rule_checks 里 `enabled=False 不算空转` 的分支本来就是为这件事写的，
+        但产线从没写过这个字段，那条分支一直是死代码。
+
+        留凭证不碰任何事件数据，所以「关掉后产物与改动前一致」这条仍然成立。
+        """
         os.environ['AI_SCORE_ENABLED'] = '0'
         events = _sample()
         before = [dict(e) for e in events['2026-10-06']]
         metrics = {}
         fetch_news._run_ai_scoring(events, metrics)
-        self.assertEqual(events['2026-10-06'], before)
-        self.assertEqual(metrics, {})
+        self.assertEqual(events['2026-10-06'], before, '关掉时事件字段必须一个不多')
+        self.assertEqual(set(metrics), {'ai_scoring'},
+                         '关掉时只许留关停凭证，不许有其他痕迹')
+        self.assertIs(metrics['ai_scoring']['enabled'], False)
+        self.assertEqual(metrics['ai_scoring']['scored'], 0)
+        self.assertEqual(metrics['ai_scoring']['failed'], 0)
 
 
 class TestScoringPass(_EnvIsolated):

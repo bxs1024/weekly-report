@@ -53187,7 +53187,7 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
         <div class="m-overline">更新日志</div>
         <div class="m-headline-row">
           <h2 class="m-title-sec">产品变更记录</h2>
-          <span class="m-head-meta">64 条记录</span>
+          <span class="m-head-meta">65 条记录</span>
         </div>
       </div>
       <div class="u-layout">
@@ -53195,6 +53195,26 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
           <div class="u-list">
 
             <div class="u-card open">
+              <button class="u-head" type="button">
+                <span class="u-copy">
+                  <h3>先装电表再谈省钱：把 AI 的每一笔花销记到任务名下</h3>
+                  <small>2026-12-08 · 成本优化 · 已完成</small>
+                </span>
+                <span class="u-ver">V6.9<span class="u-caret">›</span></span>
+              </button>
+              <div class="u-body">
+                <div class="u-tags">
+                  <span class="p-lbl p-lbl-green">成本优化</span>
+                  <span class="p-lbl">已完成</span>
+                </div>
+                <p>要砍 AI 费用，得先有真账单；而在此之前，这个站根本不知道自己一天花了多少钱。全站有 6 个地方会真的向外付钱调模型，之前一个都没记账——相当于一家店有六个收银台，只有其中一个装了抽屉，月底盘账永远对不平。本轮把这 6 个收银台全部接上同一个账本：每次请求都记下它是替哪件活花的、用的哪个模型、进出多少 token、花了几秒、成没成。同一轮里还停掉了日常的「一件事让 AI 打两遍分」：这套分攒了 30 次运行、1138 次付费调用，而页面从上到下没有任何一处读过它，等于每天付钱生产一批没人看的报表。页面展示与采集逻辑一个字未改。</p>
+
+                <ul><li>6 个付费出口统一记账：深度分析 4 个通道 + 通用问答 + 热点榜 AI 兜底，每次请求记录任务名、模型、进/出/缓存 token、耗时与成败，汇总写进当日运行记录</li><li>日常停掉 AI 双评分：30 次运行累计 569 条打分、1138 次付费调用，而 ai_score_avg 在页面、选择器、模板里引用为 0；代码保留，需要时手动触发即可复跑</li><li>补 10 条测试，其中一条是静态扫描：今后任何新增的付费调用点如果忘了写「这笔钱算哪件活」，测试直接失败，不会静默记成一个笼统的名字</li><li>两条反事实验证：摘掉一个出口的埋点、摘掉一个调用点的任务名，对应测试都真的报错，不是「装了但没通电」</li><li>顺手修好一个连语法都过不去的旧工具脚本（上一轮重构时缩进被改坏，全仓无引用，一直没人发现）</li><li>本轮不改页面、不改采集范围、不改排序：所有改动都在「记账」和「开关」两层，产物与改动前逐字节一致</li></ul>
+
+              </div>
+            </div>
+
+            <div class="u-card">
               <button class="u-head" type="button">
                 <span class="u-copy">
                   <h3>给运行装两盏灯，让账本下限自己长</h3>

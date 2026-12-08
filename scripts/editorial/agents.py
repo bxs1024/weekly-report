@@ -70,7 +70,7 @@ def rewrite_titles_for_display(events):
 
         for api in apis:
             try:
-                resp = _post_chat(api, prompt, max_tokens=1024, temperature=0.1, timeout=(10, 20))
+                resp = _post_chat(api, prompt, max_tokens=1024, temperature=0.1, timeout=(10, 20), task='rewrite')
                 if resp.status_code != 200:
                     print(f"  ⚠️ AI改写标题 {api['name']} HTTP {resp.status_code}，尝试下一个")
                     continue
@@ -148,7 +148,7 @@ def build_daily_ai_summary(today_events, summary_date=None):
 
     for api in apis:
         try:
-            resp = _post_chat(api, prompt, max_tokens=512, temperature=0.3, timeout=(10, 20))
+            resp = _post_chat(api, prompt, max_tokens=512, temperature=0.3, timeout=(10, 20), task='trend')
             if resp.status_code != 200:
                 print(f"  ⚠️  趋势分析 {api['name']} 返回 {resp.status_code}，尝试下一个")
                 continue
@@ -215,7 +215,7 @@ def ai_quality_judge(events):
         results = None
         for api in apis:
             try:
-                resp = _post_chat(api, prompt, max_tokens=1024, temperature=0.1, timeout=(10, 15))
+                resp = _post_chat(api, prompt, max_tokens=1024, temperature=0.1, timeout=(10, 15), task='quality')
                 if resp.status_code != 200:
                     continue
                 text = resp.json()['choices'][0]['message']['content']

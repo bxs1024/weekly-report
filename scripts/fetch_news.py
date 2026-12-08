@@ -38,6 +38,12 @@ try:
 except ImportError:
     from scripts import ai_scoring
 
+# 用量电表：走模块引用而不是 from ... import（P4 铁律：值绑定会让 monkeypatch 静默失效）。
+try:
+    from providers import llm as _llm
+except ImportError:
+    from scripts.providers import llm as _llm
+
 # 仓库路径锚定 __file__，不依赖调用进程 CWD（见 docs/ARCHITECTURE.md「路径锚定仓库根」）。
 # 裸相对路径 'data/...' 只在 CWD=仓库根 时正确；从 scripts/ 直接运行脚本或测试时
 # 会指向 scripts/data/，读出空数据或抛 FileNotFoundError。
@@ -392,10 +398,19 @@ def _window_events(all_events, days):
 def _run_ai_scoring(all_events, run_metrics):
     """P2：对窗口内还没评过的事件跑 AI 双评分，并排落库（不替换程序分）。
 
-    安全阀 AI_SCORE_ENABLED 默认开；关掉则整层跳过，一个字段都不写。
+    安全阀 AI_SCORE_ENABLED 默认开；关掉则整层跳过，事件上一个字段都不写，
+    只在 run_metrics 留一条 enabled=False 的关停凭证（让健康检查分得清「关了」
+    和「埋点坏了」——这两件事长得一样的话，告警就退化成墙纸）。
     评分只排序不过滤，失败也不影响事件入库。
     """
     if not ai_scoring.ai_score_enabled():
+        # 显式把「本层被主动关闭」记进 metrics。不记的话 run_metrics 里没有
+        # ai_scoring 这一块，健康检查只能一直报「查不到 ai_scoring.scored 埋点」——
+        # 分不清「关了」和「埋点坏了」，这行告警就退化成墙纸。
+        # score_events 在 enabled=False 时直接返回 {scored:0, ..., enabled:False}，
+        # 不会发起任何请求；rule_checks 见到 enabled=False 会跳过空转判定。
+        run_metrics['ai_scoring'] = ai_scoring.score_events([])
+        print("  🧮 AI 双评分：已关闭（AI_SCORE_ENABLED=0），本层不发起任何请求")
         return
     targets = [e for e in _window_events(all_events, SCORE_WINDOW_DAYS)
                if e.get('ai_score_avg') is None]
@@ -413,6 +428,7 @@ def _run_ai_scoring(all_events, run_metrics):
 def main():
     today = _cn_today()
     run_started = _cn_now()
+    _llm.reset_usage()
     run_metrics = {
         'run_id': run_started.strftime('%Y%m%d-%H%M%S'),
         'date': today,
@@ -899,6 +915,7 @@ def main():
     # _fact_ledger 由 _load_fact_ledger() 重新绑定，必须读模块内的实时值，
     # 不能用转发层那份 import 时快照（见上方 dedupe re-export 说明）。
     print(f"  📒 事实评分账本：{len(dedupe._fact_ledger)} 个指纹")
+    run_metrics['ai_usage'] = _llm.usage_summary()
     run_metrics['finished_at'] = _cn_now().isoformat()
     run_metrics['history'] = {
         'total_events': sum(len(v) for v in all_events.values()),
@@ -941,6 +958,11 @@ def main():
             build_daily_ai_summary(summary_events, summary_date)
     else:
         print("  📊 今日无新增入库事件，跳过 AI 趋势分析")
+
+    # 趋势分析发生在首次写 metrics 之后，补记它的用量再覆盖同一条记录；
+    # 否则 run_metrics.ai_usage 会漏掉这一次调用（write_run_metrics 按 run_id 替换）。
+    run_metrics['ai_usage'] = _llm.usage_summary()
+    write_run_metrics(run_metrics)
 
 if __name__ == '__main__':
     main()

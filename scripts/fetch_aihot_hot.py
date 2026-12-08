@@ -258,7 +258,8 @@ def _ai_extract(text):
     prompt = _AI_PROMPT.format(text=text[:12000])
     for api in apis:
         try:
-            resp = _llm._post_chat(api, prompt, max_tokens=2000, temperature=0, timeout=(10, 60))
+            resp = _llm._post_chat(api, prompt, max_tokens=2000, temperature=0,
+                                   timeout=(10, 60), task='aihot')
             if resp.status_code != 200:
                 print(f"  ⚠️ AI 兜底 {api['name']} 返回 {resp.status_code}，尝试下一个")
                 continue

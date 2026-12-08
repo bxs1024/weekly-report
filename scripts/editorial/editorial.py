@@ -133,7 +133,7 @@ def build_weekly_editorial(themes, period_id, cache_key=None, allow_ai=True):
     for api in apis:
         try:
             # 每通道单发：超时说明该通道当前干不了这活，等更久只会放大总时长，直接换下一通道
-            resp = _llm._post_chat(api, prompt, max_tokens=1400, temperature=0.3, timeout=(10, 60))
+            resp = _llm._post_chat(api, prompt, max_tokens=1400, temperature=0.3, timeout=(10, 60), task='editorial-weekly')
             if resp.status_code != 200:
                 print(f"  ⚠️  周报编辑 {api['name']} 返回 {resp.status_code}，尝试下一个")
                 continue
@@ -223,7 +223,7 @@ def build_monthly_editorial(trends, period_id, cache_key=None, allow_ai=True):
     for api in apis:
         try:
             # 每通道单发：超时说明该通道当前干不了这活，等更久只会放大总时长，直接换下一通道
-            resp = _llm._post_chat(api, prompt, max_tokens=1700, temperature=0.3, timeout=(10, 60))
+            resp = _llm._post_chat(api, prompt, max_tokens=1700, temperature=0.3, timeout=(10, 60), task='editorial-monthly')
             if resp.status_code != 200:
                 print(f"  ⚠️  月报编辑 {api['name']} 返回 {resp.status_code}，尝试下一个")
                 continue

@@ -32,6 +32,66 @@ except ImportError:
 _LLM_SESSION = requests.Session()
 _LLM_SESSION.trust_env = False
 
+# ─── 用量电表 ──────────────────────────────────────────────────
+# 本模块是唯一发起付费请求的地方，但出口有 5 个：minimax / ark / deepseek /
+# doubao / _post_chat。只在 _post_chat 埋点会漏掉深度分析（费用最大的一笔），
+# 所以 5 个出口统一记账。只记录，不改变请求与响应行为；解析失败记 0，不抛。
+_USAGE = []
+
+
+def reset_usage():
+    """清空本次运行的用量记录（测试与每次采集开始时调用）。"""
+    _USAGE.clear()
+
+
+def usage_records():
+    return list(_USAGE)
+
+
+def _record_usage(task, model, resp, elapsed_ms):
+    """从响应里取 usage 记一笔。任何解析异常都不影响主流程。"""
+    try:
+        payload = resp.json()
+        usage = payload.get('usage') if isinstance(payload, dict) else {}
+        usage = usage or {}
+    except Exception:
+        usage = {}
+    details = usage.get('prompt_tokens_details') or {}
+    _USAGE.append({
+        'task': task or 'unknown',
+        'model': model or '',
+        'prompt_tokens': int(usage.get('prompt_tokens') or 0),
+        'completion_tokens': int(usage.get('completion_tokens') or 0),
+        'cached_tokens': int(details.get('cached_tokens') or usage.get('cached_tokens') or 0),
+        'total_tokens': int(usage.get('total_tokens') or 0),
+        'elapsed_ms': int(elapsed_ms),
+        'ok': getattr(resp, 'status_code', 0) == 200,
+    })
+
+
+def usage_summary():
+    """按任务/模型汇总，写入 run_metrics['ai_usage'] 供 7 天账单对账。"""
+    by_task, by_model = {}, {}
+    for rec in _USAGE:
+        for bucket, key in ((by_task, rec['task']), (by_model, rec['model'])):
+            item = bucket.setdefault(key, {
+                'calls': 0, 'prompt_tokens': 0,
+                'completion_tokens': 0, 'total_tokens': 0,
+            })
+            item['calls'] += 1
+            item['prompt_tokens'] += rec['prompt_tokens']
+            item['completion_tokens'] += rec['completion_tokens']
+            item['total_tokens'] += rec['total_tokens']
+    return {
+        'calls': len(_USAGE),
+        'prompt_tokens': sum(r['prompt_tokens'] for r in _USAGE),
+        'completion_tokens': sum(r['completion_tokens'] for r in _USAGE),
+        'cached_tokens': sum(r['cached_tokens'] for r in _USAGE),
+        'total_tokens': sum(r['total_tokens'] for r in _USAGE),
+        'by_task': by_task,
+        'by_model': by_model,
+    }
+
 # 总闸：AI 请求的最终开关。只决定「发不发出去」，不改变任何逻辑分支——
 # 关掉后 _chat_api_candidates() 返回空，等价于没配 key。
 AI_CALLS_ENABLED_ENV = 'AI_CALLS_ENABLED'
@@ -93,7 +153,9 @@ def analyze_events_minimax(items):
 
     for attempt in range(3):
         try:
+            _started = time.time()
             resp = session.post(url, headers=headers, json=payload, timeout=60)
+            _record_usage('analysis-minimax', model, resp, (time.time() - _started) * 1000)
             if resp.status_code == 429:
                 wait = (attempt + 1) * 10
                 print(f"  ⚠️  MiniMax API 配额耗尽（429），等待 {wait}s 后重试...")
@@ -228,7 +290,9 @@ def analyze_events_ark(items):
     for attempt in range(2):
         try:
             # 关思考后响应快；60s 余量覆盖网络波动与长正文生成
+            _started = time.time()
             resp = _LLM_SESSION.post(url, headers=headers, json=payload, timeout=(10, 60))
+            _record_usage('analysis', model, resp, (time.time() - _started) * 1000)
             if resp.status_code == 429:
                 wait = (attempt + 1) * 10
                 print("  ⚠️  方舟 API 配额耗尽（429），等待 " + str(wait) + "s 后重试...")
@@ -316,7 +380,9 @@ def analyze_events_deepseek(items):
 
     for attempt in range(2):
         try:
+            _started = time.time()
             resp = _LLM_SESSION.post(url, headers=headers, json=payload, timeout=(10, 20))
+            _record_usage('analysis', model, resp, (time.time() - _started) * 1000)
             if resp.status_code == 429:
                 wait = (attempt + 1) * 10
                 print("  ⚠️  DeepSeek API 配额耗尽（429），等待 " + str(wait) + "s 后重试...")
@@ -430,7 +496,9 @@ def analyze_events_doubao(items):
 
     for attempt in range(2):  # 最多重试1次（快速降级到程序生成）
         try:
+            _started = time.time()
             resp = _LLM_SESSION.post(url, headers=headers, json=payload, timeout=(10, 90))  # 90s 超时（给冷启动留足时间）
+            _record_usage('analysis', model, resp, (time.time() - _started) * 1000)
             if resp.status_code == 429:
                 wait = (attempt + 1) * 10
                 print("  ⚠️  豆包 API 配额耗尽（429），等待 " + str(wait) + "s 后重试...")
@@ -559,7 +627,7 @@ def _chat_api_candidates():
         })
     return apis
 
-def _post_chat(api, prompt, max_tokens=1024, temperature=0.1, timeout=(10, 20)):
+def _post_chat(api, prompt, max_tokens=1024, temperature=0.1, timeout=(10, 20), task='chat'):
     payload = {
         "model": api['model'],
         "messages": [{"role": "user", "content": prompt}],
@@ -573,4 +641,8 @@ def _post_chat(api, prompt, max_tokens=1024, temperature=0.1, timeout=(10, 20)):
         "Authorization": "Bearer " + api['key'],
         "Content-Type": "application/json"
     }
-    return _LLM_SESSION.post(api['url'], headers=headers, json=payload, timeout=timeout)
+    _started = time.time()
+    resp = _LLM_SESSION.post(api['url'], headers=headers, json=payload, timeout=timeout)
+    _record_usage(task, api.get('model') or api.get('name') or '', resp,
+                  (time.time() - _started) * 1000)
+    return resp

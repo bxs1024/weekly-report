@@ -179,6 +179,11 @@ jobs:
           ARK_MODEL: ${{ secrets.ARK_MODEL }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           DOUBAO_API_KEY: ${{ secrets.DOUBAO_API_KEY }}
+          # 日常停掉 AI 双评分（2026-12-08）。理由：30 次运行累计 569 条、
+          # 1138 次付费调用，而 ai_score_avg 在产品层引用为 0（页面/选择器/模板
+          # 全都不读它），回测 corr=0.306、每日前 5 与程序分打平。代码保留，
+          # 只是不跑；需要时手动 workflow_dispatch 并覆盖此变量即可复跑。
+          AI_SCORE_ENABLED: '0'
 
       - name: Debug environment
         run: |

@@ -7,7 +7,9 @@
 
 本站差异（docs/plans/2026-10-06-aihot-methodology-refactor.md 决策 3）：
 - **过渡期程序分仍是主排序轴**，AI 双评分只落库并排对比，不改变现有展示顺序。
-- 用 `AI_SCORE_ENABLED` 安全阀控制；关闭时行为与改动前完全一致。
+- 用 `AI_SCORE_ENABLED` 安全阀控制；关闭时**事件上一个字段都不写**，产物与改动前
+  完全一致，只在 run_metrics 留一条 `{'enabled': False}` 凭证（否则健康检查分不清
+  「主动关了」和「埋点坏了」，见 T-2026-12-08-006）。
 
 输出字段（写在事件上，不改动既有字段）：
     ai_score_1 / ai_score_2 / ai_score_avg / ai_score_model / ai_score_prompt_version
@@ -98,7 +100,7 @@ def _call_once(system, material, api, model_name, pass_index):
     body = system + "\n\n待评材料：\n" + json.dumps(material, ensure_ascii=False) + "\n\n只返回 JSON。"
     from providers.llm import _post_chat  # 直连真实模块（P4）；不走 fetch_news 转发层
 
-    resp = _post_chat(api, body, max_tokens=32, temperature=0.0, timeout=(10, 60))
+    resp = _post_chat(api, body, max_tokens=32, temperature=0.0, timeout=(10, 60), task='score')
     if resp.status_code != 200:
         raise RuntimeError(f'HTTP {resp.status_code}')
     text = resp.json()['choices'][0]['message']['content'].strip()
