@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T12:50:00+08:00",
-  "fetched_date": "2026-12-07",
+  "generated_at": "2026-12-08T09:20:25+08:00",
+  "fetched_date": "2026-12-08",
   "source": {
     "name": "AIHOT 热点榜",
     "url": "https://aihot.virxact.com/hot",
@@ -9,113 +9,113 @@
   "items": [
     {
       "rank": 1,
-      "title": "八家科技公司支持后量子密码迁移，OpenAI与Anthropic披露模型发现密码学弱点",
-      "list_title": "八家科技公司支持后量子密码迁移，OpenAI与Anthropic披露模型发现密码学弱点",
+      "title": "阿里 HappyWan 上线多平台，fal 推 Prime 版并限时免费",
+      "list_title": "阿里 HappyWan 上线多平台，fal 推 Prime 版并限时免费",
       "heat": null,
-      "heat_change": "↓ 12 %",
+      "heat_change": "↑ 71 %",
       "sources": [],
-      "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 与 Oracle 发表联合声明，支持美国政府敦促各组织迁移至 NIST 后量子密码（PQC）标准算法并尽快加速迁移；声明称这些公司正协助各组织与政府在互联网上落实这一变更，但未给出具体时间表或分工。\n\n背景是美国 NSA、CISA 和 ONCD 警告 AI 模型可能威胁支撑现有加密系统的数学问题，但同时表示目前不存在迫在眉睫的大范围威胁。Anthropic 与 OpenAI 随后联合声明称，两家在测试未发布模型时各自独立发现部分互联网密码学弱点，根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁；两家已限制相关发现的访问、收紧最强模型的安全措施，且不公开方法与确切发现时间，并加强对商用及内部模型的防护，防止其被用于开发针对广泛使用密码学的新攻击。The Decoder 报道称，两家把采用 NIST 后量子标准的计划提前到 2027 年上半年，关键系统将更早切换。\n\nCloudflare CEO Matthew…",
+      "summary": "阿里巴巴 12 月 8 日推出视频生成模型 HappyWan，称单次原生生成最长 45 秒、最多接收 70 个参考素材（50 张图片、10 个视频、10 个音频）。IT之家报道称其 API 价格最低每秒 0.3 元，45 秒成片约 13.5 元起，并已在官网、千问 AI 平台、千问办公、千问 App、LibTV 及 Flova 上线。\n\n千问创作称在 PC 端和千问 App 首发上线 HappyWan，支持 2–45 秒自定义时长和按时间戳修改指定片段的人物、动作或台词，并称即将开启首次生成免会员，未说明生效时间。昆仑万维 SkyProduction 天工工作台称与阿里联合独家首发接入，首发价格低至 0.03 元/秒。\n\nfal 称已通过 API 向开发者和工作室开放，模型路径为 alibaba/happy-wan，提供文生视频、图生视频、参考生视频、视频编辑、视频延长五类端点。fal 随后上线 HappyWan Prime，称其具备 HappyWan 全部电影级能力、生成速度更快，本周在 fal 享 50% 折扣；fal 又宣布接下来一周向所有…",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/9c67dafc-5476-4894-b0bc-1fbff7cf74b8"
+      "story_url": "https://aihot.virxact.com/story/7e51a462-98ec-4a76-b897-73e6d59aeef1"
     },
     {
       "rank": 2,
-      "title": "OpenAI内部叫停AI攻解密码，NSA拟行业限制",
-      "list_title": "OpenAI内部叫停AI攻解密码，NSA拟行业限制",
+      "title": "特斯拉与SpaceX因估值分歧终止合并谈判",
+      "list_title": "特斯拉与SpaceX因估值分歧终止合并谈判",
       "heat": null,
-      "heat_change": "↑ 194 %",
+      "heat_change": "↑ 43 %",
       "sources": [],
-      "summary": "OpenAI首席研究官陈信翰（Mark Chen）近日通知公司研究人员，不要再使用公司AI尝试解决可能攻破现有密码系统的数学和算法难题。据The Information报道，他在内部消息中警告，加密技术一旦被突破，影响可能比近期迫使大量网站紧急修复的安全漏洞更严重，甚至足以令整个互联网陷入瘫痪。该要求只约束OpenAI内部研究人员，未说明是否涉及对外模型能力或行业通用限制。\n\n据路透社12月6日报道，美国国家安全局（NSA）正考虑对AI企业的密码学研究推出大范围限制，包括要求从业者持美国政府核发的安全许可、限制商用AI用户搜寻加密算法漏洞的能力，以及所有依托AI取得的重大密码破解相关发现须先交NSA审阅。报道称谷歌、OpenAI及Anthropic已暂停相关研究。\n\n两项动向均源于对AI找出加密算法漏洞的担忧，但对象和范围不同：OpenAI的要求针对本公司研究人员，NSA的拟议限制面向AI行业，且尚属考虑阶段。",
+      "summary": "特斯拉周一在监管文件中确认，已与SpaceX终止潜在业务合并的谈判，原因是双方特别委员会未能就估值等条款达成一致。特斯拉特别委员会已解散，其顾问的聘用也已终止。\n\n该交易若达成，规模将达数万亿美元，但可能迫使特斯拉出售中国业务。消息公布后，特斯拉股价预计开盘下跌约9%，SpaceX盘前小幅上涨。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/38b1505c-6140-4faf-9bdf-b186d6ed6af6"
+    },
+    {
+      "rank": 3,
+      "title": "OpenAI叫停AI攻解密码，NSA拟议行业限制",
+      "list_title": "OpenAI叫停AI攻解密码，NSA拟议行业限制",
+      "heat": null,
+      "heat_change": "↓ 13 %",
+      "sources": [],
+      "summary": "OpenAI首席研究官陈信翰（Mark Chen）要求公司研究人员停止用公司AI尝试解决可能攻破现有密码系统的数学和算法难题，警告加密技术一旦被突破，影响可能比近期迫使大量网站紧急修复的安全漏洞更严重，甚至足以令整个互联网瘫痪。该要求只约束OpenAI内部研究人员。\n\n美国国家安全局（NSA）正考虑对AI企业的密码学研究推出大范围限制：从事敏感密码学工作的AI人员须持美国政府核发的安全许可，商用AI用户搜寻加密算法漏洞的能力将受限，所有依托AI取得的重大密码破解发现须先交NSA审阅。路透社称提案已分享给AI公司，谷歌、OpenAI及Anthropic已暂停相关研究。据Axios报道，美国政府与主要AI实验室自夏季以来就此保密会谈，Anthropic、OpenAI和Google告知NSA相关数学方法进展超出预期地快。\n\n后续报道指出，安全许可一般要求美国公民身份，可能把美国实验室的非公民研究者排除在外；且规则只约束美国实验室，只有在外国模型在这类数学上落后时才能争取时间。两项动向均源于对AI找出加密算法漏洞的担忧，但对象和范围不同：OpenAI的要…",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/783a227a-7ddc-428b-a062-7cec63461f92"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "title": "Amodei 提 AI 立法五原则，Anthropic 推迟预训练",
+      "list_title": "Amodei 提 AI 立法五原则，Anthropic 推迟预训练",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "Anthropic 首席执行官 Dario Amodei 发布《We Must Pace the Frontier》第二部分，提出五项 AI 立法原则：强制风险评估、独立测试与审计、向评估员开放内部权限、对递归自我改进设限速，以及按能力门槛调控前沿开发节奏。他提议强制 AI 公司在用前沿模型开发下一代模型前等待 60 至 90 天，以确保人类留在决策环中。\n\nAnthropic 自身采取较短的自愿等待期：新训练出的前沿模型 14 天内不得用于辅助研发更强的下一代模型。Amodei 称，公司已将下一代模型预训练从 11 月推迟至少六周至 1 月，以提升模型权重安全与对齐质量；这是主动降速，并非发生安全事故，若 1 月前未达安全标准将继续延后。推迟期间，较小规模的内部研发并未暂停。Anthropic 同时披露其他自愿行动：暂停前沿模型的广泛发布，并将超过 100 名从事强化学习、预训练和推理的员工转入安全与对齐团队。\n\n面对外界批评 Anthropic 实际反对强监管，Amodei 回应称强烈不同意，并重申支持上述五项措施；他随后在 X 平台表示，个…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/03c0909d-80e6-4593-803c-f10a5af664bd"
+    },
+    {
+      "rank": 5,
+      "title": "Meta 的 Muse 智能体扩展至欧盟与瑞士",
+      "list_title": "Meta 的 Muse 智能体扩展至欧盟与瑞士",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "Meta 的 AI 智能体应用 Muse 已登陆欧盟 27 国及瑞士，此前该应用于今年 9 月在美国上线、11 月 24 日进入英国。Meta 工程负责人 Tarek Sheasha 称，这是 Muse 推出 7 个月后从美国向欧盟的扩展；Meta 员工 Christine Awad 称，瑞士也同步上线。\n\nMeta 的 David Singleton 称，Muse 在欧盟全境运行于独立的安全虚拟机中，会依据用户权限校验自身操作，并向用户展示它做的每一件事。Rohan Paul 称，Meta 再次确认，Muse 的对话及其虚拟机中的数据不会与其广告系统共享。欧盟委员会上月表示，Meta 已通报 Muse 即将发布；该应用目前尚未被列为《数字市场法》（DMA）规定的核心平台服务。\n\n售价 299 美元的随身 AI 设备 Muse Charm 仍仅在美国发售，官方暂未确认欧盟发售计划。公告未说明 Muse 智能体在欧盟的具体功能、收费方式或使用限制。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/f1405ab5-c5b4-4152-ad3b-b369c7e786a4"
+    },
+    {
+      "rank": 6,
+      "title": "OpenAI、Nvidia、Microsoft、Notion 发起智能体互通计划",
+      "list_title": "OpenAI、Nvidia、Microsoft、Notion 发起智能体互通计划",
+      "heat": null,
+      "heat_change": "↑ 129 %",
+      "sources": [],
+      "summary": "OpenAI、Nvidia、Microsoft 和 Notion 成立 Interoperable Context 工作组，承诺采用现有标准并共同补建缺失标准，让 AI 智能体能在不同工具间携带用户上下文。四家公司称，让技能和知识可互通能让用户有更多选择，换用新智能体时无需重新教学；MCP、AGENTS.md、Agent Skills、Agent Plugins 等现有努力只是开始。\n\nAnthropic 和 Google 未签署该计划，据报道非成员可通过 API 添加兼容性。对话历史、记忆和个性化设置可能仍留在各平台内部，使换用成本较高的已学用户数据可能继续被锁定。新标准的具体内容、发布时间和适用范围尚未说明。\n\n据彭博社报道，该联盟正联名致信邀请其他企业加入。Notion 创始人赵伊凡称，上月智能体生成的数据量已超过人工生成；英伟达正与微软合作制定开放的模型风险框架，以确立对智能体内容的通用信任判断标准。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/8ea1273a-b8a6-4849-9f0a-f83f19882ece"
+    },
+    {
+      "rank": 7,
+      "title": "MiniMax开源MFlashKV：KV缓存卸载SSD，吞吐提升39%",
+      "list_title": "MiniMax开源MFlashKV：KV缓存卸载SSD，吞吐提升39%",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "MiniMax 开源了 MFlashKV，让 GPU、昇腾 AIV 等加速器内核直接异步读写 NVMe SSD 上的 4 KiB KV block，每个 IoLink 独占一个 NVMe I/O 队列对，从而把 M4 的 KV cache 从 HBM 卸载到 SSD。据 MiniMax 介绍，M4 可提前两层算出所需 KV block，在 GPU 继续计算的同时从 SSD 取回；在 M4 replay 中，输出吞吐比全部放在 HBM 高 39%。\n\nMiniMax 称，在 M4 实验中，SSD 方案与全显存方案的每输出 token 耗时等性能一致，采用全国产 SSD 的方案可降低约 99.4% 成本。IT之家报道称，MFlashKV 已适配华为昇腾 950DT。\n\nMiniMax 还称，配合 MSA2 优化，长 Agent 运行中只有约 0.2% 时间用于 attention。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/00823491-6786-4ea8-9d3c-11d3cc4fad6a"
+    },
+    {
+      "rank": 8,
       "title": "MiniMax闫俊杰称M4重回前沿，内部评分仅50分",
       "list_title": "MiniMax闫俊杰称M4重回前沿，内部评分仅50分",
       "heat": null,
-      "heat_change": "↑ 39 %",
+      "heat_change": "",
       "sources": [],
-      "summary": "MiniMax 创始人兼 CEO 闫俊杰在 12 月 6 日的 2026 伙伴日活动上称，近期发布的 M4“可能是目前国内最好的模型”，但同一场活动中他也表示，M4 的内部评分只有 50 分。他复盘称，M3 表现不佳后，公司重构了组织、技术与 Infra，让全公司投入大语言模型研发，并把“首先是一家大模型公司”作为明确方向。\n\n闫俊杰还称，为应对国内 HBM 短缺，MiniMax 发明了稀疏注意力机制 MSA，把 KV 计算放到 SSD 里，并很早就跑通了异构算力，让不同专家模型跑在不同算力上。M4 的实际能力表现如何，报道未给出第三方评测或用户数据，上述评价出自闫俊杰本人。",
+      "summary": "在12月6日的2026 MiniMax伙伴日上，创始人兼CEO闫俊杰称近期发布的M4“可能是目前国内最好的模型”，但内部评分只有50分。他复盘称，M3表现不佳的原因是全公司只有一个部门做LLM，此后公司重构组织、技术与Infra，全公司投入大语言模型研发。\n\nM4基于2.7T底座，在两个月内训练了二十几个专家模型再整合。为应对国内HBM短缺，MiniMax自研MSA2稀疏注意力机制，并将KV计算放入SSD，形成MFlashKV系统；闫俊杰称MSA2对应约500倍效率提升，强化学习吞吐相比两个月前提升5倍。\n\n闫俊杰还称，强化学习目前占整体算力20%，下一版计划提升至50%；公司很早就跑通了异构算力，不同专家模型可跑在不同算力上。上述“国内最好”与效率提升均为公司方面的说法。",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/6aee7ad5-bc18-4d79-a78a-03cb81430b61"
     },
     {
-      "rank": 4,
-      "title": "谷歌Antigravity周活破500万，将重置Gemini额度",
-      "list_title": "谷歌Antigravity周活破500万，将重置Gemini额度",
-      "heat": null,
-      "heat_change": "↓ 16 %",
-      "sources": [],
-      "summary": "谷歌DeepMind工程师瓦伦·莫汉宣布，Google Antigravity 周活跃用户已突破 500 万，为庆祝这一里程碑，官方将为所有用户重置 Gemini 额度。谷歌 CEO Sundar Pichai 转发该消息，并表示自己也会享受这次配额重置。\n\n报道未说明配额重置的具体额度、生效时间。跟进报道称，该平台现已支持香港特别行政区、澳门特别行政区用户，无需更改账号地区即可访问。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/b2cfd94e-3e8f-4658-8040-eb4250e02ef2"
-    },
-    {
-      "rank": 5,
-      "title": "OpenAI 与 Anthropic 就超级智能限速指标交锋",
-      "list_title": "OpenAI 与 Anthropic 就超级智能限速指标交锋",
-      "heat": null,
-      "heat_change": "↓ 36 %",
-      "sources": [],
-      "summary": "OpenAI 由 Sam Altman 和 Greg Brockman 联署发文，提出两条超级智能管控原则：对超级智能相对人类的智能水平设可演进的上限，以及跨越能力阈值前须先证明具备足够防护措施。OpenAI 称 perplexity 结合其他评估是建立能力阈值标准最有希望的基础，并宣布将公开其 perplexity 进展；文章呼吁各前沿实验室共同制定共享安全标准。TechCrunch 指出，该文发表于 Anthropic CEO Dario Amodei 提出 AI 前沿限速立法提案数小时后，但未提及政府参与，也未给出任何执行机制。\n\nAnthropic 联合创始人兼首席科学官 Jared Kaplan 随后回应 OpenAI 首席科学家 Jakub Pachocki 以预训练损失作为前沿限速度量的倡议，公开 Claude 历代预训练损失曲线与内部 AECI 数据，并指出损失指标存在三个缺陷，认为单靠损失曲线难以遏制前沿 AI 风险。Pachocki 公开致谢，称将继续共同推进共享安全标准。\n\nRohan Paul 援引数据称，2026 年两家…",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/7725a22c-7e48-4d81-a01f-683363dd2322"
-    },
-    {
-      "rank": 6,
-      "title": "FBI警告AI代理自动化攻击政府网络",
-      "list_title": "FBI警告AI代理自动化攻击政府网络",
-      "heat": null,
-      "heat_change": "↑ 116 %",
-      "sources": [],
-      "summary": "美国联邦调查局（FBI）12月5日发布公共安全公告，警告黑客至少自2026年10月起利用ARTEX等AI智能体，对政府、警方和基础设施网络发起自动化攻击，安全圈称之为“黑色十月”。\n\n据FBI称，这些智能体可覆盖从首次扫描到窃取数据的全流程：自动完成子域发现、浏览器登录测试、密码喷洒、劫持服务账户与API token，并将配置错误串联成管理员权限。FBI敦促相关机构启用自动化响应。\n\n公告未说明受影响机构的具体数量或地域范围。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/25f73205-303f-4cab-8f7c-41eae35496fb"
-    },
-    {
-      "rank": 7,
-      "title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
-      "list_title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
-      "heat": null,
-      "heat_change": "↓ 14 %",
-      "sources": [],
-      "summary": "英伟达CEO黄仁勋复任后首次赴美国国会作证，承认部分英伟达AI芯片被转运至中国，与其此前否认的立场相反。据众议院外交事务委员会民主党首席成员Gregory Meeks透露，这一承认是在一场超过11小时的闭门问询中宣誓作出的。\n\n在12月3日参议院银行委员会听证会上，黄仁勋称英伟达销售芯片时完全遵守出口管制，但供应链经电脑厂商、数据中心及云服务商等多环节流转，难以全程追踪。参议员Elizabeth Warren就该公司对华芯片销售、出口管制游说及政治捐款提出质疑；参议员Dave McCormick质询如何防止实体清单上的中国企业通过新加坡和马来西亚云服务远程获取GPU，黄仁勋回应称追踪最终用户非常困难，但相信英伟达了解客户的客户。黄仁勋还首次确认与前Megaspeed CEO Alice Huang存在关系，后者公司因涉嫌向中国转移AI芯片正受联邦调查。\n\n黄仁勋表示，英伟达已新设安全与治理高管职位，并要求所有非美国新云客户使用其Fleet Intelligence开源监控程序追踪GPU部署后的活动，同时强调单靠企业无法阻止走私，需要行业与政府合作…",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/e111ede8-ce2f-4f96-b649-2c280406507e"
-    },
-    {
-      "rank": 8,
-      "title": "纳德拉撰文提出智能的两条前沿",
-      "list_title": "纳德拉撰文提出智能的两条前沿",
-      "heat": null,
-      "heat_change": "↑ 11 %",
-      "sources": [],
-      "summary": "微软 CEO Satya Nadella 发表长文，提出智能存在两条前沿：构建智能的前沿，以及用智能创造经济价值的前沿。文章围绕如何推进“成本到产出”的前沿展开论述。\n\n该文为 Nadella 本人的观点阐述，报道未给出可核验的具体主张或结论。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/4ea7046d-7b08-4431-b2b1-1dea9ea0e2ec"
-    },
-    {
       "rank": 9,
-      "title": "OpenAI称模型证伪光滑四维庞加莱猜想，评审未完成",
-      "list_title": "OpenAI称模型证伪光滑四维庞加莱猜想，评审未完成",
+      "title": "Cohere开源发布Transcribe 2及Nano转录模型",
+      "list_title": "Cohere开源发布Transcribe 2及Nano转录模型",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↑ 25 %",
       "sources": [],
-      "summary": "OpenAI 宣称其 AI 模型证伪了光滑四维庞加莱猜想，这是广义庞加莱猜想中最后一个未决情形。公司以 12 月 4 日的六份手稿及 alphaXiv 预印本呈现结果，独立评审仍在进行。\n\n目前该结论仅来自 OpenAI 一方的说法，尚未经独立评审确认。光滑四维庞加莱猜想是否成立，需以评审结果为准。",
+      "summary": "Cohere 发布语音转录模型 Transcribe 2 及小尺寸 Nano 版，权重以 Apache 2.0 许可在 Hugging Face 开放。Transcribe 2 参数量为 2B，词错率低于上一代，新增词级时间戳、自动语言检测，并提供 verbatim 和 clean 两种模式；450M 参数的 Nano 版可在消费级设备上运行。\n\n据 The Decoder 报道，两款模型支持欧洲、亚洲和中东的 14 种语言。Cohere 称 Transcribe 2 为“世界最佳开源语音识别模型”，并称其在 HuggingFace OpenASR 排行榜上位居开源模型首位、超过 ElevenLabs Scribe v3 等闭源模型；这些排名与性能说法均来自 Cohere 方面。\n\n发布后，Simon Willison 称借助 Claude Opus 5.5 构建了一个 Web 应用，为 Transcribe 2 增加实时转写能力，代码开源在 simonw/cohere-transcribe-ui。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/8fe2489d-beca-4c1f-be65-1ba42112a42f"
+      "story_url": "https://aihot.virxact.com/story/f6a01761-3ed9-4ece-9505-2d2b2f708cf4"
     },
     {
       "rank": 10,
-      "title": "摩尔线程交付2万卡GPU智算集群并点亮",
-      "list_title": "摩尔线程交付2万卡GPU智算集群并点亮",
+      "title": "纳德拉撰文提出智能的两条前沿",
+      "list_title": "纳德拉撰文提出智能的两条前沿",
       "heat": null,
-      "heat_change": "↑ 33 %",
+      "heat_change": "↓ 16 %",
       "sources": [],
-      "summary": "摩尔线程公告称，其 MTT S5000 全功能 GPU 累计 20,000 卡订单已全部完成交付，用于终端客户主导建设的大型智算集群。该集群已全部上架、点亮，后续主要用于大模型训练，并支持推理任务。\n\n摩尔线程称，这是其智算 GPU 产品截至目前在单体智算集群层面最大规模的批量交付。",
+      "summary": "微软 CEO 萨提亚·纳德拉于 12 月 6 日在个人博客发表长文《智能的两大前沿》，提出智能存在两条前沿：构建智能的前沿，以及用智能创造经济价值的前沿。\n\n纳德拉在文中称，企业应追求成本与成果的匹配，而非在每项任务中都投入最强的前沿模型；用最好的前沿 AI 模型未必带来提升，动态调度更重要。\n\n上述内容为纳德拉本人的观点阐述，报道未给出可核验的具体主张或结论。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/376e8c42-9b9c-471b-9a0a-a971c6524dd3"
+      "story_url": "https://aihot.virxact.com/story/4ea7046d-7b08-4431-b2b1-1dea9ea0e2ec"
     }
   ]
 }
