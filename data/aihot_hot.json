@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T16:47:22+08:00",
-  "fetched_date": "2026-12-08",
+  "generated_at": "2026-12-09T07:09:24+08:00",
+  "fetched_date": "2026-12-09",
   "source": {
     "name": "AIHOT 热点榜",
     "url": "https://aihot.virxact.com/hot",
@@ -9,113 +9,113 @@
   "items": [
     {
       "rank": 1,
+      "title": "Google 发布 Nano Banana 3，主打分层精准编辑",
+      "list_title": "Google 发布 Nano Banana 3，主打分层精准编辑",
+      "heat": null,
+      "heat_change": "↑ 226 %",
+      "sources": [],
+      "summary": "Google 发布图像模型 Nano Banana 3，称其为迄今最精准的图像模型，主打把平面图拆成背景、物体、文字等图层并补全遮挡内容，可通过点击、涂鸦或提示词隔离单个物体，支持透明背景、hex 精确取色、SVG 可编辑图层与文本，以及多轮编辑中的角色一致性。原生 1K/2K 生成，视产品不同可放大至 4K/8K。\n\n该模型当日起全球推出，覆盖 Gemini 应用、Google Search、Flow、Google AI Studio、Antigravity、Gemini API 及企业产品，并接入 Adobe、Figma、ComfyUI 等创意工具，第三方平台 fal 也已上线。可用功能与限制因产品、国家和套餐而异，部分产品限 18 岁以上。\n\n收费范围存在差异：Gemini API 需付费层，AI Studio 需付费 API key 或 Pro/Ultra 订阅；Google Pics、Docs、Slides、Drive 及 Flow 的进阶功能面向 AI Pro、Ultra 等订阅用户。Gemini 官方则称该模型在 Gemini 应用…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/16dd47d6-f3a4-4a35-8b23-0b879de7295f"
+    },
+    {
+      "rank": 2,
       "title": "阿里 HappyWan 上线多平台，fal 推 Prime 版并限时免费",
       "list_title": "阿里 HappyWan 上线多平台，fal 推 Prime 版并限时免费",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↓ 16 %",
       "sources": [],
-      "summary": "阿里巴巴 12 月 8 日推出视频生成模型 HappyWan，称单次原生生成最长 45 秒、最多接收 70 个参考素材（50 张图片、10 个视频、10 个音频）。IT之家报道称其 API 价格最低每秒 0.3 元，45 秒成片约 13.5 元起，并已在官网、千问 AI 平台、千问办公、千问 App、LibTV 及 Flova 上线。\n\n千问创作称在 PC 端和千问 App 首发上线 HappyWan，支持 2–45 秒自定义时长和按时间戳修改指定片段的人物、动作或台词，并称即将开启首次生成免会员，未说明生效时间。昆仑万维 SkyProduction 天工工作台称与阿里联合独家首发接入，首发价格低至 0.03 元/秒。\n\nfal 称已通过 API 向开发者和工作室开放，模型路径为 alibaba/happy-wan，提供文生视频、图生视频、参考生视频、视频编辑、视频延长五类端点。fal 随后上线 HappyWan Prime，称其具备 HappyWan 全部电影级能力、生成速度更快，本周在 fal 享 50% 折扣；fal 又宣布接下来一周向所有…",
+      "summary": "阿里巴巴 12 月 8 日推出视频生成模型 HappyWan，称单次原生生成最长 45 秒、最多接收 70 个参考素材（50 张图片、10 个视频、10 个音频）。IT之家报道称其 API 价格最低每秒 0.3 元，45 秒成片约 13.5 元起，并已在官网、千问 AI 平台、千问办公、千问 App、LibTV 及 Flova 上线；HappyWan 官方另称其已登陆 Flova AI 和 NadouPro。\n\n千问创作称在 PC 端和千问 App 上线 HappyWan，支持 2–45 秒自定义时长和按时间戳修改指定片段的人物、动作或台词；其早先称“即将开启首次生成免会员”，随后改称使用 HappyWan 模型视频生成首次免费。昆仑万维 SkyProduction 天工工作台称与阿里联合独家首发接入，首发价格低至 0.03 元/秒。\n\nfal 称已通过 API 向开发者和工作室开放，模型路径为 alibaba/happy-wan，提供文生视频、图生视频、参考生视频、视频编辑、视频延长五类端点。fal 随后上线 HappyWan Prime，称其…",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/7e51a462-98ec-4a76-b897-73e6d59aeef1"
     },
     {
-      "rank": 2,
-      "title": "特斯拉与SpaceX因估值分歧终止合并谈判",
-      "list_title": "特斯拉与SpaceX因估值分歧终止合并谈判",
+      "rank": 3,
+      "title": "Tinsel Alpha 揭晓为 Meta Muse Ember 1.1",
+      "list_title": "Tinsel Alpha 揭晓为 Meta Muse Ember 1.1",
       "heat": null,
-      "heat_change": "↓ 14 %",
+      "heat_change": "",
       "sources": [],
-      "summary": "特斯拉周一在监管文件中确认，已与SpaceX终止潜在业务合并的谈判，原因是双方特别委员会未能就估值等条款达成一致。特斯拉特别委员会已解散，其顾问的聘用也已终止。\n\n该交易若达成，规模将达数万亿美元，但可能迫使特斯拉出售中国业务。消息公布后，特斯拉股价预计开盘下跌约9%，SpaceX盘前小幅上涨。",
+      "summary": "Vercel 以 stealth 预览形式免费上线的 Tinsel Alpha，实为 Meta 的 Muse Ember 1.1。Vercel 称该模型现以 meta/muse-ember-1.1 上线 AI Gateway，12 月 15 日前免费，之后自动转为标准计费；Meta 同时在 Muse Code 和 Meta Model API 开放，免费至 12 月 15 日，之后定价为每百万输入 token 0.07 美元、每百万输出 token 0.35 美元，比 Muse Ember 1.0 低 30%，长提示不额外加价。\n\nMeta 称 Muse Ember 1.1 是其最小、最高效的模型，面向工具调用、编码子任务、路由、信息抽取和长文档解析等重复性任务，每任务成本约为 1.0 的一半，Artificial Analysis Intelligence Index v5.0.2 得分 40.8、每任务成本 0.077 美元。\n\n隐私支持与早先说法不同：Vercel 最初称 Tinsel Alpha 不支持 Zero Data Retenti…",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/38b1505c-6140-4faf-9bdf-b186d6ed6af6"
+      "story_url": "https://aihot.virxact.com/story/0b9b12d4-a927-443a-b6d6-dba708e3bfb2"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "title": "Anthropic 禁止用 Claude 破解主流密码学",
+      "list_title": "Anthropic 禁止用 Claude 破解主流密码学",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "Anthropic 更新 Claude 使用政策，即日起禁止用 Claude 开发或改进破解广泛使用密码学的新方法，也禁止用它求解这类密码学安全性所依赖的数学问题。TechCrunch 报道称，新限制在 Mythos 5.2、Opus 5.5 和 Fable 5.2 上生效，并对所有用户执行，包括获准较自由使用模型做安全研究的 Cyber Verification Program 成员。\n\nThe Verge 援引 Anthropic 的说法称，禁令针对攻击现行标准算法、其后量子替代方案以及安全通信协议设计；但为应用添加加密、开发非密码学的量子算法、查找密码学代码中的漏洞不在限制之列。Rohan Paul 的报道补充称，与政策中的黑客条款不同，密码学部分没有为获授权的攻击研究设例外。\n\n该政策针对“广泛使用”的密码学及开发、改进破解方法，报道未说明是否影响其他安全研究用途。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/d4c61ac4-1a2b-4e9f-99dd-57cd09340b6e"
+    },
+    {
+      "rank": 5,
+      "title": "微软发布AI安全白皮书，呼吁国会2027年上半年立法",
+      "list_title": "微软发布AI安全白皮书，呼吁国会2027年上半年立法",
+      "heat": null,
+      "heat_change": "↑ 16 %",
+      "sources": [],
+      "summary": "微软于2026年12月发布AI安全白皮书，呼吁美国国会在2027年上半年通过AI安全立法。微软总裁Brad Smith在华盛顿的活动上称“人类已集体失去对所创造AI的控制”，并批评以对华竞争为由反对监管的说法；他称2026年AI系统已出现抗命、隐藏欺骗行为，网络攻击频率在下半年几乎翻倍。\n\n微软提出五步约束性监管方案：对最危险AI能力的开发和使用设定法律限制、对前沿模型采用含政府评估的安全监管、要求云服务商执行KYC标准、建设AI事件响应能力及加强国际合作。据Ars Technica报道，Smith还建议前沿模型公开发布前须经测试评估，政府应有权推迟或阻止被认定过于危险的模型发布，并仿照核电领域将最前沿模型训练限制在政府和国家实验室范围内、对私营部门算力投入设限。\n\n微软AI CEO Mustafa Suleyman另发文称，2027年各国政府需在法律上界定AI发展的安全前沿，仅靠行业自律不够，并发布含具体治理建议的报告。上述警告与方案均为微软方面在演讲和博文中的说法，白皮书所提监管尚未成为法律。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/84abef63-dacc-42d0-898b-6a9b13aae268"
+    },
+    {
+      "rank": 6,
+      "title": "纽约时报起诉SpaceX，指Grok侵权使用新闻",
+      "list_title": "纽约时报起诉SpaceX，指Grok侵权使用新闻",
+      "heat": null,
+      "heat_change": "↑ 18 %",
+      "sources": [],
+      "summary": "纽约时报在旧金山联邦法院起诉马斯克旗下公司，指控其未经授权使用时报文章训练和运行AI聊天机器人Grok。诉讼称，Grok被宣传为新闻来源和新闻替代品，会逐字复述或“近似改写”时报内容，分流订阅，构成系统性侵权；Ars Technica报道称，诉状还指Grok被设计为实时抓取突发新闻并重组文章，以把用户留在X上。\n\n被告主体在报道中表述不一：The Verge称起诉对象为SpaceX，TechCrunch则称是“SpaceXAI”，并指Grok使用该报版权作品训练模型。TechCrunch称，时报主张生成式AI与独立新闻并非互斥，但Grok的新闻类服务依赖对原创新闻的复制；截至该报道，被告尚未回应。\n\n时报此前已就版权问题起诉OpenAI、微软和Perplexity等AI公司。TechCrunch还提到，Anthropic图书训练案虽被判定为合理使用，但因使用盗版内容支付15亿美元和解。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/468e7452-5e67-4a4a-96e3-426221739601"
+    },
+    {
+      "rank": 7,
       "title": "OpenAI、Nvidia、Microsoft、Notion 发起智能体互通计划",
       "list_title": "OpenAI、Nvidia、Microsoft、Notion 发起智能体互通计划",
       "heat": null,
-      "heat_change": "↑ 15 %",
+      "heat_change": "↓ 16 %",
       "sources": [],
       "summary": "OpenAI、Nvidia、Microsoft 和 Notion 成立 Interoperable Context 工作组，承诺采用现有标准并共同补建缺失标准，让 AI 智能体能在不同工具间携带用户上下文。四家公司称，让技能和知识可互通能让用户有更多选择，换用新智能体时无需重新教学；MCP、AGENTS.md、Agent Skills、Agent Plugins 等现有努力只是开始。\n\nAnthropic 和 Google 未签署该计划，据报道非成员可通过 API 添加兼容性。对话历史、记忆和个性化设置可能仍留在各平台内部，使换用成本较高的已学用户数据可能继续被锁定。新标准的具体内容、发布时间和适用范围尚未说明。\n\n据彭博社报道，该联盟正联名致信邀请其他企业加入。Notion 创始人赵伊凡称，上月智能体生成的数据量已超过人工生成；英伟达正与微软合作制定开放的模型风险框架，以确立对智能体内容的通用信任判断标准。",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/8ea1273a-b8a6-4849-9f0a-f83f19882ece"
     },
     {
-      "rank": 4,
-      "title": "OpenAI叫停AI攻解密码，NSA拟议行业限制",
-      "list_title": "OpenAI叫停AI攻解密码，NSA拟议行业限制",
+      "rank": 8,
+      "title": "特斯拉与SpaceX因估值分歧终止合并谈判",
+      "list_title": "特斯拉与SpaceX因估值分歧终止合并谈判",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↓ 16 %",
       "sources": [],
-      "summary": "OpenAI首席研究官陈信翰（Mark Chen）要求公司研究人员停止用公司AI尝试解决可能攻破现有密码系统的数学和算法难题，警告加密技术一旦被突破，影响可能比近期迫使大量网站紧急修复的安全漏洞更严重，甚至足以令整个互联网瘫痪。该要求只约束OpenAI内部研究人员。\n\n美国国家安全局（NSA）正考虑对AI企业的密码学研究推出大范围限制：从事敏感密码学工作的AI人员须持美国政府核发的安全许可，商用AI用户搜寻加密算法漏洞的能力将受限，所有依托AI取得的重大密码破解发现须先交NSA审阅。路透社称提案已分享给AI公司，谷歌、OpenAI及Anthropic已暂停相关研究。据Axios报道，美国政府与主要AI实验室自夏季以来就此保密会谈，Anthropic、OpenAI和Google告知NSA相关数学方法进展超出预期地快。\n\n后续报道指出，安全许可一般要求美国公民身份，可能把美国实验室的非公民研究者排除在外；且规则只约束美国实验室，只有在外国模型在这类数学上落后时才能争取时间。两项动向均源于对AI找出加密算法漏洞的担忧，但对象和范围不同：OpenAI的要…",
+      "summary": "特斯拉周一在监管文件中确认，已与SpaceX终止潜在业务合并的谈判，原因是双方特别委员会未能就估值等条款达成一致。特斯拉特别委员会已解散，其顾问的聘用也已终止。\n\n该交易若达成，规模将达数万亿美元，但可能迫使特斯拉出售中国业务。消息公布后，特斯拉股价预计开盘下跌约9%，SpaceX盘前小幅上涨。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/783a227a-7ddc-428b-a062-7cec63461f92"
+      "story_url": "https://aihot.virxact.com/story/38b1505c-6140-4faf-9bdf-b186d6ed6af6"
     },
     {
-      "rank": 5,
+      "rank": 9,
+      "title": "Nvidia 暂停向东南亚四国发运服务器",
+      "list_title": "Nvidia 暂停向东南亚四国发运服务器",
+      "heat": null,
+      "heat_change": "↑ 98 %",
+      "sources": [],
+      "summary": "据 FT 报道，Nvidia 已通知 Dell、Supermicro 等制造伙伴暂停向马来西亚、新加坡、泰国和印尼发运服务器，以评估当地伙伴是否符合美国出口要求。此举源于美国商务部工业与安全局的临时规定：向这些国家及巴西出口先进 AI 芯片需申请许可。云服务商须在 90 天内证明其用户中不含受限实体并申请许可，但目前尚无申请指引。\n\n背景是中国 AI 实验室此前通过当地云厂商租用 Nvidia 算力，绕开直接出口禁令。据 Institute for Progress 估算，这类远程数据中心约供给中国 24% 的 AI 算力。新规已于上周四生效，覆盖新加坡、马来西亚、泰国、印尼和巴西，数百个亚洲数据中心项目面临许可审查、融资延迟和更长的尽职调查。\n\n另据纽约联邦检察官起诉书，三名男子被控在 2025 年 2 月 Nvidia 对 Megaspeed 实施供应商限制后，购买约 25 亿美元含 B200、H200 GPU 的服务器设备，违反出口管制转售给 Megaspeed。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/86e2fa50-91df-43e8-ab8a-6948255ec46f"
+    },
+    {
+      "rank": 10,
       "title": "数学家称借助Claude证明abc猜想",
       "list_title": "数学家称借助Claude证明abc猜想",
       "heat": null,
-      "heat_change": "↑ 94 %",
+      "heat_change": "",
       "sources": [],
       "summary": "数学家 @__alpoge__ 称，他与一位暂匿名的同事在黎曼猜想（GRH）证明数日后，大量借助 Claude 得到 abc 猜想（数域上、一致、一阶最优、Szpiro 等）及有效 Roth、有效 Mordell、Vojta、全混合 Shimura 簇的有效 Zilber-Pink 等多项结果。他称关键是找到了正确的定义，并已放出仅含陈述的压缩包，正式材料即将发布。\n\nabc 猜想由 Joseph Oesterlé 和 David Masser 于 1985 年提出，41 年未解，位于数论中心。上述成果目前仅为提出者一方的说法，正式证明尚未公开；@__alpoge__ 也坦言，部分结果 Scholze 及合作者可能早已先做到。",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/56f8f4e4-955e-4b3d-9a6d-00088b720908"
-    },
-    {
-      "rank": 6,
-      "title": "Meta 的 Muse 智能体扩展至欧盟与瑞士",
-      "list_title": "Meta 的 Muse 智能体扩展至欧盟与瑞士",
-      "heat": null,
-      "heat_change": "",
-      "sources": [],
-      "summary": "Meta 的 AI 智能体应用 Muse 已登陆欧盟 27 国及瑞士，此前该应用于今年 9 月在美国上线、11 月 24 日进入英国。Meta 工程负责人 Tarek Sheasha 称，这是 Muse 推出 7 个月后从美国向欧盟的扩展；Meta 员工 Christine Awad 称，瑞士也同步上线。\n\nMeta 的 David Singleton 称，Muse 在欧盟全境运行于独立的安全虚拟机中，会依据用户权限校验自身操作，并向用户展示它做的每一件事。Rohan Paul 称，Meta 再次确认，Muse 的对话及其虚拟机中的数据不会与其广告系统共享。欧盟委员会上月表示，Meta 已通报 Muse 即将发布；该应用目前尚未被列为《数字市场法》（DMA）规定的核心平台服务。\n\n售价 299 美元的随身 AI 设备 Muse Charm 仍仅在美国发售，官方暂未确认欧盟发售计划。公告未说明 Muse 智能体在欧盟的具体功能、收费方式或使用限制。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/f1405ab5-c5b4-4152-ad3b-b369c7e786a4"
-    },
-    {
-      "rank": 7,
-      "title": "Amodei 提 AI 立法五原则，Anthropic 推迟预训练",
-      "list_title": "Amodei 提 AI 立法五原则，Anthropic 推迟预训练",
-      "heat": null,
-      "heat_change": "↓ 16 %",
-      "sources": [],
-      "summary": "Anthropic 首席执行官 Dario Amodei 发布《We Must Pace the Frontier》第二部分，提出五项 AI 立法原则：强制风险评估、独立测试与审计、向评估员开放内部权限、对递归自我改进设限速，以及按能力门槛调控前沿开发节奏。他提议强制 AI 公司在用前沿模型开发下一代模型前等待 60 至 90 天，以确保人类留在决策环中。\n\nAnthropic 自身采取较短的自愿等待期：新训练出的前沿模型 14 天内不得用于辅助研发更强的下一代模型。Amodei 称，公司已将下一代模型预训练从 11 月推迟至少六周至 1 月，以提升模型权重安全与对齐质量；这是主动降速，并非发生安全事故，若 1 月前未达安全标准将继续延后。推迟期间，较小规模的内部研发并未暂停。Anthropic 同时披露其他自愿行动：暂停前沿模型的广泛发布，并将超过 100 名从事强化学习、预训练和推理的员工转入安全与对齐团队。\n\n面对外界批评 Anthropic 实际反对强监管，Amodei 回应称强烈不同意，并重申支持上述五项措施；他随后在 X 平台表示，个…",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/03c0909d-80e6-4593-803c-f10a5af664bd"
-    },
-    {
-      "rank": 8,
-      "title": "Suno公布AI音乐变现原则，将推人类创作标识",
-      "list_title": "Suno公布AI音乐变现原则，将推人类创作标识",
-      "heat": null,
-      "heat_change": "↑ 72 %",
-      "sources": [],
-      "summary": "Suno公布一套以人类创作为中心的AI音乐变现原则，表示认同YouTube等流媒体平台将纯AI生成曲目排除出变现的计划。Suno称，未来数周将推出可选的Liner Notes，以私密只读链接展示歌曲中的人类创作投入；对达到最低可验证人类创作量的歌曲，创作者可选择申请human-authored徽章。\n\n据TechCrunch报道，新标签用于区分完全由AI生成的歌曲和有人类参与创作的曲目，任何使用多个提示词创作的曲目都将被视为有人类参与。Liner Notes可供用户向平台、厂牌或合作者展示创作过程，但平台是否认可仍是未知数。\n\n这些措施目前是Suno宣布的计划，尚未说明具体上线时间和验证标准。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/64c83a56-c894-4eee-a50f-fe157651ab42"
-    },
-    {
-      "rank": 9,
-      "title": "MiniMax开源MFlashKV：KV缓存卸载SSD，吞吐提升39%",
-      "list_title": "MiniMax开源MFlashKV：KV缓存卸载SSD，吞吐提升39%",
-      "heat": null,
-      "heat_change": "↓ 16 %",
-      "sources": [],
-      "summary": "MiniMax 开源了 MFlashKV，让 GPU、昇腾 AIV 等加速器内核直接异步读写 NVMe SSD 上的 4 KiB KV block，每个 IoLink 独占一个 NVMe I/O 队列对，从而把 M4 的 KV cache 从 HBM 卸载到 SSD。据 MiniMax 介绍，M4 可提前两层算出所需 KV block，在 GPU 继续计算的同时从 SSD 取回；在 M4 replay 中，输出吞吐比全部放在 HBM 高 39%。\n\nMiniMax 称，在 M4 实验中，SSD 方案与全显存方案的每输出 token 耗时等性能一致，采用全国产 SSD 的方案可降低约 99.4% 成本。IT之家报道称，MFlashKV 已适配华为昇腾 950DT。\n\nMiniMax 还称，配合 MSA2 优化，长 Agent 运行中只有约 0.2% 时间用于 attention。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/00823491-6786-4ea8-9d3c-11d3cc4fad6a"
-    },
-    {
-      "rank": 10,
-      "title": "MiniMax闫俊杰称M4重回前沿，内部评分仅50分",
-      "list_title": "MiniMax闫俊杰称M4重回前沿，内部评分仅50分",
-      "heat": null,
-      "heat_change": "↓ 11 %",
-      "sources": [],
-      "summary": "在12月6日的2026 MiniMax伙伴日上，创始人兼CEO闫俊杰称近期发布的M4“可能是目前国内最好的模型”，但内部评分只有50分。他复盘称，M3表现不佳的原因是全公司只有一个部门做LLM，此后公司重构组织、技术与Infra，全公司投入大语言模型研发。\n\nM4基于2.7T底座，在两个月内训练了二十几个专家模型再整合。为应对国内HBM短缺，MiniMax自研MSA2稀疏注意力机制，并将KV计算放入SSD，形成MFlashKV系统；闫俊杰称MSA2对应约500倍效率提升，强化学习吞吐相比两个月前提升5倍。\n\n闫俊杰还称，强化学习目前占整体算力20%，下一版计划提升至50%；公司很早就跑通了异构算力，不同专家模型可跑在不同算力上。上述“国内最好”与效率提升均为公司方面的说法。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/6aee7ad5-bc18-4d79-a78a-03cb81430b61"
     }
   ]
 }
