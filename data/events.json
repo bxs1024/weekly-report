@@ -605946,10 +605946,10 @@
       ],
       "level": "B",
       "score": 6,
-      "summary_short": "播客披露手游D2C收入与UGC AI创作动向",
-      "content_overview": "PocketGamer播客披露移动游戏D2C收入数据，并讨论UGC平台以AI进行游戏创作的动向",
-      "reason": "全球手游D2C渠道收入数据与UGC平台AI创作趋势，支付与游戏发行服务商可关注渠道合作机会",
-      "impact": "手游发行商、D2C支付服务商",
+      "summary_short": "播客披露手游D2C收入与UGC的AI游戏创作动向",
+      "content_overview": "PocketGamer.biz 播客节目披露移动游戏 D2C（直接面向消费者）收入数据，并讨论 UGC 平台的 AI 游戏创作布局",
+      "reason": "全球手游D2C渠道收入数据揭示发行商去平台化趋势，AI游戏创作工具或成UGC平台新合作入口",
+      "impact": "手游发行商、D2C支付服务商、UGC平台",
       "insight_label": "背景补充",
       "trend_topic": "手游D2C渠道崛起",
       "companies": [],
@@ -606034,7 +606034,10 @@
       "ai_score_2": 38,
       "ai_score_avg": 38,
       "ai_score_model": "方舟 V4 Flash",
-      "ai_score_prompt_version": "b2bddf678302"
+      "ai_score_prompt_version": "b2bddf678302",
+      "merged_from": [
+        "https://www.pocketgamer.biz/mobile-gamings-d2c-revenue-revealed-and-ugcs-ai-game-creation-play-week-in-mobile-games-podcast/"
+      ]
     },
     {
       "title": "YouTube tests Watch With expansion",
@@ -609276,11 +609279,11 @@
       "level": "C",
       "score": 5,
       "summary_short": "EA联手Coda接入25种本地支付方式",
-      "content_overview": "EA扩大与支付平台Coda的合作，为EA App接入25种本地支付方式",
-      "reason": "全球游戏发行商加速本地支付渠道建设，支付聚合商Coda获得头部客户扩容，新兴市场游戏支付基础设施机会显现",
-      "impact": "新兴市场本地支付服务商、游戏发行商、支付聚合平台",
+      "content_overview": "EA 扩大与支付平台 Coda 的合作，为 EA App 接入 25 种本地支付方式",
+      "reason": "全球游戏发行商EA通过Coda扩展新兴市场本地支付覆盖，支付聚合商与本地收单机构迎来接入机会",
+      "impact": "新兴市场本地支付服务商、游戏支付聚合商",
       "insight_label": "合作机会",
-      "trend_topic": "游戏本地支付基建扩张",
+      "trend_topic": "游戏本地支付扩张",
       "companies": [],
       "is_company": false,
       "company_name": "",
@@ -609364,7 +609367,10 @@
       "ai_score_2": 42,
       "ai_score_avg": 42,
       "ai_score_model": "方舟 V4 Flash",
-      "ai_score_prompt_version": "b2bddf678302"
+      "ai_score_prompt_version": "b2bddf678302",
+      "merged_from": [
+        "https://www.pocketgamer.biz/ea-expands-coda-partnership-to-bring-25-local-payment-methods-to-ea-app/"
+      ]
     },
     {
       "title": "National Bank of Canada taps Wise Platform for international payments",
@@ -610360,10 +610366,10 @@
       ],
       "level": "B",
       "score": 6,
-      "summary_short": "暖冬天气拖累零售Q3销售，讨论可否预防",
-      "content_overview": "异常暖冬天气拖累零售企业三季度销售，业界讨论此类天气风险是否可提前预判和规避",
-      "reason": "零售天气风险暴露需求预测短板，需求预测与气象数据服务商存在零售数字化合作空间",
-      "impact": "零售企业、需求预测SaaS厂商、气象数据服务商",
+      "summary_short": "暖冬天气拖累零售Q3销售引预防讨论",
+      "content_overview": "Modern Retail分析异常暖冬天气对零售商三季度销售的冲击，并探讨是否可提前预防",
+      "reason": "零售需求预测与供应链气象数据服务价值凸显，需求规划工具采购机会上升",
+      "impact": "零售企业、需求预测SaaS供应商、气象数据服务商",
       "insight_label": "背景补充",
       "trend_topic": "零售需求预测数字化",
       "companies": [],
@@ -610454,7 +610460,10 @@
       "ai_score_2": 38,
       "ai_score_avg": 38,
       "ai_score_model": "方舟 V4 Flash",
-      "ai_score_prompt_version": "b2bddf678302"
+      "ai_score_prompt_version": "b2bddf678302",
+      "merged_from": [
+        "https://www.modernretail.co/operations/unseasonably-warm-weather-hurt-q3-sales-was-it-preventable/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss"
+      ]
     },
     {
       "title": "Even Authentic Company Documents Can Lead Enterprise AI to Outdated Instructions",
@@ -611573,12 +611582,12 @@
       ],
       "level": "B",
       "score": 7,
-      "summary_short": "Navi获$100M融资，Prosus与Elevation领投",
-      "content_overview": "印度金融科技公司Navi获Prosus与Elevation领投的1亿美元融资",
-      "reason": "印度金融科技获全球资本大额注资，数字信贷与支付基础设施扩张将带动本地云与风控技术采购",
-      "impact": "印度金融科技合作方、数字信贷基础设施供应商、东南亚投资机构",
+      "summary_short": "Navi获Prosus、Elevation领投$100M",
+      "content_overview": "印度金融科技公司Navi获Prosus和Elevation Capital领投的1亿美元融资",
+      "reason": "印度数字信贷与支付赛道获全球资本加注，东南亚与南亚金融科技合作与支付基建需求上升",
+      "impact": "印度金融科技合作方、数字信贷服务商、支付基础设施供应商",
       "insight_label": "资金流向",
-      "trend_topic": "印度FinTech融资升温",
+      "trend_topic": "印度FinTech融资回暖",
       "companies": [],
       "is_company": false,
       "company_name": "",
@@ -611657,7 +611666,10 @@
       },
       "view_status": "main",
       "view_reason": "qualified_main",
-      "view_priority": "selected"
+      "view_priority": "selected",
+      "merged_from": [
+        "https://www.techinasia.com/news/prosus-elevation-lead-100m-indian-fintech-firm-navi"
+      ]
     },
     {
       "title": "60 Funds, $10.2 Bn: Deeptech, AI Emerge As Clear Favourites in 2026",
@@ -611845,6 +611857,99 @@
       "view_status": "main",
       "view_reason": "qualified_main",
       "view_priority": "selected"
+    },
+    {
+      "title": "PoliPoli Raises $4.37M Series B to Build AI-Powered Policy Infrastructure",
+      "url": "https://ventureburn.com/polipoli-raises-4-37m-series-b/",
+      "source": "Ventureburn",
+      "region": "非洲",
+      "event_types": [
+        "funding"
+      ],
+      "level": "B",
+      "score": 6,
+      "summary_short": "PoliPoli获$4.37M B轮融资",
+      "content_overview": "PoliPoli完成437万美元B轮融资，用于构建AI驱动的政策基础设施",
+      "reason": "非洲AI政策基础设施初创获融资，政务科技与AI合规工具合作机会初现",
+      "impact": "非洲政务科技采购方、AI政策工具集成商",
+      "insight_label": "资金流向",
+      "trend_topic": "非洲AI政务科技融资",
+      "companies": [],
+      "is_company": false,
+      "company_name": "",
+      "canonical_company": "polipoli",
+      "canonical_key": "4.37mm",
+      "article_date": "2026-12-08",
+      "date": "2026-12-08",
+      "source_detail": "",
+      "publisher": "",
+      "image_url": "https://ventureburn.com/wp-content/uploads/2026/12/polipoli-raises-4-37m-series-b_1796704682.jpg",
+      "published_at": "2026-12-08",
+      "observed_at": "2026-12-08T06:43:23.298129+00:00",
+      "date_source": "rss_published",
+      "date_confidence": "high",
+      "date_parse_warning": "",
+      "date_basis": "published_at",
+      "source_tier": "L2 垂直交易源",
+      "source_role": "venture_media",
+      "source_id": "Ventureburn",
+      "credibility_score": 0,
+      "scope_enforced": true,
+      "scope_status": "qualified",
+      "scope_reason": "scope_target_change",
+      "scope_layer": "regional_policy",
+      "scope_industries": [
+        "ai_infra"
+      ],
+      "scope_regions": [
+        "非洲"
+      ],
+      "scope_match_basis": "fact",
+      "source_excerpt": "Japanese govtech startup PoliPoli secures $4.37 million Series B funding to expand AI policy platforms across Asia. The post PoliPoli Raises $4.37M Series B to Build AI-Powered Policy Infrastructure appeared first on Ventureburn .",
+      "report_methodology_visible": false,
+      "bd_triggers": [
+        "预算窗口"
+      ],
+      "opportunity_direction": "增长方案 / 云与AI基础设施 / 广告商业化 / 支付与风控",
+      "follow_up_window": "30天内",
+      "bd_priority": "中",
+      "signal_taxonomy": [
+        "ai_infra",
+        "capital"
+      ],
+      "quality_flags": [],
+      "needs_repair": false,
+      "analysis_source": "ark",
+      "analysis_status": "complete",
+      "content_type": "regional_policy",
+      "subject_type": "region_policy",
+      "claim_type": "policy_change",
+      "confidence_score": 62,
+      "attention_score": 95,
+      "score_breakdown": {
+        "source_authority": 20,
+        "materiality": 25,
+        "decision_relevance": 25,
+        "scope_fit": 20,
+        "novelty": 15,
+        "urgency": 10
+      },
+      "evidence_grade": "C",
+      "action_type": "policy_change",
+      "domain": "ai",
+      "signal_type": "capital",
+      "signal_change_score": 80,
+      "signal_change_blocked": "",
+      "signal_change_breakdown": {
+        "change_explicit": 35,
+        "action_type_weight": 25,
+        "scope_fit": 20,
+        "market_impact": 0,
+        "market_impact_confidence": 5
+      },
+      "view_status": "main",
+      "view_reason": "qualified_main",
+      "view_priority": "important"
     }
   ]
 }

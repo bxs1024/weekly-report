@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-08T14:31:50.282042+08:00",
+  "observed_at": "2026-12-08T14:43:16.377037+08:00",
   "source_count": 3,
   "raw_count": 49,
   "source_stats": {
@@ -8,19 +8,13 @@
       "region": "亚太",
       "status": "ok",
       "fetch_status": "success",
-      "count": 5,
+      "count": 0,
       "inventory_count": 17,
-      "signal_count": 1,
-      "added_count": 2,
-      "removed_count": 3,
-      "clusters": {
-        "engineering": 1
-      },
-      "removed_clusters": {
-        "engineering": 1,
-        "sales": 1,
-        "partnerships": 1
-      }
+      "signal_count": 0,
+      "added_count": 0,
+      "removed_count": 0,
+      "clusters": {},
+      "removed_clusters": {}
     },
     "Stripe Jobs": {
       "method": "jobs_snapshot",
@@ -49,68 +43,6 @@
       "removed_clusters": {}
     }
   },
-  "candidate_signals": [
-    {
-      "candidate_id": "jobs-65e8037f094b54d6",
-      "entity_id": "grab",
-      "entity": "Grab",
-      "region": "亚太",
-      "sector": "mobility_payment",
-      "source_type": "jobs_snapshot",
-      "signal_type": "function_buildout",
-      "cluster": "engineering",
-      "window": "2026-W50",
-      "window_start": "2026-12-08",
-      "window_end": "2026-12-08",
-      "detected_at": "2026-12-08T14:31:50.282042+08:00",
-      "baseline_count": 18,
-      "current_count": 17,
-      "added_count": 2,
-      "removed_count": 3,
-      "clusters": {
-        "engineering": 1
-      },
-      "removed_clusters": {
-        "engineering": 1,
-        "sales": 1,
-        "partnerships": 1
-      },
-      "evidence_refs": [
-        {
-          "job_id": "744000165909009",
-          "title": "Senior Data Scientist",
-          "url": "https://www.grab.careers/en/jobs/744000165909009/senior-data-scientist/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000165907339",
-          "title": "Engineering Manager, Developer Platform (CI/CD & Deployment)",
-          "url": "https://www.grab.careers/en/jobs/744000165907339/engineering-manager-developer-platform-cicd-deployment/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000165693514",
-          "title": "Engineering Manager II - Deployment Platform",
-          "url": "https://www.grab.careers/en/jobs/744000165693514/engineering-manager-ii-deployment-platform/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000165634651",
-          "title": "Associate, Business Development - eCommerce",
-          "url": "https://www.grab.careers/en/jobs/744000165634651/associate-business-development-ecommerce/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000165599889",
-          "title": "Assistant Manager, Partner Success & Communications",
-          "url": "https://www.grab.careers/en/jobs/744000165599889/assistant-manager-partner-success-communications/",
-          "change": "removed"
-        }
-      ],
-      "status": "accumulating",
-      "rejection_reason": "insufficient_cluster_strength",
-      "promoted_event_id": ""
-    }
-  ],
+  "candidate_signals": [],
   "promoted_count": 0
 }
