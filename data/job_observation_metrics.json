@@ -1,26 +1,25 @@
 {
-  "observed_at": "2026-12-09T11:33:15.950544+08:00",
+  "observed_at": "2026-12-09T20:18:31.685441+08:00",
   "source_count": 3,
-  "raw_count": 49,
+  "raw_count": 51,
   "source_stats": {
     "Grab Jobs": {
       "method": "jobs_snapshot",
       "region": "亚太",
       "status": "ok",
       "fetch_status": "success",
-      "count": 15,
-      "inventory_count": 16,
+      "count": 12,
+      "inventory_count": 18,
       "signal_count": 1,
       "added_count": 7,
-      "removed_count": 8,
+      "removed_count": 5,
       "clusters": {
-        "sales": 1,
-        "operations": 1,
+        "engineering": 1,
         "compliance": 1
       },
       "removed_clusters": {
-        "engineering": 2,
-        "sales": 2
+        "engineering": 1,
+        "payments": 1
       }
     },
     "Stripe Jobs": {
@@ -28,14 +27,12 @@
       "region": "全球",
       "status": "ok",
       "fetch_status": "success",
-      "count": 1,
+      "count": 0,
       "inventory_count": 8,
       "signal_count": 0,
-      "added_count": 1,
+      "added_count": 0,
       "removed_count": 0,
-      "clusters": {
-        "sales": 1
-      },
+      "clusters": {},
       "removed_clusters": {}
     },
     "Shopify Jobs": {
@@ -54,120 +51,101 @@
   },
   "candidate_signals": [
     {
-      "candidate_id": "jobs-6fa917f8f30e1c54",
+      "candidate_id": "jobs-65e8037f094b54d6",
       "entity_id": "grab",
       "entity": "Grab",
       "region": "亚太",
       "sector": "mobility_payment",
       "source_type": "jobs_snapshot",
       "signal_type": "function_buildout",
-      "cluster": "sales",
+      "cluster": "engineering",
       "window": "2026-W50",
       "window_start": "2026-12-09",
       "window_end": "2026-12-09",
-      "detected_at": "2026-12-09T11:33:15.950544+08:00",
-      "baseline_count": 17,
-      "current_count": 16,
+      "detected_at": "2026-12-09T20:18:31.685441+08:00",
+      "baseline_count": 16,
+      "current_count": 18,
       "added_count": 7,
-      "removed_count": 8,
+      "removed_count": 5,
       "clusters": {
-        "sales": 1,
-        "operations": 1,
+        "engineering": 1,
         "compliance": 1
       },
       "removed_clusters": {
-        "engineering": 2,
-        "sales": 2
+        "engineering": 1,
+        "payments": 1
       },
       "evidence_refs": [
         {
-          "job_id": "744000166118029",
-          "title": "Assistant Manager, Self-Serve Business Strategy & Planning",
-          "url": "https://www.grab.careers/en/jobs/744000166118029/assistant-manager-self-serve-business-strategy-planning/",
+          "job_id": "744000166158306",
+          "title": "Senior Manager, Mobility Marketplace, Malaysia",
+          "url": "https://www.grab.careers/en/jobs/744000166158306/senior-manager-mobility-marketplace-malaysia/",
           "change": "added"
         },
         {
-          "job_id": "744000166117889",
-          "title": "Associate, Business Development",
-          "url": "https://www.grab.careers/en/jobs/744000166117889/associate-business-development/",
+          "job_id": "744000166133609",
+          "title": "Marketplace Manager (Mobility)",
+          "url": "https://www.grab.careers/en/jobs/744000166133609/marketplace-manager-mobility/",
           "change": "added"
         },
         {
-          "job_id": "744000166116519",
-          "title": "Marketplace Assistant Manager (Mobility)",
-          "url": "https://www.grab.careers/en/jobs/744000166116519/marketplace-assistant-manager-mobility/",
+          "job_id": "744000166131709",
+          "title": "Senior Software Engineer, Backend",
+          "url": "https://www.grab.careers/en/jobs/744000166131709/senior-software-engineer-backend/",
           "change": "added"
         },
         {
-          "job_id": "744000166116459",
-          "title": "Assistant Manager, Driver Operations - Regional Center of Excellence",
-          "url": "https://www.grab.careers/en/jobs/744000166116459/assistant-manager-driver-operations-regional-center-of-excellence/",
+          "job_id": "744000166126599",
+          "title": "Assistant Manager, Regional Business Finance (Mobility Segment)",
+          "url": "https://www.grab.careers/en/jobs/744000166126599/assistant-manager-regional-business-finance-mobility-segment/",
           "change": "added"
         },
         {
-          "job_id": "744000166116359",
-          "title": "Assistant Manager, Driver Training - Engagement - Product Enablement, Regional COE",
-          "url": "https://www.grab.careers/en/jobs/744000166116359/assistant-manager-driver-training-engagement-product-enablement-regional-coe/",
+          "job_id": "744000166122659",
+          "title": "Principal Technology Strategist",
+          "url": "https://www.grab.careers/en/jobs/744000166122659/principal-technology-strategist/",
           "change": "added"
         },
         {
-          "job_id": "744000166016380",
-          "title": "Manager, Enterprise Risk & Business Continuity",
-          "url": "https://www.grab.careers/en/jobs/744000166016380/manager-enterprise-risk-business-continuity/",
+          "job_id": "744000166121979",
+          "title": "Data Scientist (Analytics), OmniCommerce",
+          "url": "https://www.grab.careers/en/jobs/744000166121979/data-scientist-analytics-omnicommerce/",
           "change": "added"
         },
         {
-          "job_id": "744000165969599",
-          "title": "Assistant Manager, Finance Global Process Owner (OTC)",
-          "url": "https://www.grab.careers/en/jobs/744000165969599/assistant-manager-finance-global-process-owner-otc/",
+          "job_id": "744000166119579",
+          "title": "Head, SME Credit Risk",
+          "url": "https://www.grab.careers/en/jobs/744000166119579/head-sme-credit-risk/",
           "change": "added"
         },
         {
-          "job_id": "744000165705764",
-          "title": "Senior Insider Threat Engineer",
-          "url": "https://www.grab.careers/en/jobs/744000165705764/senior-insider-threat-engineer/",
+          "job_id": "744000165774779",
+          "title": "Intern, Special Projects & Strategy",
+          "url": "https://www.grab.careers/en/jobs/744000165774779/intern-special-projects-strategy/",
           "change": "removed"
         },
         {
-          "job_id": "744000165696499",
-          "title": "Merchant Growth Manager, Scaled",
-          "url": "https://www.grab.careers/en/jobs/744000165696499/merchant-growth-manager-scaled/",
+          "job_id": "744000165727429",
+          "title": "Software Engineer, Backend - Payments",
+          "url": "https://www.grab.careers/en/jobs/744000165727429/software-engineer-backend-payments/",
           "change": "removed"
         },
         {
-          "job_id": "744000165695350",
-          "title": "Associate, GrabMart Merchant Marketing",
-          "url": "https://www.grab.careers/en/jobs/744000165695350/associate-grabmart-merchant-marketing/",
+          "job_id": "744000165720569",
+          "title": "Manager, Regional Business Finance (Deliveries Segment)",
+          "url": "https://www.grab.careers/en/jobs/744000165720569/manager-regional-business-finance-deliveries-segment/",
           "change": "removed"
         },
         {
-          "job_id": "744000165686740",
-          "title": "City Associate Mataram",
-          "url": "https://www.grab.careers/en/jobs/744000165686740/city-associate-mataram/",
+          "job_id": "744000165718829",
+          "title": "Lead, Market Expansion",
+          "url": "https://www.grab.careers/en/jobs/744000165718829/lead-market-expansion/",
           "change": "removed"
         },
         {
-          "job_id": "744000165685680",
-          "title": "City Associate Pematang Siantar",
-          "url": "https://www.grab.careers/en/jobs/744000165685680/city-associate-pematang-siantar/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000165674199",
-          "title": "Intern, Talent Acquisition",
-          "url": "https://www.grab.careers/en/jobs/744000165674199/intern-talent-acquisition/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000165671309",
-          "title": "Senior Data Engineer",
-          "url": "https://www.grab.careers/en/jobs/744000165671309/senior-data-engineer/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000165651447",
-          "title": "Business Development Specialist",
-          "url": "https://www.grab.careers/en/jobs/744000165651447/business-development-specialist/",
+          "job_id": "744000165713239",
+          "title": "Finance Associate, RTR - General Ledger",
+          "url": "https://www.grab.careers/en/jobs/744000165713239/finance-associate-rtr-general-ledger/",
           "change": "removed"
         }
       ],

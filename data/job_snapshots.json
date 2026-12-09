@@ -1,11 +1,57 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T11:33:15.950544+08:00",
+  "generated_at": "2026-12-09T20:18:31.685441+08:00",
   "entities": {
     "grab": {
       "entity": "Grab",
-      "observed_at": "2026-12-09T11:33:15.950544+08:00",
+      "observed_at": "2026-12-09T20:18:31.685441+08:00",
       "jobs": [
+        {
+          "id": "744000166158306",
+          "title": "Senior Manager, Mobility Marketplace, Malaysia",
+          "url": "https://www.grab.careers/en/jobs/744000166158306/senior-manager-mobility-marketplace-malaysia/",
+          "function_tags": []
+        },
+        {
+          "id": "744000166133609",
+          "title": "Marketplace Manager (Mobility)",
+          "url": "https://www.grab.careers/en/jobs/744000166133609/marketplace-manager-mobility/",
+          "function_tags": []
+        },
+        {
+          "id": "744000166131709",
+          "title": "Senior Software Engineer, Backend",
+          "url": "https://www.grab.careers/en/jobs/744000166131709/senior-software-engineer-backend/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
+        {
+          "id": "744000166126599",
+          "title": "Assistant Manager, Regional Business Finance (Mobility Segment)",
+          "url": "https://www.grab.careers/en/jobs/744000166126599/assistant-manager-regional-business-finance-mobility-segment/",
+          "function_tags": []
+        },
+        {
+          "id": "744000166122659",
+          "title": "Principal Technology Strategist",
+          "url": "https://www.grab.careers/en/jobs/744000166122659/principal-technology-strategist/",
+          "function_tags": []
+        },
+        {
+          "id": "744000166121979",
+          "title": "Data Scientist (Analytics), OmniCommerce",
+          "url": "https://www.grab.careers/en/jobs/744000166121979/data-scientist-analytics-omnicommerce/",
+          "function_tags": []
+        },
+        {
+          "id": "744000166119579",
+          "title": "Head, SME Credit Risk",
+          "url": "https://www.grab.careers/en/jobs/744000166119579/head-sme-credit-risk/",
+          "function_tags": [
+            "compliance"
+          ]
+        },
         {
           "id": "744000166118029",
           "title": "Assistant Manager, Self-Serve Business Strategy & Planning",
@@ -81,45 +127,12 @@
           "title": "Commercial Lead (F&B)",
           "url": "https://www.grab.careers/en/jobs/744000165868573/commercial-lead-fb/",
           "function_tags": []
-        },
-        {
-          "id": "744000165774779",
-          "title": "Intern, Special Projects & Strategy",
-          "url": "https://www.grab.careers/en/jobs/744000165774779/intern-special-projects-strategy/",
-          "function_tags": []
-        },
-        {
-          "id": "744000165727429",
-          "title": "Software Engineer, Backend - Payments",
-          "url": "https://www.grab.careers/en/jobs/744000165727429/software-engineer-backend-payments/",
-          "function_tags": [
-            "engineering",
-            "payments"
-          ]
-        },
-        {
-          "id": "744000165720569",
-          "title": "Manager, Regional Business Finance (Deliveries Segment)",
-          "url": "https://www.grab.careers/en/jobs/744000165720569/manager-regional-business-finance-deliveries-segment/",
-          "function_tags": []
-        },
-        {
-          "id": "744000165718829",
-          "title": "Lead, Market Expansion",
-          "url": "https://www.grab.careers/en/jobs/744000165718829/lead-market-expansion/",
-          "function_tags": []
-        },
-        {
-          "id": "744000165713239",
-          "title": "Finance Associate, RTR - General Ledger",
-          "url": "https://www.grab.careers/en/jobs/744000165713239/finance-associate-rtr-general-ledger/",
-          "function_tags": []
         }
       ]
     },
     "stripe": {
       "entity": "Stripe",
-      "observed_at": "2026-12-09T11:33:15.950544+08:00",
+      "observed_at": "2026-12-09T20:18:31.685441+08:00",
       "jobs": [
         {
           "id": "8144196",
@@ -189,7 +202,7 @@
     },
     "shopify": {
       "entity": "Shopify",
-      "observed_at": "2026-12-09T11:33:15.950544+08:00",
+      "observed_at": "2026-12-09T20:18:31.685441+08:00",
       "jobs": [
         {
           "id": "62d779d3-51c8-4b0a-ab2e-1a440276bb37",
