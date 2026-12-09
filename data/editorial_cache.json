@@ -1310,29 +1310,29 @@
       "generated_at": "2026-12-07 08:08"
     },
     "weekly:2026-W50": {
-      "input_hash": "6bbb1ace21e392593c8c1fc5c0e9ae46f07d7bd79ea3a344df23d161e1f99490",
+      "input_hash": "120747556c232a812b1ad369e7855cf6ce284ab492aa5e00457990ff8bafda64",
       "editorial": {
-        "editorial_title": "云合规收紧与拉美支付扩表",
-        "mainline": "欧洲对AWS与Azure施加守门人规则、欧盟承诺更多DMA调查，云迁移与互操作工具需求随之抬升；拉美Nubank给出超40% ROE指引并启动回购，SILQ与Unbound同步扩表，区域金融基建的资本供给正在变厚。两条线共同指向：合规成本与本地资本能力正成为出海BD定价的新变量。",
+        "editorial_title": "中东AI基建与支付扩张并行",
+        "mainline": "Naver将沙特作为AI数据中心海外扩张重点，Adyen meanwhile拿下皇家约旦航空14市场支付合约，两件事指向同一判断：中东正从资本输出方转为数字基建与支付网络的落地市场，出海BD应优先卡位本地合作节点。",
         "themes": {
-          "ai_infra": "e27拆解比特币20%与稳定币2%的抵押折价差异，直接改写东南亚借贷与托管服务商的资金成本；Cloudflare同日发布模板fork指南，Databricks补上SQL供应链扫描，AI Hay则拿到新钱做越南语Agentic AI。基础设施层的工具与本地模型正同步细化。",
-          "expansion": "Square Enix重启Collective，重新向全球独立工作室开放发行合作；Databricks在阿联酋设点，Suno拟为人类参与AI歌曲加标签，SKT推AI Rebellion计划。内容平台与云厂商正以品牌和标签机制争夺区域开发者与创作者。",
-          "payments": "Nubank给出2031年前ROE超40%指引并启动回购，Unbound完成2亿美元第三期基金，SILQ拿到4300万美元扩展B2B金融基建；Adyen因收购传闻股价微涨。拉美金融科技从盈利验证转向资本回吐与并购预期。",
-          "compliance": "AWS与Azure被施加守门人规则，欧盟竞争负责人承诺更多DMA与反垄断调查；Tempo成立后量子安全工作组，英国则给游戏豁免16岁以下社媒禁令。云互操作与合规工具的需求被监管动作直接推高。",
-          "commerce": "家得宝新CEO押注7000亿美元专业市场，Teeheehee推进亚马逊、乐天Qoo10上架，Sea股价涨3.2%显示Q3运营趋势强劲；Grove Collaborative再陷纽交所退市风险。美国家居零售的B端转向与东南亚平台扩张同时发生。",
-          "developer": "e27再提“赢新加坡不等于赢东南亚”，Reflexivity获5200万美元C轮由LSEG领投，Verizon以80亿美元收购Fidium光纤与频谱，Hoid拿到670万欧元种子轮。区域碎片化与光纤资产整合正同时重塑开发者触达路径。"
+          "ai_infra": "Naver主席明确将沙特列为AI基建海外扩张重点，Careem同期推出AI智能体代客完成任务，Cloudflare发布模板fork指南降低边缘部署门槛。云基建竞争从区域节点转向场景化落地能力。",
+          "expansion": "Adyen与皇家约旦航空签约覆盖14个市场收单，Databricks在阿联酋设新办公室，Square Enix重启Collective发行品牌。中东航空与数据平台同步扩围，跨境支付和云服务捆绑进入航旅场景。",
+          "payments": "Nubank预计2031年前ROE超40%并启动回购，Unbound完成2亿美元第三期基金，SILQ获4300万美元扩展B2B金融基建。拉美数字银行盈利兑现叠加基金加注，B2B金融基建成为下一轮资金入口。",
+          "compliance": "欧盟竞争负责人承诺更多DMA与反垄断调查，Meta定向广告禁令诉讼败诉，Tempo成立后量子安全工作组。监管压力从广告延伸到云互操作与加密迁移，第三方迁移工具需求随之抬升。",
+          "commerce": "家得宝新CEO将7000亿美元专业市场列为战略重心，Teeheehee推进亚马逊乐天Qoo10上架，Sea Q3运营趋势强劲。美国家居零售转向B端专业采购，将带动供应链与B2B履约系统投入。",
+          "developer": "e27分析指出赢新加坡不等于赢东南亚，Reflexivity获5200万美元C轮由LSEG领投，Verizon以80亿美元收购Fidium光纤与频谱。区域碎片化与基础设施并购并行，ICT厂商需按国别重建渠道策略。"
         },
         "theme_titles": {
-          "ai_infra": "东南亚数字资产抵押折价规则生变",
-          "expansion": "Square Enix重启海外独立发行品牌",
-          "payments": "拉美数字银行扩表与B2B金融基建吸金",
-          "compliance": "欧洲云守门人规则落地抬升迁移成本",
-          "commerce": "家得宝转向B端专业市场带动供应链投入",
-          "developer": "东南亚市场碎片化再被强调，资本加注本地工具"
+          "ai_infra": "Naver沙特建AI数据中心，中东云基建竞速",
+          "expansion": "Adyen覆盖约旦航空14市场，中东航司支付数字化",
+          "payments": "Nubank给出40%ROE指引并启动回购",
+          "compliance": "欧盟DMA调查加码，云互操作合规成本上升",
+          "commerce": "家得宝押注7000亿美元专业市场",
+          "developer": "东南亚碎片化再确认，新加坡非区域跳板"
         }
       },
       "channel": "DeepSeek",
-      "generated_at": "2026-12-09 11:40"
+      "generated_at": "2026-12-09 20:25"
     }
   }
 }
