@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-08T19:37:16.931672+08:00",
+  "observed_at": "2026-12-09T11:33:15.950544+08:00",
   "source_count": 3,
   "raw_count": 49,
   "source_stats": {
@@ -8,25 +8,34 @@
       "region": "亚太",
       "status": "ok",
       "fetch_status": "success",
-      "count": 0,
-      "inventory_count": 17,
-      "signal_count": 0,
-      "added_count": 0,
-      "removed_count": 0,
-      "clusters": {},
-      "removed_clusters": {}
+      "count": 15,
+      "inventory_count": 16,
+      "signal_count": 1,
+      "added_count": 7,
+      "removed_count": 8,
+      "clusters": {
+        "sales": 1,
+        "operations": 1,
+        "compliance": 1
+      },
+      "removed_clusters": {
+        "engineering": 2,
+        "sales": 2
+      }
     },
     "Stripe Jobs": {
       "method": "jobs_snapshot",
       "region": "全球",
       "status": "ok",
       "fetch_status": "success",
-      "count": 0,
-      "inventory_count": 7,
+      "count": 1,
+      "inventory_count": 8,
       "signal_count": 0,
-      "added_count": 0,
+      "added_count": 1,
       "removed_count": 0,
-      "clusters": {},
+      "clusters": {
+        "sales": 1
+      },
       "removed_clusters": {}
     },
     "Shopify Jobs": {
@@ -43,6 +52,129 @@
       "removed_clusters": {}
     }
   },
-  "candidate_signals": [],
+  "candidate_signals": [
+    {
+      "candidate_id": "jobs-6fa917f8f30e1c54",
+      "entity_id": "grab",
+      "entity": "Grab",
+      "region": "亚太",
+      "sector": "mobility_payment",
+      "source_type": "jobs_snapshot",
+      "signal_type": "function_buildout",
+      "cluster": "sales",
+      "window": "2026-W50",
+      "window_start": "2026-12-09",
+      "window_end": "2026-12-09",
+      "detected_at": "2026-12-09T11:33:15.950544+08:00",
+      "baseline_count": 17,
+      "current_count": 16,
+      "added_count": 7,
+      "removed_count": 8,
+      "clusters": {
+        "sales": 1,
+        "operations": 1,
+        "compliance": 1
+      },
+      "removed_clusters": {
+        "engineering": 2,
+        "sales": 2
+      },
+      "evidence_refs": [
+        {
+          "job_id": "744000166118029",
+          "title": "Assistant Manager, Self-Serve Business Strategy & Planning",
+          "url": "https://www.grab.careers/en/jobs/744000166118029/assistant-manager-self-serve-business-strategy-planning/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000166117889",
+          "title": "Associate, Business Development",
+          "url": "https://www.grab.careers/en/jobs/744000166117889/associate-business-development/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000166116519",
+          "title": "Marketplace Assistant Manager (Mobility)",
+          "url": "https://www.grab.careers/en/jobs/744000166116519/marketplace-assistant-manager-mobility/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000166116459",
+          "title": "Assistant Manager, Driver Operations - Regional Center of Excellence",
+          "url": "https://www.grab.careers/en/jobs/744000166116459/assistant-manager-driver-operations-regional-center-of-excellence/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000166116359",
+          "title": "Assistant Manager, Driver Training - Engagement - Product Enablement, Regional COE",
+          "url": "https://www.grab.careers/en/jobs/744000166116359/assistant-manager-driver-training-engagement-product-enablement-regional-coe/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000166016380",
+          "title": "Manager, Enterprise Risk & Business Continuity",
+          "url": "https://www.grab.careers/en/jobs/744000166016380/manager-enterprise-risk-business-continuity/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000165969599",
+          "title": "Assistant Manager, Finance Global Process Owner (OTC)",
+          "url": "https://www.grab.careers/en/jobs/744000165969599/assistant-manager-finance-global-process-owner-otc/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000165705764",
+          "title": "Senior Insider Threat Engineer",
+          "url": "https://www.grab.careers/en/jobs/744000165705764/senior-insider-threat-engineer/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000165696499",
+          "title": "Merchant Growth Manager, Scaled",
+          "url": "https://www.grab.careers/en/jobs/744000165696499/merchant-growth-manager-scaled/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000165695350",
+          "title": "Associate, GrabMart Merchant Marketing",
+          "url": "https://www.grab.careers/en/jobs/744000165695350/associate-grabmart-merchant-marketing/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000165686740",
+          "title": "City Associate Mataram",
+          "url": "https://www.grab.careers/en/jobs/744000165686740/city-associate-mataram/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000165685680",
+          "title": "City Associate Pematang Siantar",
+          "url": "https://www.grab.careers/en/jobs/744000165685680/city-associate-pematang-siantar/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000165674199",
+          "title": "Intern, Talent Acquisition",
+          "url": "https://www.grab.careers/en/jobs/744000165674199/intern-talent-acquisition/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000165671309",
+          "title": "Senior Data Engineer",
+          "url": "https://www.grab.careers/en/jobs/744000165671309/senior-data-engineer/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000165651447",
+          "title": "Business Development Specialist",
+          "url": "https://www.grab.careers/en/jobs/744000165651447/business-development-specialist/",
+          "change": "removed"
+        }
+      ],
+      "status": "accumulating",
+      "rejection_reason": "insufficient_cluster_strength",
+      "promoted_event_id": ""
+    }
+  ],
   "promoted_count": 0
 }
