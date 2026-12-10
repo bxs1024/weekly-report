@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:27:56+08:00",
+  "generated_at": "2026-12-10T19:44:33+08:00",
   "fetched_date": "2026-12-10",
   "source": {
     "name": "AIHOT 大模型排行榜",
@@ -54,7 +54,7 @@
       "cache_price": "¥1.33",
       "input_price": "¥26.7",
       "output_price": "¥133.49",
-      "consensus_score": 75.5,
+      "consensus_score": 75.6,
       "detail_url": "https://aihot.virxact.com/leaderboard/claude-opus-5-5"
     },
     {
@@ -174,7 +174,7 @@
       "cache_price": "¥0.33",
       "input_price": "¥6.67",
       "output_price": "¥33.37",
-      "consensus_score": 69.2,
+      "consensus_score": 69.1,
       "detail_url": "https://aihot.virxact.com/leaderboard/gpt-6-1-terra"
     },
     {
@@ -222,7 +222,7 @@
       "cache_price": "¥1.33",
       "input_price": "¥26.7",
       "output_price": "¥133.49",
-      "consensus_score": 68.4,
+      "consensus_score": 68.3,
       "detail_url": "https://aihot.virxact.com/leaderboard/muse-wonder"
     },
     {
@@ -246,7 +246,7 @@
       "cache_price": "¥1.3",
       "input_price": "¥13",
       "output_price": "¥68",
-      "consensus_score": 68.0,
+      "consensus_score": 67.9,
       "detail_url": "https://aihot.virxact.com/leaderboard/kimi-k-3-1-pro"
     },
     {
@@ -258,7 +258,7 @@
       "cache_price": "¥3.34",
       "input_price": "¥33.37",
       "output_price": "¥200.23",
-      "consensus_score": 67.6,
+      "consensus_score": 67.7,
       "detail_url": "https://aihot.virxact.com/leaderboard/gpt-5-6-sol"
     },
     {
@@ -282,7 +282,7 @@
       "cache_price": "¥1.33",
       "input_price": "¥13.35",
       "output_price": "¥66.74",
-      "consensus_score": 67.1,
+      "consensus_score": 67.0,
       "detail_url": "https://aihot.virxact.com/leaderboard/gpt-6-sol"
     },
     {
@@ -294,7 +294,7 @@
       "cache_price": "¥0.3",
       "input_price": "¥6",
       "output_price": "¥18",
-      "consensus_score": 66.6,
+      "consensus_score": 66.5,
       "detail_url": "https://aihot.virxact.com/leaderboard/hy-4"
     },
     {
@@ -342,7 +342,7 @@
       "cache_price": "¥0.2",
       "input_price": "¥6.67",
       "output_price": "¥20.02",
-      "consensus_score": 64.7,
+      "consensus_score": 64.6,
       "detail_url": "https://aihot.virxact.com/leaderboard/amazon-ergo"
     },
     {
@@ -467,18 +467,6 @@
     },
     {
       "rank": 39,
-      "name": "DeepSeek V4.1 Flash",
-      "provider": "DeepSeek",
-      "release_date": "2026-09-10",
-      "completeness": "34 项评测 覆盖 93%",
-      "cache_price": "¥0.02",
-      "input_price": "¥1",
-      "output_price": "¥4",
-      "consensus_score": 62.8,
-      "detail_url": "https://aihot.virxact.com/leaderboard/deepseek-v-4-1-flash"
-    },
-    {
-      "rank": 40,
       "name": "Inkling 2 Small",
       "provider": "Thinking Machines Lab",
       "release_date": "2026-11-05",
@@ -488,6 +476,18 @@
       "output_price": "¥6.67",
       "consensus_score": 62.7,
       "detail_url": "https://aihot.virxact.com/leaderboard/inkling-2-small"
+    },
+    {
+      "rank": 40,
+      "name": "DeepSeek V4.1 Flash",
+      "provider": "DeepSeek",
+      "release_date": "2026-09-10",
+      "completeness": "33 项评测 覆盖 90%",
+      "cache_price": "¥0.02",
+      "input_price": "¥1",
+      "output_price": "¥4",
+      "consensus_score": 62.7,
+      "detail_url": "https://aihot.virxact.com/leaderboard/deepseek-v-4-1-flash"
     },
     {
       "rank": 41,
@@ -510,7 +510,7 @@
       "cache_price": "¥3.34",
       "input_price": "¥13.35",
       "output_price": "¥40.05",
-      "consensus_score": 62.2,
+      "consensus_score": 62.3,
       "detail_url": "https://aihot.virxact.com/leaderboard/grok-4-6"
     },
     {
@@ -534,7 +534,7 @@
       "cache_price": "¥0.7",
       "input_price": "¥7",
       "output_price": "¥20",
-      "consensus_score": 61.0,
+      "consensus_score": 60.9,
       "detail_url": "https://aihot.virxact.com/leaderboard/step-5-preview"
     },
     {
@@ -570,7 +570,7 @@
       "cache_price": "¥0.1",
       "input_price": "¥1",
       "output_price": "¥4",
-      "consensus_score": 60.4,
+      "consensus_score": 60.3,
       "detail_url": "https://aihot.virxact.com/leaderboard/minimax-m-3-1-flash"
     },
     {

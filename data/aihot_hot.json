@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:27:52+08:00",
+  "generated_at": "2026-12-10T19:44:25+08:00",
   "fetched_date": "2026-12-10",
   "source": {
     "name": "AIHOT 热点榜",
@@ -12,7 +12,7 @@
       "title": "Google 发布 Nano Banana 3，主打分层精准编辑",
       "list_title": "Google 发布 Nano Banana 3，主打分层精准编辑",
       "heat": null,
-      "heat_change": "↓ 14 %",
+      "heat_change": "↓ 16 %",
       "sources": [],
       "summary": "Google 于 12 月 8 日发布图像模型 Nano Banana 3，主打精确编辑与多层控制：可点选或通过提示词隔离单个物体进行编辑，其余场景保持不变；可将平面图像拆分为背景、物体、文字等图层，并补全被遮挡的内容；还支持 hex 精确取色、透明背景、SVG 可编辑文本输出、多轮与角色一致性，以及 1K/2K 原生输出、可放大至 4K/8K。\n\nGoogle 称这是其迄今最精准的图像模型。该模型已在 Google Search 全球上线，用户可直接让 Search 创建图像，也可通过搜索框加号菜单或 AI Mode 上传图片进行编辑。它同时接入 Google Flow，并配套推出新图像编辑器和 8 个 Flow Tools；其中编辑器和 Flow Tools 仅限网页端，Google AI Pro 和 Ultra 订阅者可使用更高级功能。Gemini API 和 Flow 中的 Nano Banana 3 支持 SVG 分层矢量输出。Gemini 称该模型可在 Gemini 中免费试用，但有限制，且功能因套餐而异。Vercel AI Gate…",
       "original_links": [],
@@ -20,17 +20,6 @@
     },
     {
       "rank": 2,
-      "title": "Anthropic 禁止用 Claude 破解主流密码学",
-      "list_title": "Anthropic 禁止用 Claude 破解主流密码学",
-      "heat": null,
-      "heat_change": "↓ 16 %",
-      "sources": [],
-      "summary": "Anthropic 更新 Claude 使用政策，即日起禁止用 Claude 开发或改进破解广泛使用密码学的新方法，也禁止用它求解这类密码学安全性所依赖的数学问题。TechCrunch 报道称，新限制在 Mythos 5.2、Opus 5.5 和 Fable 5.2 上生效，并对所有用户执行，包括获准较自由使用模型做安全研究的 Cyber Verification Program 成员。\n\nThe Verge 援引 Anthropic 的说法称，禁令针对攻击现行标准算法、其后量子替代方案以及安全通信协议设计；但为应用添加加密、开发非密码学的量子算法、查找密码学代码中的漏洞不在限制之列。Rohan Paul 的报道补充称，与政策中的黑客条款不同，密码学部分没有为获授权的攻击研究设例外。\n\nIT之家报道称，这些更改可能误伤“部分未违规的工作”，包括与密码学重叠的某些数学研究。该政策针对“广泛使用”的密码学及开发、改进破解方法，报道未说明是否影响其他安全研究用途。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/d4c61ac4-1a2b-4e9f-99dd-57cd09340b6e"
-    },
-    {
-      "rank": 3,
       "title": "Google AI Ultra 试点接入 7 款第三方编码工具",
       "list_title": "Google AI Ultra 试点接入 7 款第三方编码工具",
       "heat": null,
@@ -41,7 +30,29 @@
       "story_url": "https://aihot.virxact.com/story/c4338859-82c6-4ce7-b720-1dc94bd4a83b"
     },
     {
+      "rank": 3,
+      "title": "英伟达将黄仁勋基本年薪降至1美元",
+      "list_title": "英伟达将黄仁勋基本年薪降至1美元",
+      "heat": null,
+      "heat_change": "↑ 36 %",
+      "sources": [],
+      "summary": "英伟达12月9日提交的证券申报披露，董事会薪酬委员会已批准将首席执行官黄仁勋的年度基本薪资降至1美元（扣除员工福利缴款所需金额后），直至2028财年末；在此期间他不参加任何现金激励计划，也不会在预计2027年3月进行的2028财年高管薪酬流程中获得新股权奖励。\n\n同一份申报显示，四位高管各获目标价值1,500万美元的限制性股票单位，分两年按季度归属，条件是持续任职至各归属日。首席财务官Colette Kress因在黄仁勋卸任期间担任代理首席执行官，另获25万美元现金津贴及目标价值2,000万美元的限制性股票单位。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/c9e8941e-4a86-4fce-9e02-6894c85fc3d0"
+    },
+    {
       "rank": 4,
+      "title": "Anthropic 禁止用 Claude 破解主流密码学",
+      "list_title": "Anthropic 禁止用 Claude 破解主流密码学",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "Anthropic 更新 Claude 使用政策，即日起禁止用 Claude 开发或改进破解广泛使用密码学的新方法，也禁止用它求解这类密码学安全性所依赖的数学问题。TechCrunch 报道称，新限制在 Mythos 5.2、Opus 5.5 和 Fable 5.2 上生效，并对所有用户执行，包括获准较自由使用模型做安全研究的 Cyber Verification Program 成员。\n\nThe Verge 援引 Anthropic 的说法称，禁令针对攻击现行标准算法、其后量子替代方案以及安全通信协议设计；但为应用添加加密、开发非密码学的量子算法、查找密码学代码中的漏洞不在限制之列。Rohan Paul 的报道补充称，与政策中的黑客条款不同，密码学部分没有为获授权的攻击研究设例外。\n\nIT之家报道称，这些更改可能误伤“部分未违规的工作”，包括与密码学重叠的某些数学研究。该政策针对“广泛使用”的密码学及开发、改进破解方法，报道未说明是否影响其他安全研究用途。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/d4c61ac4-1a2b-4e9f-99dd-57cd09340b6e"
+    },
+    {
+      "rank": 5,
       "title": "谷歌全球上线企业版 Gemini 智能体，可调用竞品模型",
       "list_title": "谷歌全球上线企业版 Gemini 智能体，可调用竞品模型",
       "heat": null,
@@ -52,7 +63,18 @@
       "story_url": "https://aihot.virxact.com/story/c70e72b8-3e63-404c-908b-710642ed14eb"
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "title": "Claude 上线 Explore 测试版，可共享并改编 Artifacts",
+      "list_title": "Claude 上线 Explore 测试版，可共享并改编 Artifacts",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "Anthropic 为 Claude 推出 Explore 页面测试版，网页端和桌面端均可使用。同事用 Claude 制作的 artifact 分享到该页面后，其他人可以直接使用，或通过 Make your own 生成私有副本再修改，无需写代码。\n\nTeam 和 Enterprise 套餐的公司拥有内部 Explore 页面，管理员可置顶最有用的 artifacts；任何人都可以浏览公开页面。企业版默认关闭，需由所有者开启；在 Ultra 套餐中，用户可认领用户名并在支持地区将个人资料设为公开。\n\n公开页面不在欧盟和英国提供，该功能也尚未向 HIPAA 就绪组织开放。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/4e33cc8b-929c-4d27-81e8-1df00b4ac97b"
+    },
+    {
+      "rank": 7,
       "title": "Claude 五小时发现新矮行星候选体",
       "list_title": "Claude 五小时发现新矮行星候选体",
       "heat": null,
@@ -63,59 +85,37 @@
       "story_url": "https://aihot.virxact.com/story/d7df498b-22be-4c46-b508-9c9abd2be5fd"
     },
     {
-      "rank": 6,
-      "title": "Claude 上线 Explore 测试版，可共享并改编 Artifacts",
-      "list_title": "Claude 上线 Explore 测试版，可共享并改编 Artifacts",
-      "heat": null,
-      "heat_change": "↑ 37 %",
-      "sources": [],
-      "summary": "Anthropic 为 Claude 推出 Explore 页面测试版，网页端和桌面端均可使用。同事用 Claude 制作的 artifact 分享到该页面后，其他人可以直接使用，或通过 Make your own 生成私有副本再修改，无需写代码。\n\nTeam 和 Enterprise 套餐的公司拥有内部 Explore 页面，管理员可置顶最有用的 artifacts；任何人都可以浏览公开页面。企业版默认关闭，需由所有者开启；在 Ultra 套餐中，用户可认领用户名并在支持地区将个人资料设为公开。\n\n公开页面不在欧盟和英国提供，该功能也尚未向 HIPAA 就绪组织开放。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/4e33cc8b-929c-4d27-81e8-1df00b4ac97b"
-    },
-    {
-      "rank": 7,
-      "title": "Tinsel Alpha 揭晓为 Meta Muse Ember 1.1",
-      "list_title": "Tinsel Alpha 揭晓为 Meta Muse Ember 1.1",
-      "heat": null,
-      "heat_change": "↓ 18 %",
-      "sources": [],
-      "summary": "Vercel 以 stealth 预览形式免费上线的 Tinsel Alpha，实为 Meta 的 Muse Ember 1.1。Vercel 称该模型现以 meta/muse-ember-1.1 上线 AI Gateway，12 月 15 日前免费，之后自动转为标准计费；Meta 同时在 Muse Code 和 Meta Model API 开放，免费至 12 月 15 日，之后定价为每百万输入 token 0.07 美元、每百万输出 token 0.35 美元，比 Muse Ember 1.0 低 30%，长提示不额外加价。\n\nMeta 称 Muse Ember 1.1 是其最小、最高效的模型，面向工具调用、编码子任务、路由、信息抽取和长文档解析等重复性任务，每任务成本约为 1.0 的一半，Artificial Analysis Intelligence Index v5.0.2 得分 40.8、每任务成本 0.077 美元。MarkTechPost 称其支持文本、图像、音频和视频输入，上下文窗口 1M tokens、最大输出 512K to…",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/0b9b12d4-a927-443a-b6d6-dba708e3bfb2"
-    },
-    {
       "rank": 8,
-      "title": "英伟达将黄仁勋年薪降至1美元",
-      "list_title": "英伟达将黄仁勋年薪降至1美元",
-      "heat": null,
-      "heat_change": "↑ 818 %",
-      "sources": [],
-      "summary": "英伟达在周三收盘后提交的8-K文件中宣布，将CEO黄仁勋的年薪降至1美元，直至2028财年结束，期间他不参与任何现金激励计划，也不会在2027年3月的2028财年高管薪酬流程中获得新股权奖励。公司还向包括总法律顾问Tim Teter和CFO Colette Kress在内的四位高管授予共1500万美元股票；Kress因在黄仁勋短暂卸任期间担任临时CEO，另获25万美元现金津贴和2000万美元股票。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/c9e8941e-4a86-4fce-9e02-6894c85fc3d0"
-    },
-    {
-      "rank": 9,
       "title": "OpenAI公布ChatGPT单次查询水电消耗估算",
       "list_title": "OpenAI公布ChatGPT单次查询水电消耗估算",
       "heat": null,
-      "heat_change": "↑ 1021 %",
+      "heat_change": "↓ 14 %",
       "sources": [],
       "summary": "OpenAI 发布技术报告，估算 2026 年 7 月 ChatGPT 和 Codex 单次典型查询的电力与用水消耗：中位数查询用电 0.33 瓦时、数据中心现场用水 0.002 毫升，约合 1 毫升水对应 500 次查询；平均查询用电 2.9 瓦时、用水 0.97 毫升，OpenAI 称少量长任务拉高了均值。美国电网下中位数查询排放 0.15 克二氧化碳当量。OpenAI 称这是首个同时统计数据中心用水和发电用水的行业研究。\n\n报告数据仅覆盖略超四分之一的推理容量（分布于 Google Cloud、Azure 和 CoreWeave），不含训练、API 流量、数据中心建设和芯片制造，电网用水与排放数据仅限美国，且只取自单月。按算力加权，仅约 24% 的数据有特定站点月度用水记录，其余用区域平均值替代，OpenAI 预计这会使水耗估算偏高。OpenAI 还表示，因统计边界更广且含多模态查询，这些数据不宜与其他研究直接比较，也不建议与推理能耗相加。\n\nOpenAI 另称 3 月至 7 月平均每查询用电下降 27%、数据中心用水下降 49%，主要来自…",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/fd9f7fd8-76e8-44f4-bd72-29ae96b561e7"
     },
     {
-      "rank": 10,
-      "title": "OpenAI为ChatGPT新增暴力内容警告与锁定",
-      "list_title": "OpenAI为ChatGPT新增暴力内容警告与锁定",
+      "rank": 9,
+      "title": "Tinsel Alpha 揭晓为 Meta Muse Ember 1.1",
+      "list_title": "Tinsel Alpha 揭晓为 Meta Muse Ember 1.1",
       "heat": null,
-      "heat_change": "↑ 631 %",
+      "heat_change": "↓ 16 %",
       "sources": [],
-      "summary": "OpenAI在ChatGPT上线新的干预机制，针对持续表现出暴力兴趣的用户自动发出警告、终止对话并暂停账号访问。OpenAI称，仅讨论暴力不会终止聊天，24小时锁定需在多次对话中出现令人担忧的使用行为；该措施低于封禁和报警移交，即使未构成停用违规也会适用。对话被终止后用户无法再访问，系统会提示联系危机支持服务或信任的人，青少年则被建议求助家长、监护人或老师。\n\n这套机制与伦敦公共安全机构Moonshot联合开发。OpenAI估计新检查可在人工安全专家介入前覆盖约60%的相关账户，受保护账户平均发送的可能伤害他人信号消息减少43%；OpenAI表示目前正在评估这些保护措施并继续完善方案。",
+      "summary": "Vercel 以 stealth 预览形式免费上线的 Tinsel Alpha，实为 Meta 的 Muse Ember 1.1。Vercel 称该模型现以 meta/muse-ember-1.1 上线 AI Gateway，12 月 15 日前免费，之后自动转为标准计费；Meta 同时在 Muse Code 和 Meta Model API 开放，免费至 12 月 15 日，之后定价为每百万输入 token 0.07 美元、每百万输出 token 0.35 美元，比 Muse Ember 1.0 低 30%，长提示不额外加价。\n\nMeta 称 Muse Ember 1.1 是其最小、最高效的模型，面向工具调用、编码子任务、路由、信息抽取和长文档解析等重复性任务，每任务成本约为 1.0 的一半，Artificial Analysis Intelligence Index v5.0.2 得分 40.8、每任务成本 0.077 美元。MarkTechPost 称其支持文本、图像、音频和视频输入，上下文窗口 1M tokens、最大输出 512K to…",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/3598f4a2-3f59-44dd-b851-8420513e5d04"
+      "story_url": "https://aihot.virxact.com/story/0b9b12d4-a927-443a-b6d6-dba708e3bfb2"
+    },
+    {
+      "rank": 10,
+      "title": "Midjourney发布V9图像模型并开放老用户试用",
+      "list_title": "Midjourney发布V9图像模型并开放老用户试用",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "Midjourney 发布 V9 图像模型，主打更细腻的生成效果，并新增输入提示词时的实时图像预览、取代 2K 工具的 4K 放大器、新的编辑模型、更好的排版文字，以及面向更长更复杂提示词的 thinking mode。据 IT之家报道，thinking mode 会对照提示词检查物体、布局、人体结构和文字并重新生成；改版网站逐步开放，用户仍可切换回 V8.2 或旧版网站。\n\nMidjourney 称，曾订阅但当前未付费的用户可直接登录，获得 25 张免费图片额度试用 V9；图像生成本身仍需订阅使用。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/ad199b85-4311-4c88-829c-d306129950be"
     }
   ]
 }
