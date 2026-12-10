@@ -1,11 +1,70 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T20:18:31.685441+08:00",
+  "generated_at": "2026-12-10T15:30:14.391983+08:00",
   "entities": {
     "grab": {
       "entity": "Grab",
-      "observed_at": "2026-12-09T20:18:31.685441+08:00",
+      "observed_at": "2026-12-10T15:30:14.391983+08:00",
       "jobs": [
+        {
+          "id": "744000166377099",
+          "title": "Senior Testing Engineer (Robotics)",
+          "url": "https://www.grab.careers/en/jobs/744000166377099/senior-testing-engineer-robotics/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
+        {
+          "id": "744000166377049",
+          "title": "Senior Devops Engineer (Robotics)",
+          "url": "https://www.grab.careers/en/jobs/744000166377049/senior-devops-engineer-robotics/",
+          "function_tags": [
+            "engineering",
+            "operations"
+          ]
+        },
+        {
+          "id": "744000166374865",
+          "title": "Software Engineer, iOS",
+          "url": "https://www.grab.careers/en/jobs/744000166374865/software-engineer-ios/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
+        {
+          "id": "744000166370250",
+          "title": "City Associate Pematang Siantar",
+          "url": "https://www.grab.careers/en/jobs/744000166370250/city-associate-pematang-siantar/",
+          "function_tags": []
+        },
+        {
+          "id": "744000166369929",
+          "title": "Intern [GIP] - Marketing & Partnership Execution",
+          "url": "https://www.grab.careers/en/jobs/744000166369929/intern-gip-marketing-partnership-execution/",
+          "function_tags": [
+            "partnerships"
+          ]
+        },
+        {
+          "id": "744000166368459",
+          "title": "Software Engineer, Backend",
+          "url": "https://www.grab.careers/en/jobs/744000166368459/software-engineer-backend/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
+        {
+          "id": "744000166267439",
+          "title": "Reporting Manager, GrabInsure",
+          "url": "https://www.grab.careers/en/jobs/744000166267439/reporting-manager-grabinsure/",
+          "function_tags": []
+        },
+        {
+          "id": "744000166256082",
+          "title": "Senior Corporate Actuary, GrabInsure",
+          "url": "https://www.grab.careers/en/jobs/744000166256082/senior-corporate-actuary-grabinsure/",
+          "function_tags": []
+        },
         {
           "id": "744000166158306",
           "title": "Senior Manager, Mobility Marketplace, Malaysia",
@@ -85,54 +144,12 @@
           "title": "Assistant Manager, Driver Training - Engagement - Product Enablement, Regional COE",
           "url": "https://www.grab.careers/en/jobs/744000166116359/assistant-manager-driver-training-engagement-product-enablement-regional-coe/",
           "function_tags": []
-        },
-        {
-          "id": "744000166016380",
-          "title": "Manager, Enterprise Risk & Business Continuity",
-          "url": "https://www.grab.careers/en/jobs/744000166016380/manager-enterprise-risk-business-continuity/",
-          "function_tags": [
-            "compliance"
-          ]
-        },
-        {
-          "id": "744000165969599",
-          "title": "Assistant Manager, Finance Global Process Owner (OTC)",
-          "url": "https://www.grab.careers/en/jobs/744000165969599/assistant-manager-finance-global-process-owner-otc/",
-          "function_tags": []
-        },
-        {
-          "id": "744000165909009",
-          "title": "Senior Data Scientist",
-          "url": "https://www.grab.careers/en/jobs/744000165909009/senior-data-scientist/",
-          "function_tags": []
-        },
-        {
-          "id": "744000165907339",
-          "title": "Engineering Manager, Developer Platform (CI/CD & Deployment)",
-          "url": "https://www.grab.careers/en/jobs/744000165907339/engineering-manager-developer-platform-cicd-deployment/",
-          "function_tags": [
-            "engineering"
-          ]
-        },
-        {
-          "id": "744000165898800",
-          "title": "Intern, Driver Operations",
-          "url": "https://www.grab.careers/en/jobs/744000165898800/intern-driver-operations/",
-          "function_tags": [
-            "operations"
-          ]
-        },
-        {
-          "id": "744000165868573",
-          "title": "Commercial Lead (F&B)",
-          "url": "https://www.grab.careers/en/jobs/744000165868573/commercial-lead-fb/",
-          "function_tags": []
         }
       ]
     },
     "stripe": {
       "entity": "Stripe",
-      "observed_at": "2026-12-09T20:18:31.685441+08:00",
+      "observed_at": "2026-12-10T15:30:14.391983+08:00",
       "jobs": [
         {
           "id": "8144196",
@@ -191,9 +208,9 @@
           ]
         },
         {
-          "id": "8284962",
-          "title": "Account Executive - Enterprise (Grower) - French Speaking",
-          "url": "https://stripe.com/careers/listing/account-executive-enterprise-grower-french-speaking/8284962",
+          "id": "8413509",
+          "title": "Account Executive , Startups - Hunter",
+          "url": "https://stripe.com/careers/listing/account-executive-startups-hunter/8413509",
           "function_tags": [
             "sales"
           ]
@@ -202,7 +219,7 @@
     },
     "shopify": {
       "entity": "Shopify",
-      "observed_at": "2026-12-09T20:18:31.685441+08:00",
+      "observed_at": "2026-12-10T15:30:14.391983+08:00",
       "jobs": [
         {
           "id": "62d779d3-51c8-4b0a-ab2e-1a440276bb37",
