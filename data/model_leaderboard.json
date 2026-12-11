@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:21:48+08:00",
+  "generated_at": "2026-12-11T20:28:35+08:00",
   "fetched_date": "2026-12-11",
   "source": {
     "name": "AIHOT 大模型排行榜",
@@ -18,7 +18,7 @@
       "cache_price": "¥1.33",
       "input_price": "¥53.38",
       "output_price": "¥266.89",
-      "consensus_score": 79.6,
+      "consensus_score": 79.5,
       "detail_url": "https://aihot.virxact.com/leaderboard/claude-fable-5-2"
     },
     {
@@ -95,18 +95,6 @@
     },
     {
       "rank": 8,
-      "name": "Claude Sonnet 5.5",
-      "provider": "Anthropic",
-      "release_date": "2026-09-28",
-      "completeness": "44 项评测 覆盖 100%",
-      "cache_price": "¥0.67",
-      "input_price": "¥13.34",
-      "output_price": "¥66.72",
-      "consensus_score": 73.3,
-      "detail_url": "https://aihot.virxact.com/leaderboard/claude-sonnet-5-5"
-    },
-    {
-      "rank": 9,
       "name": "Claude Fable 5.1",
       "provider": "Anthropic",
       "release_date": "2026-09-01",
@@ -116,6 +104,18 @@
       "output_price": "¥333.61",
       "consensus_score": 73.3,
       "detail_url": "https://aihot.virxact.com/leaderboard/claude-fable-5-1"
+    },
+    {
+      "rank": 9,
+      "name": "Claude Sonnet 5.5",
+      "provider": "Anthropic",
+      "release_date": "2026-09-28",
+      "completeness": "44 项评测 覆盖 100%",
+      "cache_price": "¥0.67",
+      "input_price": "¥13.34",
+      "output_price": "¥66.72",
+      "consensus_score": 73.3,
+      "detail_url": "https://aihot.virxact.com/leaderboard/claude-sonnet-5-5"
     },
     {
       "rank": 10,
@@ -167,6 +167,18 @@
     },
     {
       "rank": 14,
+      "name": "MiniMax-M4",
+      "provider": "MiniMax",
+      "release_date": "2026-12-03",
+      "completeness": "22 项评测 覆盖 69%",
+      "cache_price": "¥0.3",
+      "input_price": "¥5",
+      "output_price": "¥20",
+      "consensus_score": 69.3,
+      "detail_url": "https://aihot.virxact.com/leaderboard/minimax-m-4"
+    },
+    {
+      "rank": 15,
       "name": "GPT-6.1 Terra",
       "provider": "OpenAI",
       "release_date": "2026-10-26",
@@ -178,7 +190,7 @@
       "detail_url": "https://aihot.virxact.com/leaderboard/gpt-6-1-terra"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "Qwen4 Max",
       "provider": "Alibaba",
       "release_date": "2026-11-16",
@@ -186,20 +198,8 @@
       "cache_price": "¥0.5",
       "input_price": "¥10",
       "output_price": "¥30",
-      "consensus_score": 69.2,
+      "consensus_score": 69.1,
       "detail_url": "https://aihot.virxact.com/leaderboard/qwen-4-max"
-    },
-    {
-      "rank": 16,
-      "name": "MiniMax-M4",
-      "provider": "MiniMax",
-      "release_date": "2026-12-03",
-      "completeness": "21 项评测 覆盖 66%",
-      "cache_price": "¥0.3",
-      "input_price": "¥5",
-      "output_price": "¥20",
-      "consensus_score": 68.9,
-      "detail_url": "https://aihot.virxact.com/leaderboard/minimax-m-4"
     },
     {
       "rank": 17,
@@ -234,7 +234,7 @@
       "cache_price": "¥1.33",
       "input_price": "¥26.69",
       "output_price": "¥133.44",
-      "consensus_score": 68.5,
+      "consensus_score": 68.4,
       "detail_url": "https://aihot.virxact.com/leaderboard/muse-wonder"
     },
     {
@@ -258,7 +258,7 @@
       "cache_price": "¥3.34",
       "input_price": "¥33.36",
       "output_price": "¥200.17",
-      "consensus_score": 67.5,
+      "consensus_score": 67.6,
       "detail_url": "https://aihot.virxact.com/leaderboard/gpt-5-6-sol"
     },
     {
