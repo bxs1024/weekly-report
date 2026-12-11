@@ -1,7 +1,105 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T17:05:38.311402+08:00",
+  "generated_at": "2026-12-12T00:01:39.332151+08:00",
   "candidates": [
+    {
+      "candidate_id": "jobs-4074eec718b2e2f5",
+      "entity_id": "grab",
+      "entity": "Grab",
+      "region": "亚太",
+      "sector": "mobility_payment",
+      "source_type": "jobs_snapshot",
+      "signal_type": "function_buildout",
+      "cluster": "operations",
+      "window": "2026-W50",
+      "window_start": "2026-12-12",
+      "window_end": "2026-12-12",
+      "detected_at": "2026-12-12T00:01:39.332151+08:00",
+      "baseline_count": 17,
+      "current_count": 16,
+      "added_count": 5,
+      "removed_count": 6,
+      "clusters": {
+        "operations": 1,
+        "engineering": 1,
+        "payments": 1
+      },
+      "removed_clusters": {
+        "engineering": 2,
+        "operations": 1
+      },
+      "evidence_refs": [
+        {
+          "job_id": "744000166614018",
+          "title": "Senior Corporate Actuary, GrabInsure",
+          "url": "https://www.grab.careers/en/jobs/744000166614018/senior-corporate-actuary-grabinsure/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000166613759",
+          "title": "Reporting Manager, GrabInsure",
+          "url": "https://www.grab.careers/en/jobs/744000166613759/reporting-manager-grabinsure/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000166600129",
+          "title": "Lead Technical Program Manager",
+          "url": "https://www.grab.careers/en/jobs/744000166600129/lead-technical-program-manager/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000166598985",
+          "title": "Strategy and Operations Manager, Deliveries",
+          "url": "https://www.grab.careers/en/jobs/744000166598985/strategy-and-operations-manager-deliveries/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000166598430",
+          "title": "Software Engineer, Backend - Payments",
+          "url": "https://www.grab.careers/en/jobs/744000166598430/software-engineer-backend-payments/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000166448634",
+          "title": "Reporting Manager, GrabInsure",
+          "url": "https://www.grab.careers/en/jobs/744000166448634/reporting-manager-grabinsure/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000166449095",
+          "title": "Senior Corporate Actuary, GrabInsure",
+          "url": "https://www.grab.careers/en/jobs/744000166449095/senior-corporate-actuary-grabinsure/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000166402449",
+          "title": "Assistant Marketing Manager, B2B",
+          "url": "https://www.grab.careers/en/jobs/744000166402449/assistant-marketing-manager-b2b/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000166377099",
+          "title": "Senior Testing Engineer (Robotics)",
+          "url": "https://www.grab.careers/en/jobs/744000166377099/senior-testing-engineer-robotics/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000166377049",
+          "title": "Senior Devops Engineer (Robotics)",
+          "url": "https://www.grab.careers/en/jobs/744000166377049/senior-devops-engineer-robotics/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000166370250",
+          "title": "City Associate Pematang Siantar",
+          "url": "https://www.grab.careers/en/jobs/744000166370250/city-associate-pematang-siantar/",
+          "change": "removed"
+        }
+      ],
+      "status": "accumulating",
+      "rejection_reason": "insufficient_cluster_strength",
+      "promoted_event_id": ""
+    },
     {
       "candidate_id": "jobs-6fa917f8f30e1c54",
       "entity_id": "grab",

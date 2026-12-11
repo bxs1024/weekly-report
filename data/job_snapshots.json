@@ -1,11 +1,46 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T17:05:38.311402+08:00",
+  "generated_at": "2026-12-12T00:01:39.332151+08:00",
   "entities": {
     "grab": {
       "entity": "Grab",
-      "observed_at": "2026-12-11T17:05:38.311402+08:00",
+      "observed_at": "2026-12-12T00:01:39.332151+08:00",
       "jobs": [
+        {
+          "id": "744000166614018",
+          "title": "Senior Corporate Actuary, GrabInsure",
+          "url": "https://www.grab.careers/en/jobs/744000166614018/senior-corporate-actuary-grabinsure/",
+          "function_tags": []
+        },
+        {
+          "id": "744000166613759",
+          "title": "Reporting Manager, GrabInsure",
+          "url": "https://www.grab.careers/en/jobs/744000166613759/reporting-manager-grabinsure/",
+          "function_tags": []
+        },
+        {
+          "id": "744000166600129",
+          "title": "Lead Technical Program Manager",
+          "url": "https://www.grab.careers/en/jobs/744000166600129/lead-technical-program-manager/",
+          "function_tags": []
+        },
+        {
+          "id": "744000166598985",
+          "title": "Strategy and Operations Manager, Deliveries",
+          "url": "https://www.grab.careers/en/jobs/744000166598985/strategy-and-operations-manager-deliveries/",
+          "function_tags": [
+            "operations"
+          ]
+        },
+        {
+          "id": "744000166598430",
+          "title": "Software Engineer, Backend - Payments",
+          "url": "https://www.grab.careers/en/jobs/744000166598430/software-engineer-backend-payments/",
+          "function_tags": [
+            "engineering",
+            "payments"
+          ]
+        },
         {
           "id": "744000166587029",
           "title": "Merchant Sales Executive, GrabMart & GrabPay",
@@ -87,57 +122,16 @@
           ]
         },
         {
-          "id": "744000166448634",
-          "title": "Reporting Manager, GrabInsure",
-          "url": "https://www.grab.careers/en/jobs/744000166448634/reporting-manager-grabinsure/",
-          "function_tags": []
-        },
-        {
-          "id": "744000166449095",
-          "title": "Senior Corporate Actuary, GrabInsure",
-          "url": "https://www.grab.careers/en/jobs/744000166449095/senior-corporate-actuary-grabinsure/",
-          "function_tags": []
-        },
-        {
           "id": "744000166411082",
           "title": "Associate, Quality Merchant Acquisition",
           "url": "https://www.grab.careers/en/jobs/744000166411082/associate-quality-merchant-acquisition/",
-          "function_tags": []
-        },
-        {
-          "id": "744000166402449",
-          "title": "Assistant Marketing Manager, B2B",
-          "url": "https://www.grab.careers/en/jobs/744000166402449/assistant-marketing-manager-b2b/",
-          "function_tags": []
-        },
-        {
-          "id": "744000166377099",
-          "title": "Senior Testing Engineer (Robotics)",
-          "url": "https://www.grab.careers/en/jobs/744000166377099/senior-testing-engineer-robotics/",
-          "function_tags": [
-            "engineering"
-          ]
-        },
-        {
-          "id": "744000166377049",
-          "title": "Senior Devops Engineer (Robotics)",
-          "url": "https://www.grab.careers/en/jobs/744000166377049/senior-devops-engineer-robotics/",
-          "function_tags": [
-            "engineering",
-            "operations"
-          ]
-        },
-        {
-          "id": "744000166370250",
-          "title": "City Associate Pematang Siantar",
-          "url": "https://www.grab.careers/en/jobs/744000166370250/city-associate-pematang-siantar/",
           "function_tags": []
         }
       ]
     },
     "stripe": {
       "entity": "Stripe",
-      "observed_at": "2026-12-11T17:05:38.311402+08:00",
+      "observed_at": "2026-12-12T00:01:39.332151+08:00",
       "jobs": [
         {
           "id": "8144196",
@@ -207,7 +201,7 @@
     },
     "shopify": {
       "entity": "Shopify",
-      "observed_at": "2026-12-11T17:05:38.311402+08:00",
+      "observed_at": "2026-12-12T00:01:39.332151+08:00",
       "jobs": [
         {
           "id": "62d779d3-51c8-4b0a-ab2e-1a440276bb37",
