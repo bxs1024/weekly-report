@@ -1310,29 +1310,29 @@
       "generated_at": "2026-12-07 08:08"
     },
     "weekly:2026-W50": {
-      "input_hash": "fb5db9e01ae8ddc124b3d90e234a11716bfc5e3c53939ec3418c26565cc26cb5",
+      "input_hash": "03caca9a5168cadf12631d71e7c56add97ea793244beaf08de25f245769076a1",
       "editorial": {
-        "editorial_title": "数字欧元落地与AI代理抢滩",
-        "mainline": "欧盟就数字欧元立法达成协议并设余额上限，支付监管框架成型；同时Cloudflare、Naver、Meta密集上线AI代理产品，平台入口争夺从模型转向代理。两条线交汇于合规与分发，出海企业需重估欧洲支付接入与AI代理渠道策略。",
+        "editorial_title": "AI入口战与支付合规双线收紧",
+        "mainline": "Naver以AI助手Bird切入韩国搜索入口，Cloudflare同步开放AI代理搜索API，智能体分发层竞争升温；另一边欧盟数字欧元立法落地、Affirm获批设银行，支付与合规门槛同步抬高，出海企业需重估本地化路径。",
         "themes": {
-          "ai_infra": "Cloudflare上线Agent搜索API、Naver下周推AI Agent Bird，平台层开始把代理能力封装为可调用接口；腾讯启动CarbonX 3.0将AI气候方案推向出海场景。竞争焦点从模型转向代理分发入口。",
-          "expansion": "美团小象厨房内测，巨头涌入现炒厨房业态，餐饮供应链与厨房设备数字化采购需求随之抬升；Meta在阿联酋推AI代理Muse并联合本地品牌，Adyen携手皇家约旦航空覆盖14市场支付，区域扩张沿本地化合作推进。",
-          "payments": "欧盟就数字欧元立法达成协议并将账户余额上限设为€3000，支付监管框架进入实施准备；Nubank预计2031年前ROE超40%并启动回购，Rogo获$400M融资，拉美金融科技资本充裕度上升。",
-          "commerce": "伊利诺伊州信用卡法案获商户支持，刷卡费率与路由规则变化将直接改写支付机构收入结构；日本Cool Japan Fund亏损$335M后关闭，家得宝新CEO押注7000亿美元专业市场，商户端与主权基金两端同时调整。",
-          "compliance": "欧盟竞争负责人承诺更多DMA与反垄断调查，Meta欧盟定向广告禁令诉讼败诉，平台合规压力上升；Tempo成立后量子安全工作组，安全合规从反垄断向密码学迁移延伸。",
-          "developer": "PIF或数周内宣布EA与Savvy合并，中东主权资本加速整合游戏资产；e27分析指出赢新加坡不等于赢东南亚，市场碎片化要求按国别制定渠道策略；Verizon以$8B收购Fidium光纤与频谱，基础设施整合同步推进。"
+          "ai_infra": "Naver的Bird助手最早下周上线，把搜索入口与本地服务打包成智能体；Cloudflare同日开放AI代理搜索API，Databricks补企业检索模型，分发层与工具层同时卡位。",
+          "expansion": "美团小象厨房进入内测，巨头加码现炒厨房；Meta在阿联酋推AI代理Muse并绑本地品牌，Adyen覆盖皇家约旦航空14市场支付，扩张路径从餐饮供应链延伸到区域支付与本地化合作。",
+          "payments": "Nubank给出2031年前ROE超40%指引并启动回购，Rogo以3.75B估值融资，Affirm获FDIC批准设银行，欧盟数字欧元立法达成协议，拉美盈利与欧美牌照门槛同时改写合作逻辑。",
+          "commerce": "商户集体支持伊利诺伊州信用卡法案，刷卡费率与路由规则面临调整；Zoox联创推出变形配送机器人，家得宝新CEO押注7000亿美元专业市场，日本Cool Japan Fund亏损后关闭，商户侧成本与物流自动化同步洗牌。",
+          "compliance": "欧盟竞争负责人承诺更多DMA与反垄断调查，Meta在定向广告禁令诉讼中败诉，Tempo成立后量子安全工作组，云互操作与广告合规成本上升，第三方迁移工具需求随之抬头。",
+          "developer": "PIF或数周内宣布EA与Savvy合并，中东游戏资产走向集中；e27再提赢新加坡不等于赢东南亚，Reflexivity获LSEG领投C轮，Verizon以80亿美元收购Fidium光纤，平台生态按国别与基础设施分层重组。"
         },
         "theme_titles": {
-          "ai_infra": "亚太AI代理入口战开打，云厂商抢发搜索与Agent API",
-          "expansion": "美团内测现炒厨房，中东与航空支付同步扩围",
-          "payments": "数字欧元立法落定，拉美数字银行释放资本信号",
-          "commerce": "美国刷卡费率博弈升温，日本主权基金投资失利关停",
-          "compliance": "欧盟DMA调查加码，后量子安全工作组启动",
-          "developer": "中东游戏资产整合在即，东南亚碎片化再被强调"
+          "ai_infra": "Naver推AI助手Bird，搜索入口转向智能体分发",
+          "expansion": "美团小象厨房内测，现炒业态带火供应链采购",
+          "payments": "Nubank回购与Affirm设银行，支付牌照价值重估",
+          "commerce": "伊利诺伊刷卡法案获商户支持，支付路由规则生变",
+          "compliance": "欧盟DMA调查加码，Meta广告禁令诉讼败诉",
+          "developer": "PIF拟合并EA与Savvy，中东游戏平台集中化"
         }
       },
       "channel": "DeepSeek",
-      "generated_at": "2026-12-12 00:08"
+      "generated_at": "2026-12-12 17:27"
     }
   }
 }
