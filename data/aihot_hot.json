@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T20:28:26+08:00",
-  "fetched_date": "2026-12-11",
+  "generated_at": "2026-12-12T13:11:02+08:00",
+  "fetched_date": "2026-12-12",
   "source": {
     "name": "AIHOT 热点榜",
     "url": "https://aihot.virxact.com/hot",
@@ -9,39 +9,28 @@
   "items": [
     {
       "rank": 1,
+      "title": "OpenAI发布GPT-6.3 Astra，付费套餐用量提升3倍",
+      "list_title": "OpenAI发布GPT-6.3 Astra，付费套餐用量提升3倍",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，面向编码、视觉设计和专业工程等任务，已在 ChatGPT、Codex 和 API 上线。OpenAI 称，ChatGPT Plus、Pro、Business 用户在同一套餐下的用量较 GPT-6.2 Astra 提升 3 倍；API 价格不变，每百万 tokens 输入 8 美元、缓存输入 0.40 美元、输出 40 美元。\n\nOpenAI 称该模型在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，每任务成本约为 Fable 的十分之一；第三方数据给出单任务 4.40 美元对 49.98 美元。Cognition 称在 FrontierCode 2.0 上 Astra 得分 44.1%，与 GPT-6.2 Astra 持平，成本约为其四分之三。Artificial Analysis 测得其在 AA-Robotics v0.1 上得 96 分，高于 GPT-6.2 Astra 的 79 分。\n\n新模型还带来音频与视频理解，…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/efef26d9-76ad-48e2-970d-ed4dd1b520d2"
+    },
+    {
+      "rank": 2,
       "title": "Google 发布两款 Gemini 语音转写模型",
       "list_title": "Google 发布两款 Gemini 语音转写模型",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↓ 16 %",
       "sources": [],
       "summary": "Google DeepMind 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型，分别面向实时语音智能体和长音频。Gemini Transcribe 1 单次请求可处理最长 8 小时音频，支持 93 种语言、词级时间戳和最多 8 位说话人；两款模型均允许开发者提供最多 1,000 个自定义术语。\n\n开发者可通过 Gemini API 和 Google AI Studio 使用，企业版在 Gemini for business 的 API 与控制台正式可用；消费者端已上线 Gemini App 和 YouTube，为包括 Shorts 在内的所有视频提供自动字幕，并正在 Chrome 和 Antigravity 逐步推出。\n\n第三方评测机构 Artificial Analysis 称，Gemini Transcribe 1 的 AA-WER 错误率从 2.60% 降至 2.18%，转录速度为 145 倍实时，每 1,000 分钟收费 3.20 美元；Gemini Transcrib…",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/65e078da-5023-43fb-816c-a8dd94c15c05"
     },
     {
-      "rank": 2,
-      "title": "Google AI Ultra 试点接入 7 款第三方编码工具",
-      "list_title": "Google AI Ultra 试点接入 7 款第三方编码工具",
-      "heat": null,
-      "heat_change": "↓ 16 %",
-      "sources": [],
-      "summary": "Google 启动试点，允许 Google AI Ultra 订阅者用个人套餐在 Amp、Vercel fx、Hermes Agent、omp、OpenClaw、OpenCode、Pi 这 7 款第三方编码工具中直接调用 Gemini 4 系列模型，无需配置 API 密钥。Google 称试点持续至 2027 年 1 月 9 日，订阅者获得独立的每月额度，不影响其在 Antigravity、Gemini 应用和 AI Studio 的现有用量；额度用尽后可接入 Gemini API 密钥继续使用。\n\n适用对象有限制：仅限个人账户的 Ultra 订阅者及付费家庭计划管理者，家庭组共享成员、AI Pro 和 Plus 订阅者、Workspace、Education 及 Ultra for Business 账户均不参与；服务仅在同时支持 Ultra 和 Gemini API 的国家和地区提供。OpenClaw 称，2026.12.6+ 版本用户可在应用内通过 Google 账号登录直连，套餐额度内不产生额外 API 账单。\n\nGoogle 员工 Lo…",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/c4338859-82c6-4ce7-b720-1dc94bd4a83b"
-    },
-    {
       "rank": 3,
-      "title": "英伟达将黄仁勋基本年薪降至1美元",
-      "list_title": "英伟达将黄仁勋基本年薪降至1美元",
-      "heat": null,
-      "heat_change": "↓ 16 %",
-      "sources": [],
-      "summary": "英伟达12月9日提交的证券申报披露，董事会薪酬委员会已批准将首席执行官黄仁勋的年度基本薪资降至1美元（扣除员工福利缴款所需金额后），直至2028财年末；在此期间他不参加任何现金激励计划，也不会在预计2027年3月进行的2028财年高管薪酬流程中获得新股权奖励。\n\n同一份申报显示，四位高管各获目标价值1,500万美元的限制性股票单位，分两年按季度归属，条件是持续任职至各归属日。首席财务官Colette Kress因在黄仁勋卸任期间担任代理首席执行官，另获25万美元现金津贴及目标价值2,000万美元的限制性股票单位。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/c9e8941e-4a86-4fce-9e02-6894c85fc3d0"
-    },
-    {
-      "rank": 4,
       "title": "METR评审后，Anthropic上调AI研发自动化风险评级",
       "list_title": "METR评审后，Anthropic上调AI研发自动化风险评级",
       "heat": null,
@@ -52,70 +41,81 @@
       "story_url": "https://aihot.virxact.com/story/3aabd081-71a3-4091-8bdb-36fef02d65b1"
     },
     {
-      "rank": 5,
-      "title": "谷歌全球上线企业版 Gemini 智能体，可调用竞品模型",
-      "list_title": "谷歌全球上线企业版 Gemini 智能体，可调用竞品模型",
+      "rank": 4,
+      "title": "OpenAI发布GPT-6.3 Astra旗舰模型",
+      "list_title": "OpenAI发布GPT-6.3 Astra旗舰模型",
       "heat": null,
-      "heat_change": "↓ 16 %",
+      "heat_change": "↓ 15 %",
       "sources": [],
-      "summary": "谷歌于当地时间 12 月 9 日面向全球企业用户推出 Gemini 智能体，它可在 Google Workspace 及 Slack 等连接服务中执行任务，运行在云端，可调用邮件、文档和日历信息。除谷歌自家模型外，它还可调用 Anthropic 的 Claude Opus 5.5 和 Sonnet 5.5；OpenAI 模型将从下周起以预览形式提供，The Decoder 称计划自 12 月 14 日起以试用方式提供。智能体可根据任务自动选择模型。\n\n谷歌同日推出可与用户协作的子智能体 Minis，用户可为其定制个人或团队用途。Minis 在 Workspace 各应用中通过提示词委派任务，以用户既有凭据运行，仅访问用户授权的系统和数据，并只与用户本人交互。The Verge 称，首批以预览形式推出的是团队版 Minis；个人版 Minis 及团队版在 Chat、Docs 和邮件中的多用户协作将在未来几周推出。\n\n定价方面，谷歌为企业提供按量付费或购买含一定 AI 用量的订阅两种方式。可调用竞品模型的实际效果尚未见独立验证。",
+      "summary": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，主打编码、专业工作和设计，官方称其在理解需求、遵循指令和解释工作过程上更好，并原生支持音频和视频输入。OpenAI 称它是迄今最快的前沿模型，发布当天起可在 Codex 和 API 中使用；随后 OpenAI Developers 又发布了音频理解与视频理解的开发指南。\n\nVercel 已在 AI Gateway 上线该模型，模型名为 openai/gpt-6.3-astra，对延迟敏感的场景可用 openai/gpt-6.3-astra-fast。Vercel 称网关按供应商价格计费、不加价，也不对推理收取平台费，BYOK 请求同样适用；要在 Claude Code、Codex、Cursor 等工具中使用，需安装最新版 Vercel CLI 并运行 setup。\n\nOpenAI 员工 Dominik Kundel 演示称，整段视频由 GPT-6.3 Astra 生成、配乐也由该模型挑选，仅开头钢琴片段为真人演奏；OpenAI Developers 称该发布视频由 GPT-6.3 Astr…",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/c70e72b8-3e63-404c-908b-710642ed14eb"
+      "story_url": "https://aihot.virxact.com/story/3137e9e9-d273-43bc-989d-504a03c7abb7"
+    },
+    {
+      "rank": 5,
+      "title": "Anthropic 联创夫妇向近 2000 万美国儿童赠股",
+      "list_title": "Anthropic 联创夫妇向近 2000 万美国儿童赠股",
+      "heat": null,
+      "heat_change": "↑ 17 %",
+      "sources": [],
+      "summary": "Anthropic 联合创始人、首席算力官汤姆·布朗与妻子米歇尔宣布，捐出部分个人持有的 Anthropic 股票，向近 2000 万名美国儿童每人赠送 1 股。按周五股价计算，这笔捐赠价值约 24 亿美元，约占布朗上市后所持约 2.41 亿股的 8%。\n\n受益对象为 2022 至 2026 年出生的所有美国儿童，每年约 360 万人。股票将通过面向 18 岁以下美国人的税收递延投资账户“特朗普账户”发放。布朗称这只是捐赠的开始。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/290719e6-e4be-43b9-a355-fff1e957bf5b"
     },
     {
       "rank": 6,
+      "title": "Thinking Machines 开源循环模型 Inkling 2 Mini",
+      "list_title": "Thinking Machines 开源循环模型 Inkling 2 Mini",
+      "heat": null,
+      "heat_change": "↑ 103 %",
+      "sources": [],
+      "summary": "Thinking Machines Lab 发布开源权重模型 Inkling 2 Mini，采用循环 Transformer 架构，将中间 12 层每 token 运行三次，总参数 26.4B、激活 3.4B，可在 32GB 内存以上的 Mac 本地运行。权重已在 Hugging Face 开放，并可在 Tinker 上推理和定制。\n\n发布后，Ollama 0.40.17 预发布版加入支持，Unsloth 提供多档 GGUF 量化，称可跑在 16GB 内存设备上，并发布免费微调 notebook，称本地训练需 22GB 显存。Hugging Face 团队在单张 RTX PRO 6000 96GB 上完成推理调优，单用户解码达 190.6 tok/s。\n\n12 月 11 日，Thinking Machines 又开放了后训练之前的预训练基础检查点 Inkling 2 Mini Base，以 Apache 2.0 许可发布，定位为微调和研究用途，而非开箱即用的聊天模型。第三方评测中，Artificial Analysis 称其与 Qwen3.8 2…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/0cf0f02a-0464-43db-b253-ed1878937b74"
+    },
+    {
+      "rank": 7,
+      "title": "OpenAI 推出 GPT-6.3 Astra 并接入 Grok Build",
+      "list_title": "OpenAI 推出 GPT-6.3 Astra 并接入 Grok Build",
+      "heat": null,
+      "heat_change": "↑ 34 %",
+      "sources": [],
+      "summary": "OpenAI 发布 GPT-6.3 Astra，开始向 Plus、Pro、Business、Enterprise 和 Edu 用户推送，可在 ChatGPT 和 Codex 中使用；API 中的 gpt-6.3-astra 同步开放，OpenAI 称其为 API 中迄今最快的前沿模型，定价与 GPT-6.2 Astra 相同。\n\nOpenAI 公告把推送范围写作 ChatGPT Work 和 Codex，开发者渠道的说明则写作 ChatGPT 和 Codex，两处产品名称表述略有差异。\n\nCursor 随后宣布 GPT-6.3 Astra 已在其 Grok Build 中可用，定价为输入每百万 tokens 8 美元、输出每百万 tokens 40 美元。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/5ceb4299-7448-4969-ba3e-fd08b45cd0c5"
+    },
+    {
+      "rank": 8,
       "title": "DeepMind 发布 AlphaFold Kinome 激酶信号预测模型",
       "list_title": "DeepMind 发布 AlphaFold Kinome 激酶信号预测模型",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↓ 16 %",
       "sources": [],
-      "summary": "Google DeepMind 发布基于 AlphaFold 3 的分子生物学模型 AlphaFold Kinome，用于预测激酶如何给目标蛋白加上磷酸标签以调控细胞信号。DeepMind 称，该模型可对全长蛋白质进行三维建模，表现优于多肽实验室测试，并将激酶搜索范围缩小近 3 倍；在完全没有酵母训练数据的情况下，它映射出的新酵母靶点已由 Sir Paul Nurse 在 The Crick 的实验室于活细胞中验证。\n\nDeepMind 同时在 AlphaFold Database 中发布超过 1.5 亿条激酶信号预测，覆盖人类及小鼠、果蝇、线虫、芽殖酵母和裂殖酵母五种模式生物。这些预计算预测对非商业研究免费开放。",
+      "summary": "Google DeepMind 发布基于 AlphaFold 3 的分子生物学模型 AlphaFold Kinome，用于预测激酶如何通过磷酸化修饰靶标蛋白、调控细胞信号。DeepMind 称，该模型可对全长蛋白质进行三维建模，表现优于多肽实验室测试，并将激酶搜索范围缩小近 3 倍；在完全没有酵母训练数据的情况下，它映射出的新酵母靶点已由 Sir Paul Nurse 在 The Crick 的实验室于活细胞中验证。\n\nDeepMind 联合 EMBL-EBI 在 AlphaFold Database 中公开覆盖人类及小鼠、果蝇、线虫、芽殖酵母和裂殖酵母共 6 个物种的超过 1.5 亿条激酶信号预测。DeepMind 称这些预计算预测对非商业研究免费开放；Demis Hassabis 称全部 1.5 亿+ 预测已免费开放。\n\n此外，DeepMind 同步推出适配谷歌 Antigravity 平台的 AlphaFold Kinome 科学技能。DeepMind 称该模型让构建虚拟细胞更近一步。",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/ca5446e0-6c82-45f3-8664-b5b711ce24d7"
     },
     {
-      "rank": 7,
-      "title": "Google 发布 Nano Banana 3，主打分层精准编辑",
-      "list_title": "Google 发布 Nano Banana 3，主打分层精准编辑",
-      "heat": null,
-      "heat_change": "↓ 39 %",
-      "sources": [],
-      "summary": "Google 于 12 月 8 日发布图像模型 Nano Banana 3，主打精确编辑与多层控制：可点选或通过提示词隔离单个物体进行编辑，其余场景保持不变；可将平面图像拆分为背景、物体、文字等图层，并补全被遮挡的内容；还支持 hex 精确取色、透明背景、SVG 可编辑文本输出、多轮与角色一致性，以及 1K/2K 原生输出、可放大至 4K/8K。\n\nGoogle 称这是其迄今最精准的图像模型。该模型已在 Google Search 全球上线，用户可直接让 Search 创建图像，也可通过搜索框加号菜单或 AI Mode 上传图片进行编辑。它同时接入 Google Flow，并配套推出新图像编辑器和 8 个 Flow Tools；其中编辑器和 Flow Tools 仅限网页端，Google AI Pro 和 Ultra 订阅者可使用更高级功能。Gemini API 和 Flow 中的 Nano Banana 3 支持 SVG 分层矢量输出。Gemini 称该模型可在 Gemini 中免费试用，但有限制，且功能因套餐而异。Vercel AI Gate…",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/16dd47d6-f3a4-4a35-8b23-0b879de7295f"
-    },
-    {
-      "rank": 8,
-      "title": "Claude 上线 Explore 测试版，可共享并改编 Artifacts",
-      "list_title": "Claude 上线 Explore 测试版，可共享并改编 Artifacts",
-      "heat": null,
-      "heat_change": "↓ 16 %",
-      "sources": [],
-      "summary": "Anthropic 为 Claude 推出 Explore 页面测试版，网页端和桌面端均可使用。同事用 Claude 制作的 artifact 分享到该页面后，其他人可以直接使用，或通过 Make your own 生成私有副本再修改，无需写代码。\n\nTeam 和 Enterprise 套餐的公司拥有内部 Explore 页面，管理员可置顶最有用的 artifacts；任何人都可以浏览公开页面。企业版默认关闭，需由所有者开启；在 Ultra 套餐中，用户可认领用户名并在支持地区将个人资料设为公开。\n\n公开页面不在欧盟和英国提供，该功能也尚未向 HIPAA 就绪组织开放。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/4e33cc8b-929c-4d27-81e8-1df00b4ac97b"
-    },
-    {
       "rank": 9,
-      "title": "OpenAI公布ChatGPT单次查询水电消耗估算",
-      "list_title": "OpenAI公布ChatGPT单次查询水电消耗估算",
+      "title": "OpenAI 第四季度营收未达内部目标",
+      "list_title": "OpenAI 第四季度营收未达内部目标",
       "heat": null,
-      "heat_change": "↓ 14 %",
+      "heat_change": "",
       "sources": [],
-      "summary": "OpenAI 发布技术报告，估算 2026 年 7 月 ChatGPT 和 Codex 单次典型查询的电力与用水消耗：中位数查询用电 0.33 瓦时、数据中心现场用水 0.002 毫升，约合 1 毫升水对应 500 次查询；平均查询用电 2.9 瓦时、用水 0.97 毫升，OpenAI 称少量长任务拉高了均值。美国电网下中位数查询排放 0.15 克二氧化碳当量。OpenAI 称这是首个同时统计数据中心用水和发电用水的行业研究。\n\nOpenAI 随后公布的分布数据显示，负载最重的 10% 查询占其统计的全部电力、水和排放的一半以上，较轻的一半查询占比不到 6%。\n\n报告数据仅覆盖略超四分之一的推理容量（分布于 Google Cloud、Azure 和 CoreWeave），不含训练、API 流量、数据中心建设和芯片制造，电网用水与排放数据仅限美国，且只取自单月。按算力加权，仅约 24% 的数据有特定站点月度用水记录，其余用区域平均值替代，OpenAI 预计这会使水耗估算偏高。OpenAI 还表示，因统计边界更广且含多模态查询，这些数据不宜与其他研究…",
+      "summary": "《华尔街日报》援引知情人士称，OpenAI 截至 11 月底的年化收入约 500 亿美元，与两个月前基本持平，比内部对第四季度的预期低近 20%。该报将增长乏力主要归因于 GPT-6.2 推出后市场反响平平，未能复制 9 月 GPT-6 发布后的销售激增；消费者和企业支出增长均慢于预期。\n\n后续报道进一步给出缺口结构：企业业务第四季度营收比内部目标低 42%，GPT-6.2 Astra 发布近两周后，GitHub、Jane Street 和 OpenRouter 在 6.2 高端模型上的支出比前代少 95%，约解释了一半营收缺口；企业销售约占 11 月营收一半，环比仅增 1%，广告业务落后第四季度目标近 20%。\n\nTechCrunch 报道补充，OpenAI 的 Tibo Sottiaux 于 11 月 25 日承认 GPT-6.2 上线时存在计费错误，多数用户对 GPT-6.2 Astra 和 Sol 的用量被错误打折，修复后用户额度消耗将分别加快 40% 和 25%。《华尔街日报》还称，OpenAI 2026 年烧钱比 25 亿美元预测高约…",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/fd9f7fd8-76e8-44f4-bd72-29ae96b561e7"
+      "story_url": "https://aihot.virxact.com/story/35ccf47c-0618-48fd-98a5-143cf9655609"
     },
     {
       "rank": 10,
-      "title": "Claude Duet 结束研究预览，在 150 多国上线",
-      "list_title": "Claude Duet 结束研究预览，在 150 多国上线",
+      "title": "ChatGPT 在技术对话中识别中风前兆",
+      "list_title": "ChatGPT 在技术对话中识别中风前兆",
       "heat": null,
-      "heat_change": "↓ 16 %",
+      "heat_change": "↑ 129 %",
       "sources": [],
-      "summary": "Anthropic 宣布 Claude Duet 结束研究预览，在超过 150 个国家向 Pro、Max、Ultra 和 Team 订阅用户开放，无需等候名单，并已登陆 iOS、Android、Mac 和网页端。该应用让 Claude 作为主动式智能体工作：主动检查邮箱、日历等已连接工具并接取任务，用户不在时也持续推进，并提供晨间简报。\n\n该产品于 10 月 21 日以研究预览形式推出，最初仅限美国 Pro 和 Max 用户通过候补名单获得邀请；11 月中旬，等待名单上的美国 Pro、Max 和 Ultra 订阅者已全部收到邀请，当时研究预览附带限额重置，Pro 为 3 次，Max 和 Ultra 为 1 次。正式上线后，Duet 中的工作与 Claude、Claude Code 共用套餐限额，复杂任务可能消耗更多。\n\nEEA、英国和瑞士暂未开放，Anthropic 称正在推进；Enterprise 计划用户可通过销售团队申请私有 beta。Anthropic 此前介绍的安全设计中，发送、付款、删除等操作需用户在审批卡确认，密码、cookie 和…",
+      "summary": "一名 60 岁男子在与 ChatGPT 进行与医疗无关的技术支持对话时，文字表达错乱；ChatGPT 判断其可能出现神经系统异常，建议立即拨打急救电话。该男子随后在耶路撒冷沙雷泽德克医疗中心被确诊为短暂性脑缺血发作（TIA），住院数日。\n\n该院神经内科主任称，这是首例有记录显示 ChatGPT 在处理与医疗无关的提问时主动识别出医疗问题。OpenAI 联合创始人格雷格·布罗克曼在转发相关消息时称，ChatGPT 可能救了这个人的命，并形容它像“口袋里的智能助手”。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/49bd934f-e6c9-434e-87b0-34b8e08b8efd"
+      "story_url": "https://aihot.virxact.com/story/f8a4eca6-59a8-49c7-9e80-776e68b6c73d"
     }
   ]
 }
