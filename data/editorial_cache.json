@@ -1310,29 +1310,29 @@
       "generated_at": "2026-12-07 08:08"
     },
     "weekly:2026-W50": {
-      "input_hash": "03caca9a5168cadf12631d71e7c56add97ea793244beaf08de25f245769076a1",
+      "input_hash": "ce3ce1acc5df3c60a82788f368e158e90fe912326e8719a585791e2238f44ca2",
       "editorial": {
-        "editorial_title": "AI入口战与支付合规双线收紧",
-        "mainline": "Naver以AI助手Bird切入韩国搜索入口，Cloudflare同步开放AI代理搜索API，智能体分发层竞争升温；另一边欧盟数字欧元立法落地、Affirm获批设银行，支付与合规门槛同步抬高，出海企业需重估本地化路径。",
+        "editorial_title": "AI入口战与支付规则重写",
+        "mainline": "Naver把AI助手Bird嵌入搜索入口，Cloudflare同步开放AI代理搜索API，智能体分发权正从应用商店转向搜索与云平台；另一边，伊利诺伊州信用卡法案与欧盟数字欧元立法同步推进，支付路由与费率规则面临重写。入口与规则同时位移，出海BD需重新评估渠道卡位与合规成本。",
         "themes": {
-          "ai_infra": "Naver的Bird助手最早下周上线，把搜索入口与本地服务打包成智能体；Cloudflare同日开放AI代理搜索API，Databricks补企业检索模型，分发层与工具层同时卡位。",
-          "expansion": "美团小象厨房进入内测，巨头加码现炒厨房；Meta在阿联酋推AI代理Muse并绑本地品牌，Adyen覆盖皇家约旦航空14市场支付，扩张路径从餐饮供应链延伸到区域支付与本地化合作。",
-          "payments": "Nubank给出2031年前ROE超40%指引并启动回购，Rogo以3.75B估值融资，Affirm获FDIC批准设银行，欧盟数字欧元立法达成协议，拉美盈利与欧美牌照门槛同时改写合作逻辑。",
-          "commerce": "商户集体支持伊利诺伊州信用卡法案，刷卡费率与路由规则面临调整；Zoox联创推出变形配送机器人，家得宝新CEO押注7000亿美元专业市场，日本Cool Japan Fund亏损后关闭，商户侧成本与物流自动化同步洗牌。",
-          "compliance": "欧盟竞争负责人承诺更多DMA与反垄断调查，Meta在定向广告禁令诉讼中败诉，Tempo成立后量子安全工作组，云互操作与广告合规成本上升，第三方迁移工具需求随之抬头。",
-          "developer": "PIF或数周内宣布EA与Savvy合并，中东游戏资产走向集中；e27再提赢新加坡不等于赢东南亚，Reflexivity获LSEG领投C轮，Verizon以80亿美元收购Fidium光纤，平台生态按国别与基础设施分层重组。"
+          "ai_infra": "Naver的Bird最早下周上线，把AI助手直接放在搜索框里，韩国本地服务分发格局随之松动；Cloudflare同日开放AI代理搜索API，Databricks发布企业检索模型，智能体调用搜索与数据的链路正在标准化。入口层与工具层同时卡位，应用分发权从商店向搜索和云平台转移。",
+          "expansion": "美团小象厨房进入内测，现炒业态从平台流量战转向供应链与厨房设备数字化采购；Meta在阿联酋联合本地品牌推出AI代理Muse，Adyen把皇家约旦航空支付覆盖扩至14个市场。中资本地生活与中东AI代理同步扩圈，区域合作从流量采买转向本地基建绑定。",
+          "payments": "Nubank预计2031年前ROE超40%并启动回购，拉美数字银行用资本回报证明盈利模型；Affirm获FDIC批准设立银行，BNPL机构向持牌银行实体靠拢；欧盟就数字欧元立法达成协议。拉美盈利信号与欧美牌照化并行，金融科技合作从流量分发转向资产负债表能力。",
+          "commerce": "伊利诺伊州信用卡法案获得商户集体支持，刷卡费率与路由规则成为零售与支付机构的直接收入变量；Zoox联合创始人推出变形配送机器人，家得宝新CEO押注7000亿美元专业市场。商户端议价权上升与履约硬件创新同步，电商物流合作需重算费率与最后一公里成本。",
+          "compliance": "欧盟竞争负责人承诺更多DMA与反垄断调查，Meta在欧盟定向广告禁令诉讼中败诉，平台数据使用边界进一步收窄；Tempo成立后量子安全工作组，把加密迁移提上日程。监管压力从反垄断延伸到广告定向与量子安全，云与广告技术供应商的合规成本正在前置。",
+          "developer": "PIF或数周内宣布EA与Savvy合并，中东主权基金把游戏资产整合为区域平台；Verizon以80亿美元收购Fidium光纤与频谱，电信资本转向固网资产；e27再提“赢新加坡不等于赢东南亚”。平台整合与基建并购并行，东南亚和中东的本地化渠道与合规策略需按国别拆解。"
         },
         "theme_titles": {
-          "ai_infra": "Naver推AI助手Bird，搜索入口转向智能体分发",
-          "expansion": "美团小象厨房内测，现炒业态带火供应链采购",
-          "payments": "Nubank回购与Affirm设银行，支付牌照价值重估",
-          "commerce": "伊利诺伊刷卡法案获商户支持，支付路由规则生变",
-          "compliance": "欧盟DMA调查加码，Meta广告禁令诉讼败诉",
-          "developer": "PIF拟合并EA与Savvy，中东游戏平台集中化"
+          "ai_infra": "Naver将AI助手嵌入搜索入口，云厂商开放代理检索API",
+          "expansion": "美团内测现炒厨房，Meta在阿联酋落地AI代理",
+          "payments": "Nubank给出40%ROE指引，Affirm获批设银行",
+          "commerce": "伊利诺伊州信用卡法案获商户支持，配送机器人变形落地",
+          "compliance": "欧盟承诺更多DMA调查，Meta定向广告诉讼败诉",
+          "developer": "PIF推进EA与Savvy合并，Verizon 80亿美元收购光纤"
         }
       },
       "channel": "DeepSeek",
-      "generated_at": "2026-12-12 17:27"
+      "generated_at": "2026-12-12 23:33"
     }
   }
 }
