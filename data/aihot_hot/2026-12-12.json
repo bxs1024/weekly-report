@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:11:02+08:00",
+  "generated_at": "2026-12-12T20:38:33+08:00",
   "fetched_date": "2026-12-12",
   "source": {
     "name": "AIHOT 热点榜",
@@ -12,9 +12,9 @@
       "title": "OpenAI发布GPT-6.3 Astra，付费套餐用量提升3倍",
       "list_title": "OpenAI发布GPT-6.3 Astra，付费套餐用量提升3倍",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↓ 15 %",
       "sources": [],
-      "summary": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，面向编码、视觉设计和专业工程等任务，已在 ChatGPT、Codex 和 API 上线。OpenAI 称，ChatGPT Plus、Pro、Business 用户在同一套餐下的用量较 GPT-6.2 Astra 提升 3 倍；API 价格不变，每百万 tokens 输入 8 美元、缓存输入 0.40 美元、输出 40 美元。\n\nOpenAI 称该模型在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，每任务成本约为 Fable 的十分之一；第三方数据给出单任务 4.40 美元对 49.98 美元。Cognition 称在 FrontierCode 2.0 上 Astra 得分 44.1%，与 GPT-6.2 Astra 持平，成本约为其四分之三。Artificial Analysis 测得其在 AA-Robotics v0.1 上得 96 分，高于 GPT-6.2 Astra 的 79 分。\n\n新模型还带来音频与视频理解，…",
+      "summary": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，面向编码、视觉设计和专业工程，即日起在 ChatGPT 和 Codex 中向 Plus、Pro、Business、Edu、Enterprise 用户推出，API 以 gpt-6.3-astra 提供。OpenAI 称 Plus、Pro、Business 用户在同一套餐下的用量较 GPT-6.2 Astra 提升 3 倍；API 每百万 token 价格不变（输入 8 美元、缓存输入 0.40 美元、输出 40 美元）。\n\nOpenAI 称该模型在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，每任务成本约为 Fable 的十分之一；第三方 Rohan Paul 给出的数字是单任务 4.40 美元对 49.98 美元。Cognition 称在 FrontierCode 2.0 上 Astra 得分 44.1%，与 GPT-6.2 Astra 持平，成本约为其四分之三。Artificial Analysis 称其在 AA-R…",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/efef26d9-76ad-48e2-970d-ed4dd1b520d2"
     },
@@ -31,43 +31,43 @@
     },
     {
       "rank": 3,
-      "title": "METR评审后，Anthropic上调AI研发自动化风险评级",
-      "list_title": "METR评审后，Anthropic上调AI研发自动化风险评级",
-      "heat": null,
-      "heat_change": "",
-      "sources": [],
-      "summary": "METR对Anthropic 2026年8月风险报告的“自动化研发风险”章节做独立评审，同意7月15日模型的直接灾难性风险为“低”，但认为其可能已触及Anthropic负责任扩展政策中“2x Acceleration”的早期预警阈值。METR称，经11周内部调查，Anthropic模型改进速度约为一年前的两倍，约80%的加速归因于AI被用于公司自身研究，并排除了训练算力更快增长的解释；The Decoder称，自2025年10月以来模型测试分数提升速度约加快1.9倍，可能已在7月15日达到预警阈值。\n\n此次评审属高权限评估，Anthropic向METR提供了风险报告非公开版本及大量其他非公开数据，同时有权删改METR博文中的非公开信息。The Verge称，公开版本中Anthropic删减了METR认为最有信息量的多数证据。\n\nAnthropic随后发布两份更新，将错对齐风险从“很低”上调为“低”，将自动AI研发风险从“低”上调为“不确定”。Anthropic称，已将下一代前沿模型的预训练推迟至明年1月，以改进模型权重安全和对齐质量；但未暂停较小…",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/3aabd081-71a3-4091-8bdb-36fef02d65b1"
-    },
-    {
-      "rank": 4,
       "title": "OpenAI发布GPT-6.3 Astra旗舰模型",
       "list_title": "OpenAI发布GPT-6.3 Astra旗舰模型",
       "heat": null,
-      "heat_change": "↓ 15 %",
+      "heat_change": "↓ 16 %",
       "sources": [],
       "summary": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，主打编码、专业工作和设计，官方称其在理解需求、遵循指令和解释工作过程上更好，并原生支持音频和视频输入。OpenAI 称它是迄今最快的前沿模型，发布当天起可在 Codex 和 API 中使用；随后 OpenAI Developers 又发布了音频理解与视频理解的开发指南。\n\nVercel 已在 AI Gateway 上线该模型，模型名为 openai/gpt-6.3-astra，对延迟敏感的场景可用 openai/gpt-6.3-astra-fast。Vercel 称网关按供应商价格计费、不加价，也不对推理收取平台费，BYOK 请求同样适用；要在 Claude Code、Codex、Cursor 等工具中使用，需安装最新版 Vercel CLI 并运行 setup。\n\nOpenAI 员工 Dominik Kundel 演示称，整段视频由 GPT-6.3 Astra 生成、配乐也由该模型挑选，仅开头钢琴片段为真人演奏；OpenAI Developers 称该发布视频由 GPT-6.3 Astr…",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/3137e9e9-d273-43bc-989d-504a03c7abb7"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Anthropic 联创夫妇向近 2000 万美国儿童赠股",
       "list_title": "Anthropic 联创夫妇向近 2000 万美国儿童赠股",
       "heat": null,
-      "heat_change": "↑ 17 %",
+      "heat_change": "",
       "sources": [],
       "summary": "Anthropic 联合创始人、首席算力官汤姆·布朗与妻子米歇尔宣布，捐出部分个人持有的 Anthropic 股票，向近 2000 万名美国儿童每人赠送 1 股。按周五股价计算，这笔捐赠价值约 24 亿美元，约占布朗上市后所持约 2.41 亿股的 8%。\n\n受益对象为 2022 至 2026 年出生的所有美国儿童，每年约 360 万人。股票将通过面向 18 岁以下美国人的税收递延投资账户“特朗普账户”发放。布朗称这只是捐赠的开始。",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/290719e6-e4be-43b9-a355-fff1e957bf5b"
     },
     {
+      "rank": 5,
+      "title": "METR评审后，Anthropic上调AI研发自动化风险评级",
+      "list_title": "METR评审后，Anthropic上调AI研发自动化风险评级",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "METR对Anthropic 2026年8月风险报告的“自动化研发风险”章节做独立评审，同意7月15日模型的直接灾难性风险为“低”，但认为其可能已触及Anthropic负责任扩展政策中“2x Acceleration”的早期预警阈值。METR称，经11周内部调查，Anthropic模型改进速度约为一年前的两倍，约80%的加速归因于AI被用于公司自身研究，并排除了训练算力更快增长的解释；The Decoder称，自2025年10月以来模型测试分数提升速度约加快1.9倍，可能已在7月15日达到预警阈值。\n\n此次评审属高权限评估，Anthropic向METR提供了风险报告非公开版本及大量其他非公开数据，同时有权删改METR博文中的非公开信息。The Verge称，公开版本中Anthropic删减了METR认为最有信息量的多数证据。\n\nAnthropic随后发布两份更新，将错对齐风险从“很低”上调为“低”，将自动AI研发风险从“低”上调为“不确定”。Anthropic称，已将下一代前沿模型的预训练推迟至明年1月，以改进模型权重安全和对齐质量；但未暂停较小…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/3aabd081-71a3-4091-8bdb-36fef02d65b1"
+    },
+    {
       "rank": 6,
       "title": "Thinking Machines 开源循环模型 Inkling 2 Mini",
       "list_title": "Thinking Machines 开源循环模型 Inkling 2 Mini",
       "heat": null,
-      "heat_change": "↑ 103 %",
+      "heat_change": "↓ 16 %",
       "sources": [],
       "summary": "Thinking Machines Lab 发布开源权重模型 Inkling 2 Mini，采用循环 Transformer 架构，将中间 12 层每 token 运行三次，总参数 26.4B、激活 3.4B，可在 32GB 内存以上的 Mac 本地运行。权重已在 Hugging Face 开放，并可在 Tinker 上推理和定制。\n\n发布后，Ollama 0.40.17 预发布版加入支持，Unsloth 提供多档 GGUF 量化，称可跑在 16GB 内存设备上，并发布免费微调 notebook，称本地训练需 22GB 显存。Hugging Face 团队在单张 RTX PRO 6000 96GB 上完成推理调优，单用户解码达 190.6 tok/s。\n\n12 月 11 日，Thinking Machines 又开放了后训练之前的预训练基础检查点 Inkling 2 Mini Base，以 Apache 2.0 许可发布，定位为微调和研究用途，而非开箱即用的聊天模型。第三方评测中，Artificial Analysis 称其与 Qwen3.8 2…",
       "original_links": [],
@@ -75,47 +75,47 @@
     },
     {
       "rank": 7,
+      "title": "OpenAI 首款消费级硬件推迟至 2027 年",
+      "list_title": "OpenAI 首款消费级硬件推迟至 2027 年",
+      "heat": null,
+      "heat_change": "↑ 36 %",
+      "sources": [],
+      "summary": "OpenAI 首款消费级 AI 硬件设备将推迟至 2027 年公布，该设备由 OpenAI 与前苹果设计师 Jony Ive 合作开发，原计划 2026 年亮相、2027 年年初发售。奥尔特曼在 GPT-6.3 Astra 记者会上未说明推迟原因，只恳请媒体不要报道泄露消息。报道称该设备可能是不带屏幕、外形酷似冰球的家用音箱，围绕智能助手 Dots 构建。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/3a02418e-e2da-45d1-a321-70e4b5457bfb"
+    },
+    {
+      "rank": 8,
+      "title": "Anthropic推演AI能力加速：219组情景指向2028年",
+      "list_title": "Anthropic推演AI能力加速：219组情景指向2028年",
+      "heat": null,
+      "heat_change": "↑ 47 %",
+      "sources": [],
+      "summary": "Anthropic 发布与经济学家合作的研究，用包含研究投入、想法变难、自动化和弱链四个通道的 AI 研发模型，推演 AI 能力加速能否持续。基于 AECI 指数的 219 组情景显示，到 2028 年底 AI 能力增速可能翻倍、AECI 超过 300，对应完成软件任务时长从约一周升到 10 万年以上；The Decoder 称几乎所有情景都指向 2028 或 2029 年前急剧加速。\n\nAnthropic 在研究中称，所有数字都不确定，模型可能在多方面出错；该分析描述的是在没有前沿节奏管控措施的情况下会发生什么。The Decoder 还提到，论文免责声明称观点仅属作者，不一定代表 Anthropic 或 The Anthropic Institute。\n\n同一时期，Anthropic 称内部系统“Model 7”的能力使其将下一代前沿模型的预训练推迟到至少明年 1 月，并把自动化 AI 研究的风险评级从“低”上调为“不确定”。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/69e59faa-4e24-440e-aaa8-7af2e49a2906"
+    },
+    {
+      "rank": 9,
+      "title": "马斯克预测智能体Token消耗将达人类千倍",
+      "list_title": "马斯克预测智能体Token消耗将达人类千倍",
+      "heat": null,
+      "heat_change": "↑ 59 %",
+      "sources": [],
+      "summary": "马斯克在 X 平台预测，未来 2 至 3 年内智能体消耗的 Token 量将达到人类的 1,000 倍。他引用 a16z 基于 OpenRouter 数据的图表：截至 11 月 30 日，智能体类 API 密钥每周消耗 203 万亿 Token，人类用户为 24.4 万亿，当前约为 8.3 倍，兑现预测还需再扩大约 120 倍。他上月还曾预测约 5 年内 AI 将超过全人类智慧总和。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/e63204c4-bc52-44e3-9c11-6cd63213a336"
+    },
+    {
+      "rank": 10,
       "title": "OpenAI 推出 GPT-6.3 Astra 并接入 Grok Build",
       "list_title": "OpenAI 推出 GPT-6.3 Astra 并接入 Grok Build",
       "heat": null,
-      "heat_change": "↑ 34 %",
+      "heat_change": "↓ 16 %",
       "sources": [],
       "summary": "OpenAI 发布 GPT-6.3 Astra，开始向 Plus、Pro、Business、Enterprise 和 Edu 用户推送，可在 ChatGPT 和 Codex 中使用；API 中的 gpt-6.3-astra 同步开放，OpenAI 称其为 API 中迄今最快的前沿模型，定价与 GPT-6.2 Astra 相同。\n\nOpenAI 公告把推送范围写作 ChatGPT Work 和 Codex，开发者渠道的说明则写作 ChatGPT 和 Codex，两处产品名称表述略有差异。\n\nCursor 随后宣布 GPT-6.3 Astra 已在其 Grok Build 中可用，定价为输入每百万 tokens 8 美元、输出每百万 tokens 40 美元。",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/5ceb4299-7448-4969-ba3e-fd08b45cd0c5"
-    },
-    {
-      "rank": 8,
-      "title": "DeepMind 发布 AlphaFold Kinome 激酶信号预测模型",
-      "list_title": "DeepMind 发布 AlphaFold Kinome 激酶信号预测模型",
-      "heat": null,
-      "heat_change": "↓ 16 %",
-      "sources": [],
-      "summary": "Google DeepMind 发布基于 AlphaFold 3 的分子生物学模型 AlphaFold Kinome，用于预测激酶如何通过磷酸化修饰靶标蛋白、调控细胞信号。DeepMind 称，该模型可对全长蛋白质进行三维建模，表现优于多肽实验室测试，并将激酶搜索范围缩小近 3 倍；在完全没有酵母训练数据的情况下，它映射出的新酵母靶点已由 Sir Paul Nurse 在 The Crick 的实验室于活细胞中验证。\n\nDeepMind 联合 EMBL-EBI 在 AlphaFold Database 中公开覆盖人类及小鼠、果蝇、线虫、芽殖酵母和裂殖酵母共 6 个物种的超过 1.5 亿条激酶信号预测。DeepMind 称这些预计算预测对非商业研究免费开放；Demis Hassabis 称全部 1.5 亿+ 预测已免费开放。\n\n此外，DeepMind 同步推出适配谷歌 Antigravity 平台的 AlphaFold Kinome 科学技能。DeepMind 称该模型让构建虚拟细胞更近一步。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/ca5446e0-6c82-45f3-8664-b5b711ce24d7"
-    },
-    {
-      "rank": 9,
-      "title": "OpenAI 第四季度营收未达内部目标",
-      "list_title": "OpenAI 第四季度营收未达内部目标",
-      "heat": null,
-      "heat_change": "",
-      "sources": [],
-      "summary": "《华尔街日报》援引知情人士称，OpenAI 截至 11 月底的年化收入约 500 亿美元，与两个月前基本持平，比内部对第四季度的预期低近 20%。该报将增长乏力主要归因于 GPT-6.2 推出后市场反响平平，未能复制 9 月 GPT-6 发布后的销售激增；消费者和企业支出增长均慢于预期。\n\n后续报道进一步给出缺口结构：企业业务第四季度营收比内部目标低 42%，GPT-6.2 Astra 发布近两周后，GitHub、Jane Street 和 OpenRouter 在 6.2 高端模型上的支出比前代少 95%，约解释了一半营收缺口；企业销售约占 11 月营收一半，环比仅增 1%，广告业务落后第四季度目标近 20%。\n\nTechCrunch 报道补充，OpenAI 的 Tibo Sottiaux 于 11 月 25 日承认 GPT-6.2 上线时存在计费错误，多数用户对 GPT-6.2 Astra 和 Sol 的用量被错误打折，修复后用户额度消耗将分别加快 40% 和 25%。《华尔街日报》还称，OpenAI 2026 年烧钱比 25 亿美元预测高约…",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/35ccf47c-0618-48fd-98a5-143cf9655609"
-    },
-    {
-      "rank": 10,
-      "title": "ChatGPT 在技术对话中识别中风前兆",
-      "list_title": "ChatGPT 在技术对话中识别中风前兆",
-      "heat": null,
-      "heat_change": "↑ 129 %",
-      "sources": [],
-      "summary": "一名 60 岁男子在与 ChatGPT 进行与医疗无关的技术支持对话时，文字表达错乱；ChatGPT 判断其可能出现神经系统异常，建议立即拨打急救电话。该男子随后在耶路撒冷沙雷泽德克医疗中心被确诊为短暂性脑缺血发作（TIA），住院数日。\n\n该院神经内科主任称，这是首例有记录显示 ChatGPT 在处理与医疗无关的提问时主动识别出医疗问题。OpenAI 联合创始人格雷格·布罗克曼在转发相关消息时称，ChatGPT 可能救了这个人的命，并形容它像“口袋里的智能助手”。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/f8a4eca6-59a8-49c7-9e80-776e68b6c73d"
     }
   ]
 }
