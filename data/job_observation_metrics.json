@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-12T17:20:47.177165+08:00",
+  "observed_at": "2026-12-12T23:19:40.847283+08:00",
   "source_count": 3,
   "raw_count": 49,
   "source_stats": {
@@ -34,75 +34,15 @@
       "region": "全球",
       "status": "ok",
       "fetch_status": "success",
-      "count": 4,
+      "count": 0,
       "inventory_count": 25,
-      "signal_count": 1,
-      "added_count": 2,
-      "removed_count": 2,
-      "clusters": {
-        "engineering": 1
-      },
-      "removed_clusters": {
-        "engineering": 2,
-        "payments": 1
-      }
+      "signal_count": 0,
+      "added_count": 0,
+      "removed_count": 0,
+      "clusters": {},
+      "removed_clusters": {}
     }
   },
-  "candidate_signals": [
-    {
-      "candidate_id": "jobs-e725d499d2821dc2",
-      "entity_id": "shopify",
-      "entity": "Shopify",
-      "region": "全球",
-      "sector": "commerce_saas",
-      "source_type": "jobs_snapshot",
-      "signal_type": "function_buildout",
-      "cluster": "engineering",
-      "window": "2026-W50",
-      "window_start": "2026-12-12",
-      "window_end": "2026-12-12",
-      "detected_at": "2026-12-12T17:20:47.177165+08:00",
-      "baseline_count": 25,
-      "current_count": 25,
-      "added_count": 2,
-      "removed_count": 2,
-      "clusters": {
-        "engineering": 1
-      },
-      "removed_clusters": {
-        "engineering": 2,
-        "payments": 1
-      },
-      "evidence_refs": [
-        {
-          "job_id": "1c145a88-cc82-4728-b725-98184e494be3",
-          "title": "Dev Degree 2027 Remote - Americas",
-          "url": "https://www.shopify.com/careers/dev-degree-2027_1c145a88-cc82-4728-b725-98184e494be3",
-          "change": "added"
-        },
-        {
-          "job_id": "cc33c981-5ac7-4c32-9924-fda511771c5a",
-          "title": "Senior Staff Applied ML Engineer - Consumer Agents Remote - Americas",
-          "url": "https://www.shopify.com/careers/senior-staff-applied-ml-engineer-consumer-agents_cc33c981-5ac7-4c32-9924-fda511771c5a",
-          "change": "added"
-        },
-        {
-          "job_id": "0536bba4-c326-4416-935e-9401c9ea4482",
-          "title": "Engineering Manager- Ruby and Rails Infrastructure Remote - Americas",
-          "url": "https://www.shopify.com/careers/engineering-manager-ruby-and-rails-infrastructure_0536bba4-c326-4416-935e-9401c9ea4482",
-          "change": "removed"
-        },
-        {
-          "job_id": "c7376ac5-5a43-4127-832d-7aa62d10c145",
-          "title": "Senior Software Engineer - Payments (Singapore, APAC) Remote - Singapore",
-          "url": "https://www.shopify.com/careers/senior-software-engineer-payments-singapore-apac_c7376ac5-5a43-4127-832d-7aa62d10c145",
-          "change": "removed"
-        }
-      ],
-      "status": "accumulating",
-      "rejection_reason": "insufficient_cluster_strength",
-      "promoted_event_id": ""
-    }
-  ],
+  "candidate_signals": [],
   "promoted_count": 0
 }
