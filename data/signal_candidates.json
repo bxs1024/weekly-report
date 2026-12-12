@@ -1,7 +1,85 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T00:01:39.332151+08:00",
+  "generated_at": "2026-12-12T17:20:47.177165+08:00",
   "candidates": [
+    {
+      "candidate_id": "jobs-e725d499d2821dc2",
+      "entity_id": "shopify",
+      "entity": "Shopify",
+      "region": "全球",
+      "sector": "commerce_saas",
+      "source_type": "jobs_snapshot",
+      "signal_type": "function_buildout",
+      "cluster": "engineering",
+      "window": "2026-W50",
+      "window_start": "2026-12-08",
+      "window_end": "2026-12-12",
+      "detected_at": "2026-12-12T17:20:47.177165+08:00",
+      "baseline_count": 25,
+      "current_count": 25,
+      "added_count": 2,
+      "removed_count": 2,
+      "clusters": {
+        "engineering": 1
+      },
+      "removed_clusters": {
+        "engineering": 2,
+        "payments": 1
+      },
+      "evidence_refs": [
+        {
+          "job_id": "eb62b7c7-e368-4f3a-8cf0-7a9e75b0fc07",
+          "title": "Senior Engineer - Privacy Engineering Remote - Americas",
+          "url": "https://www.shopify.com/careers/senior-engineer-privacy-engineering_eb62b7c7-e368-4f3a-8cf0-7a9e75b0fc07",
+          "change": "added"
+        },
+        {
+          "job_id": "f96be0c6-74b0-4d7f-9384-3ad677b745aa",
+          "title": "Senior Infra Engineer - Events Platform Remote - Americas",
+          "url": "https://www.shopify.com/careers/senior-infra-engineer-events-platform_f96be0c6-74b0-4d7f-9384-3ad677b745aa",
+          "change": "added"
+        },
+        {
+          "job_id": "420e0fb0-a768-4f05-98d4-d8c575845309",
+          "title": "Senior Engineer - Privacy Engineering Remote - Americas",
+          "url": "https://www.shopify.com/careers/senior-engineer-privacy-engineering_420e0fb0-a768-4f05-98d4-d8c575845309",
+          "change": "removed"
+        },
+        {
+          "job_id": "08290809-0e9b-4f8a-9c1a-1d7528e931dc",
+          "title": "Senior Infra Engineer - Events Platform Remote - Americas",
+          "url": "https://www.shopify.com/careers/senior-infra-engineer-events-platform_08290809-0e9b-4f8a-9c1a-1d7528e931dc",
+          "change": "removed"
+        },
+        {
+          "job_id": "1c145a88-cc82-4728-b725-98184e494be3",
+          "title": "Dev Degree 2027 Remote - Americas",
+          "url": "https://www.shopify.com/careers/dev-degree-2027_1c145a88-cc82-4728-b725-98184e494be3",
+          "change": "added"
+        },
+        {
+          "job_id": "cc33c981-5ac7-4c32-9924-fda511771c5a",
+          "title": "Senior Staff Applied ML Engineer - Consumer Agents Remote - Americas",
+          "url": "https://www.shopify.com/careers/senior-staff-applied-ml-engineer-consumer-agents_cc33c981-5ac7-4c32-9924-fda511771c5a",
+          "change": "added"
+        },
+        {
+          "job_id": "0536bba4-c326-4416-935e-9401c9ea4482",
+          "title": "Engineering Manager- Ruby and Rails Infrastructure Remote - Americas",
+          "url": "https://www.shopify.com/careers/engineering-manager-ruby-and-rails-infrastructure_0536bba4-c326-4416-935e-9401c9ea4482",
+          "change": "removed"
+        },
+        {
+          "job_id": "c7376ac5-5a43-4127-832d-7aa62d10c145",
+          "title": "Senior Software Engineer - Payments (Singapore, APAC) Remote - Singapore",
+          "url": "https://www.shopify.com/careers/senior-software-engineer-payments-singapore-apac_c7376ac5-5a43-4127-832d-7aa62d10c145",
+          "change": "removed"
+        }
+      ],
+      "status": "accumulating",
+      "rejection_reason": "insufficient_cluster_strength",
+      "promoted_event_id": ""
+    },
     {
       "candidate_id": "jobs-4074eec718b2e2f5",
       "entity_id": "grab",
@@ -735,61 +813,6 @@
       "status": "promoted",
       "rejection_reason": "",
       "promoted_event_id": "event-jobs-65e8037f094b54d6"
-    },
-    {
-      "candidate_id": "jobs-e725d499d2821dc2",
-      "entity_id": "shopify",
-      "entity": "Shopify",
-      "region": "全球",
-      "sector": "commerce_saas",
-      "source_type": "jobs_snapshot",
-      "signal_type": "function_buildout",
-      "cluster": "engineering",
-      "window": "2026-W50",
-      "window_start": "2026-12-08",
-      "window_end": "2026-12-08",
-      "detected_at": "2026-12-08T14:03:10.082797+08:00",
-      "baseline_count": 25,
-      "current_count": 25,
-      "added_count": 2,
-      "removed_count": 2,
-      "clusters": {
-        "engineering": 2,
-        "compliance": 1
-      },
-      "removed_clusters": {
-        "engineering": 2,
-        "compliance": 1
-      },
-      "evidence_refs": [
-        {
-          "job_id": "eb62b7c7-e368-4f3a-8cf0-7a9e75b0fc07",
-          "title": "Senior Engineer - Privacy Engineering Remote - Americas",
-          "url": "https://www.shopify.com/careers/senior-engineer-privacy-engineering_eb62b7c7-e368-4f3a-8cf0-7a9e75b0fc07",
-          "change": "added"
-        },
-        {
-          "job_id": "f96be0c6-74b0-4d7f-9384-3ad677b745aa",
-          "title": "Senior Infra Engineer - Events Platform Remote - Americas",
-          "url": "https://www.shopify.com/careers/senior-infra-engineer-events-platform_f96be0c6-74b0-4d7f-9384-3ad677b745aa",
-          "change": "added"
-        },
-        {
-          "job_id": "420e0fb0-a768-4f05-98d4-d8c575845309",
-          "title": "Senior Engineer - Privacy Engineering Remote - Americas",
-          "url": "https://www.shopify.com/careers/senior-engineer-privacy-engineering_420e0fb0-a768-4f05-98d4-d8c575845309",
-          "change": "removed"
-        },
-        {
-          "job_id": "08290809-0e9b-4f8a-9c1a-1d7528e931dc",
-          "title": "Senior Infra Engineer - Events Platform Remote - Americas",
-          "url": "https://www.shopify.com/careers/senior-infra-engineer-events-platform_08290809-0e9b-4f8a-9c1a-1d7528e931dc",
-          "change": "removed"
-        }
-      ],
-      "status": "accumulating",
-      "rejection_reason": "insufficient_cluster_strength",
-      "promoted_event_id": ""
     },
     {
       "candidate_id": "jobs-ae9b029d3ded588b",
