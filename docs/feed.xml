@@ -1,37 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>全球互联网百晓生 · 事件流</title>
-  <subtitle>高价值事件推送，日报日期：2026-12-12</subtitle>
+  <subtitle>高价值事件推送，日报日期：2026-12-13</subtitle>
   <id>tag:weekly-report,2026:main</id>
-  <updated>2026-12-13T07:33:28Z</updated>
+  <updated>2026-12-13T14:11:43Z</updated>
   <link href="https://bxs1024.github.io/weekly-report/" rel="alternate"/>
   <link href="feed.xml" rel="self" type="application/atom+xml"/>
   <author><name>Global Internet Intelligence Station</name></author>
   <rights>CC BY-NC 4.0</rights>
 
   <entry>
-    <title>Instinct推出独立AI助手应用</title>
-    <link href="https://www.techinasia.com/news/ai-assistant-startup-instinct-launches-standalone-app"/>
-    <id>tag:weekly-report,2026:event-b6cb4ac8</id>
-    <published>2026-12-12T00:00:00Z</published>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;US AI assistant startup Instinct launches standalone app&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;美国AI助手初创公司Instinct发布独立应用程序&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;北美AI助手初创从嵌入形态转向独立App，AI助手赛道产品化竞争加剧&lt;/p&gt;&lt;p&gt;标签：背景补充 | 类型：strategy | 地区：北美 | 来源：Tech in Asia&lt;/p&gt;</summary>
-  </entry>
-  <entry>
-    <title>Zoox联合创始人推出变形配送机器人项目</title>
-    <link href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"/>
-    <id>tag:weekly-report,2026:event-5d8b2cff</id>
-    <published>2026-12-12T00:00:00Z</published>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Zoox co-founder’s newest project is a shape-shifting delivery robot&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;自动驾驶公司Zoox联合创始人启动新项目，研发可变形的配送机器人&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;自动驾驶团队向末端配送机器人延伸，全球物流自动化硬件赛道再添新玩家&lt;/p&gt;&lt;p&gt;标签：合作机会 | 类型：strategy | 地区：全球 | 来源：TechCrunch&lt;/p&gt;</summary>
-  </entry>
-  <entry>
-    <title>欧洲初创试点区块链身份与记录</title>
-    <link href="https://thenextweb.com/news/european-startups-test-blockchain-for-identity-and-records"/>
-    <id>tag:weekly-report,2026:event-dc6ec16c</id>
-    <published>2026-12-12T00:00:00Z</published>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;European startups test blockchain for identity and records&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;多家欧洲初创公司试点用区块链技术处理身份认证与记录管理&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;欧洲区块链身份认证试点推进，数字身份合规基础设施合作窗口打开&lt;/p&gt;&lt;p&gt;标签：合作机会 | 类型：strategy | 地区：欧洲 | 来源：The Next Web&lt;/p&gt;</summary>
+    <title>印度2027年起收紧通讯应用SIM绑定规则</title>
+    <link href="https://www.techinasia.com/news/india-tightens-simlinking-rules-messaging-apps-2027"/>
+    <id>tag:weekly-report,2026:event-a3f11468</id>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;India tightens SIM-linking rules for messaging apps from 2027&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;印度将从2027年起收紧即时通讯应用与SIM卡的绑定规则，要求更严格的身份关联。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;印度监管收紧通讯应用实名绑定，WhatsApp、Telegram等平台需改造验证流程，身份核验与合规服务商迎采购机会&lt;/p&gt;&lt;p&gt;标签：警示信号 | 类型：strategy | 地区：亚太 | 来源：Tech in Asia&lt;/p&gt;</summary>
   </entry>
   <entry>
     <title>全球AI视野 Top5 · 2026-12-13</title>
@@ -39,6 +23,6 @@
     <id>tag:weekly-report,2026:aihot-e8588c54</id>
     <published>2026-12-13T00:00:00Z</published>
     <updated>2026-12-13T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;全球 AI 视野 · 数据截至 2026-12-13T11:57&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/efef26d9-76ad-48e2-970d-ed4dd1b520d2"&gt;OpenAI 发布 GPT-6.3 Astra，付费套餐用量提升 3 倍&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/306ee482-e54c-4938-b0b1-0506a87580d8"&gt;OpenAI 称内部模型解决多个数学难题&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/040b5471-9087-45d7-8935-02cf17058a48"&gt;OpenAI 为 Codex 与 API 推出持久模式&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/3137e9e9-d273-43bc-989d-504a03c7abb7"&gt;OpenAI发布GPT-6.3 Astra旗舰模型&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/3a02418e-e2da-45d1-a321-70e4b5457bfb"&gt;OpenAI 首款消费级硬件推迟至 2027 年&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</summary>
+    <summary type="html">&lt;p&gt;全球 AI 视野 · 数据截至 2026-12-13T18:27&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/efef26d9-76ad-48e2-970d-ed4dd1b520d2"&gt;OpenAI 发布 GPT-6.3 Astra，付费套餐用量提升 3 倍&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/306ee482-e54c-4938-b0b1-0506a87580d8"&gt;OpenAI称内部模型解决多个数学难题&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/040b5471-9087-45d7-8935-02cf17058a48"&gt;OpenAI 为 Codex 与 API 推出持久模式&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/3137e9e9-d273-43bc-989d-504a03c7abb7"&gt;OpenAI发布GPT-6.3 Astra旗舰模型&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://aihot.virxact.com/story/3a02418e-e2da-45d1-a321-70e4b5457bfb"&gt;OpenAI 首款消费级硬件推迟至 2027 年&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</summary>
   </entry>
 </feed>
