@@ -632207,6 +632207,103 @@
       "view_status": "main",
       "view_reason": "qualified_main",
       "view_priority": "important"
+    },
+    {
+      "title": "MercadoLibre’s nine-month 2026 profit fell 7% d... - Pluang",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd3BxMEl5bHpvNnN3MnZORHltd2Vab2JqYUN0dUtOMGFmVTRJSk9Cazlhd2pCSWs0V3RvakJxUTBFX0xhQzFEWktGYldiU1VPWElqZDlUOERkR0s0NUhkQ1dPcmVJSmRnbmFib1hiYWRFWlVjODRxWlMwNHBuWUFxZ25FWVpoXzB0dk9v?oc=5",
+      "source": "Google News",
+      "region": "拉美",
+      "event_types": [
+        "earnings"
+      ],
+      "level": "C",
+      "score": 5,
+      "summary_short": "MercadoLibre九个月利润同比降7%",
+      "content_overview": "拉美电商平台MercadoLibre 2026年前九个月利润同比下降7%",
+      "reason": "拉美电商龙头MercadoLibre利润下滑，反映拉美电商在物流基建与竞争投入加大下盈利承压，区域电商供应链成本需重估",
+      "impact": "拉美电商卖家、物流服务商、支付合作方",
+      "insight_label": "警示信号",
+      "trend_topic": "拉美电商盈利承压",
+      "companies": [],
+      "is_company": true,
+      "company_name": "MercadoLibre",
+      "canonical_company": "mercadolibre",
+      "canonical_key": "7%",
+      "article_date": "2026-12-13",
+      "date": "2026-12-13",
+      "source_detail": "Pluang",
+      "publisher": "Pluang",
+      "image_url": "",
+      "published_at": "2026-12-13",
+      "observed_at": "2026-12-13T14:08:04.912164+00:00",
+      "date_source": "rss_published",
+      "date_confidence": "high",
+      "date_parse_warning": "",
+      "date_basis": "published_at",
+      "source_tier": "L5 Google News 补漏源",
+      "source_role": "company_radar",
+      "source_id": "MercadoLibre",
+      "credibility_score": 0,
+      "origin_source_id": "MercadoLibre",
+      "observation_entity_id": "MercadoLibre",
+      "discovery_source": "google_news",
+      "publisher_source": "Pluang",
+      "scope_enforced": true,
+      "scope_status": "qualified",
+      "scope_reason": "scope_target_change",
+      "scope_layer": "company_action",
+      "scope_industries": [
+        "payments",
+        "commerce"
+      ],
+      "scope_regions": [
+        "拉美"
+      ],
+      "scope_match_basis": "source_contract",
+      "report_methodology_visible": false,
+      "vertical": "commerce_payment",
+      "bd_triggers": [
+        "预算窗口"
+      ],
+      "opportunity_direction": "增长方案 / 云与AI基础设施 / 广告商业化 / 支付与风控",
+      "follow_up_window": "7天内",
+      "bd_priority": "高",
+      "signal_taxonomy": [
+        "capital"
+      ],
+      "quality_flags": [],
+      "needs_repair": false,
+      "analysis_source": "ark",
+      "analysis_status": "complete",
+      "content_type": "capital_event",
+      "subject_type": "company",
+      "claim_type": "industry_change",
+      "confidence_score": 47,
+      "attention_score": 85,
+      "score_breakdown": {
+        "source_authority": 10,
+        "materiality": 20,
+        "decision_relevance": 25,
+        "scope_fit": 20,
+        "novelty": 10,
+        "urgency": 10
+      },
+      "evidence_grade": "D",
+      "action_type": "earnings",
+      "domain": "payment",
+      "signal_type": "capital",
+      "signal_change_score": 87,
+      "signal_change_blocked": "",
+      "signal_change_breakdown": {
+        "change_explicit": 35,
+        "action_type_weight": 18,
+        "scope_fit": 20,
+        "market_impact": 14,
+        "market_impact_confidence": 20
+      },
+      "view_status": "main",
+      "view_reason": "qualified_main",
+      "view_priority": "selected"
     }
   ]
 }
