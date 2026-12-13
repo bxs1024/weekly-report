@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T11:57:31+08:00",
+  "generated_at": "2026-12-13T18:27:37+08:00",
   "fetched_date": "2026-12-13",
   "source": {
     "name": "AIHOT 热点榜",
@@ -12,7 +12,7 @@
       "title": "OpenAI 发布 GPT-6.3 Astra，付费套餐用量提升 3 倍",
       "list_title": "OpenAI 发布 GPT-6.3 Astra，付费套餐用量提升 3 倍",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↓ 15 %",
       "sources": [],
       "summary": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，面向编码、视觉设计和专业工程等工作，即日起在 ChatGPT 和 Codex 中向 Plus、Pro、Business、Edu、Enterprise 用户推出，API 以 gpt-6.3-astra 提供。OpenAI 称，ChatGPT Plus、Pro、Business 用户的可用量提升至 GPT-6.2 Astra 的 3 倍；API 每百万 token 价格不变（输入 8 美元、缓存输入 0.40 美元、输出 40 美元）。\n\nOpenAI 称，该模型在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，每任务成本约为 Fable 的十分之一；它还为 Codex、Responses API 和 Agents API 带来音频与视频理解。第三方评测中，Artificial Analysis 测得其在 AA-Robotics v0.1 上得 96 分（前代 79 分）；Arena 估算 200 美元 ChatGPT Pr…",
       "original_links": [],
@@ -20,12 +20,12 @@
     },
     {
       "rank": 2,
-      "title": "OpenAI 称内部模型解决多个数学难题",
-      "list_title": "OpenAI 称内部模型解决多个数学难题",
+      "title": "OpenAI称内部模型解决多个数学难题",
+      "list_title": "OpenAI称内部模型解决多个数学难题",
       "heat": null,
-      "heat_change": "↑ 285 %",
+      "heat_change": "",
       "sources": [],
-      "summary": "OpenAI 公布了对十多个长期悬而未决数学问题的解决方案，包括广义黎曼猜想和数论方程，并称用另一种方法解决了黎曼猜想。这些问题由一个尚未公开发布的内部模型解决，结果已在 Lean 编程语言中验证，但尚未得到数学家验证。最令数学家震惊的是对谢努瓦猜想的证明。",
+      "summary": "OpenAI 公布了对十多个长期悬而未决数学问题的解决方案，包括广义黎曼猜想和数论方程，并称用另一种方法解决了黎曼猜想。这些问题由一个尚未公开发布的内部模型解决，结果尚未经数学家验证，但已在 Lean 编程语言中通过验证。最令数学家震惊的是其对谢努瓦猜想的证明。",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/306ee482-e54c-4938-b0b1-0506a87580d8"
     },
@@ -34,7 +34,7 @@
       "title": "OpenAI 为 Codex 与 API 推出持久模式",
       "list_title": "OpenAI 为 Codex 与 API 推出持久模式",
       "heat": null,
-      "heat_change": "↑ 77 %",
+      "heat_change": "↓ 16 %",
       "sources": [],
       "summary": "OpenAI 在 Codex 和 API 中推出持久模式：用户可以设定截止时间，或让 GPT-6.3 Astra 不间断工作直到任务完成，无需使用 /goal。OpenAI 称，该模式下 Astra 可在单个请求上投入超过一天的时间，通过反复实验改进成果；在 KernelGen 1P 上，它更频繁地为定制 AI 硬件写出正确、高性能的 kernel。\n\n该功能默认关闭，需在 ChatGPT 桌面应用的 Settings > General 中开启。OpenAI 称，部分任务会显著消耗更多 token，用户可能更早触及用量上限；两次检查之间 Codex 处于“Resting”状态，不消耗模型 token。\n\nOpenAI 研究员 Noam Brown 称，持久模式运行更久，也会带来更好的输出，对于最重要的问题，等待完全值得。这一说法来自 OpenAI 方面，报道未给出可验证的效果数据。",
       "original_links": [],
@@ -45,7 +45,7 @@
       "title": "OpenAI发布GPT-6.3 Astra旗舰模型",
       "list_title": "OpenAI发布GPT-6.3 Astra旗舰模型",
       "heat": null,
-      "heat_change": "↓ 18 %",
+      "heat_change": "↓ 16 %",
       "sources": [],
       "summary": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，主打编码、专业工作和设计，官方称其在理解需求、遵循指令和解释工作过程上更好，并原生支持音频和视频输入。OpenAI 称它是迄今最快的前沿模型，发布当天起可在 Codex 和 API 中使用；随后 OpenAI Developers 又发布了音频理解与视频理解的开发指南。\n\nVercel 已在 AI Gateway 上线该模型，模型名为 openai/gpt-6.3-astra，对延迟敏感的场景可用 openai/gpt-6.3-astra-fast。Vercel 称网关按供应商价格计费、不加价，也不对推理收取平台费，BYOK 请求同样适用；要在 Claude Code、Codex、Cursor 等工具中使用，需安装最新版 Vercel CLI 并运行 setup。\n\nOpenAI 员工 Dominik Kundel 演示称，整段视频由 GPT-6.3 Astra 生成、配乐也由该模型挑选，仅开头钢琴片段为真人演奏；OpenAI Developers 称该发布视频由 GPT-6.3 Astr…",
       "original_links": [],
@@ -56,7 +56,7 @@
       "title": "OpenAI 首款消费级硬件推迟至 2027 年",
       "list_title": "OpenAI 首款消费级硬件推迟至 2027 年",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↓ 16 %",
       "sources": [],
       "summary": "OpenAI 已将首款消费级 AI 硬件设备的首次公开亮相推迟到 2027 年，放弃原定 2026 年亮相、2027 年初发售的计划。该设备由 OpenAI 与前苹果设计师 Jony Ive 合作开发，可能是不带屏幕、外形酷似冰球的家用音箱，围绕智能助手 Dots 构建。奥尔特曼在 GPT-6.3 Astra 记者会上未说明推迟原因，只恳请媒体不要跟进泄露消息。\n\n这是该硬件计划今年第二次延期：据 Fortune 报道，OpenAI 高管 Peter Welinder 在 2 月的宣誓法庭陈述中已排除 2027 年 2 月底前向客户发货的可能。报道称设计至少自 7 月起就已定稿，延期更可能源于供应链与算力，而非工业设计。",
       "original_links": [],
@@ -64,6 +64,39 @@
     },
     {
       "rank": 6,
+      "title": "MiniMax M Plan 订阅接入 DeepSeek Flash",
+      "list_title": "MiniMax M Plan 订阅接入 DeepSeek Flash",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "MiniMax 宣布，M Plan 订阅套餐在自有模型之外正式支持自部署的 DeepSeek-V4.1-Flash，面向 M Plan 全档位开放。用户可在 MiniMax Code 的模型选择器中直接选用，无需配置 API Key；也可在开放平台获取 M Plan 订阅 Key，通过 Anthropic / OpenAI 兼容接口接入 Claude Code、Cursor 等 Agent 工具，共享同一份 M Plan 额度。\n\n价格方面，MiniMax 称该模型的 API 价格与 DeepSeek 官方刊例价完全一致，并 100% 对齐峰谷分时定价；IT之家报道还提到，M Plan 在此基础上额外提供数倍用量倍率。\n\nMiniMax 在发布中称，Token 成本可降低 72%，但这一数字来自其自身宣传，报道未给出测算依据。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/3e5bd73f-696c-416f-a62a-3b81635c1b23"
+    },
+    {
+      "rank": 7,
+      "title": "傅盛分享用GPT-6.3做网页版王者荣耀体验",
+      "list_title": "傅盛分享用GPT-6.3做网页版王者荣耀体验",
+      "heat": null,
+      "heat_change": "↑ 78 %",
+      "sources": [],
+      "summary": "猎豹移动CEO傅盛发文分享上手GPT-6.3的体验：让它做网页版《王者荣耀》只用了5分钟，五个英雄可选、5V5人机对战、小地图、摇杆、三个技能、防御塔和击杀播报等基本战斗系统齐全，英雄立绘、地图和技能图标也由模型自带图片能力绘制。他称已全面换成GPT-6.3使用，接下来会认真测一轮并继续完善这个游戏。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/a37c0d97-d948-4a59-a117-8f75b3d38c7b"
+    },
+    {
+      "rank": 8,
+      "title": "OpenAI公布ChatGPT单次查询水电消耗估算",
+      "list_title": "OpenAI公布ChatGPT单次查询水电消耗估算",
+      "heat": null,
+      "heat_change": "↑ 54 %",
+      "sources": [],
+      "summary": "OpenAI 发布技术报告，估算 2026 年 7 月 ChatGPT 和 Codex 单次典型查询的电力与用水消耗：中位数查询用电 0.33 瓦时、数据中心现场用水 0.002 毫升，约合 1 毫升水对应 500 次查询；平均查询用电 2.9 瓦时、用水 0.97 毫升，OpenAI 称少量长任务拉高了均值。美国电网下中位数查询排放 0.15 克二氧化碳当量。OpenAI 称这是首个同时统计数据中心用水和发电用水的行业研究。\n\nOpenAI 随后公布的分布数据显示，负载最重的 10% 查询占其统计的全部电力、水和排放的一半以上，较轻的一半查询占比不到 6%。报告数据来自 2026 年 7 月 0.1% 请求的随机抽样，仅覆盖略超四分之一的推理容量（分布于 Google Cloud、Azure 和 CoreWeave），不含训练、API 流量、数据中心建设和芯片制造，电网用水与排放数据仅限美国，且只取自单月。按算力加权，仅约 24% 的数据有特定站点月度用水记录，其余用区域平均值替代，OpenAI 预计这会使水耗估算偏高。OpenAI 还表示，因…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/fd9f7fd8-76e8-44f4-bd72-29ae96b561e7"
+    },
+    {
+      "rank": 9,
       "title": "Anthropic 联创夫妇向近 2000 万美国儿童赠股",
       "list_title": "Anthropic 联创夫妇向近 2000 万美国儿童赠股",
       "heat": null,
@@ -74,7 +107,7 @@
       "story_url": "https://aihot.virxact.com/story/290719e6-e4be-43b9-a355-fff1e957bf5b"
     },
     {
-      "rank": 7,
+      "rank": 10,
       "title": "OpenAI 第四季度营收未达内部目标",
       "list_title": "OpenAI 第四季度营收未达内部目标",
       "heat": null,
@@ -83,39 +116,6 @@
       "summary": "《华尔街日报》援引知情人士称，OpenAI 截至 11 月底的年化收入约 500 亿美元，与两个月前基本持平，比内部对第四季度的预期低近 20%。该报将增长乏力主要归因于 GPT-6.2 推出后市场反响平平，未能复制 9 月 GPT-6 发布后的销售激增；消费者和企业支出增长均慢于预期。\n\n后续报道进一步给出缺口结构：企业业务第四季度营收比内部目标低 42%，GPT-6.2 Astra 发布近两周后，GitHub、Jane Street 和 OpenRouter 在 6.2 高端模型上的支出比前代少 95%，约解释了一半营收缺口；企业销售约占 11 月营收一半，环比仅增 1%，广告业务落后第四季度目标近 20%。\n\nTechCrunch 报道补充，OpenAI 的 Tibo Sottiaux 于 11 月 25 日承认 GPT-6.2 上线时存在计费错误，多数用户对 GPT-6.2 Astra 和 Sol 的用量被错误打折，修复后用户额度消耗将分别加快 40% 和 25%。《华尔街日报》还称，OpenAI 2026 年烧钱比 25 亿美元预测高约…",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/35ccf47c-0618-48fd-98a5-143cf9655609"
-    },
-    {
-      "rank": 8,
-      "title": "Thinking Machines 开源循环模型 Inkling 2 Mini",
-      "list_title": "Thinking Machines 开源循环模型 Inkling 2 Mini",
-      "heat": null,
-      "heat_change": "↓ 16 %",
-      "sources": [],
-      "summary": "Thinking Machines Lab 发布开源权重模型 Inkling 2 Mini，采用循环 Transformer 架构，将中间 12 层每 token 运行三次，总参数 26.4B、激活 3.4B，可在 32GB 内存以上的 Mac 本地运行。权重已在 Hugging Face 开放，并可在 Tinker 上推理和定制。\n\n发布后，Ollama 0.40.17 预发布版加入支持，Unsloth 提供多档 GGUF 量化，称可跑在 16GB 内存设备上，并发布免费微调 notebook，称本地训练需 22GB 显存。Hugging Face 团队在单张 RTX PRO 6000 96GB 上完成推理调优，单用户解码达 190.6 tok/s。\n\n12 月 11 日，Thinking Machines 又开放了后训练之前的预训练基础检查点 Inkling 2 Mini Base，以 Apache 2.0 许可发布，定位为微调和研究用途，而非开箱即用的聊天模型。第三方评测中，Artificial Analysis 称其与 Qwen3.8 2…",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/0cf0f02a-0464-43db-b253-ed1878937b74"
-    },
-    {
-      "rank": 9,
-      "title": "软件正变得可弃，品味成护城河",
-      "list_title": "软件正变得可弃，品味成护城河",
-      "heat": null,
-      "heat_change": "↓ 16 %",
-      "sources": [],
-      "summary": "软件正变得可弃，品味正成为护城河。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/5f995a42-c6ff-438f-95b3-b3a92f9c7f94"
-    },
-    {
-      "rank": 10,
-      "title": "OpenAI公布ChatGPT单次查询水电消耗估算",
-      "list_title": "OpenAI公布ChatGPT单次查询水电消耗估算",
-      "heat": null,
-      "heat_change": "↑ 23 %",
-      "sources": [],
-      "summary": "OpenAI 发布技术报告，估算 2026 年 7 月 ChatGPT 和 Codex 单次典型查询的电力与用水消耗：中位数查询用电 0.33 瓦时、数据中心现场用水 0.002 毫升，约合 1 毫升水对应 500 次查询；平均查询用电 2.9 瓦时、用水 0.97 毫升，OpenAI 称少量长任务拉高了均值。美国电网下中位数查询排放 0.15 克二氧化碳当量。OpenAI 称这是首个同时统计数据中心用水和发电用水的行业研究。\n\nOpenAI 随后公布的分布数据显示，负载最重的 10% 查询占其统计的全部电力、水和排放的一半以上，较轻的一半查询占比不到 6%。报告数据来自 2026 年 7 月 0.1% 请求的随机抽样，仅覆盖略超四分之一的推理容量（分布于 Google Cloud、Azure 和 CoreWeave），不含训练、API 流量、数据中心建设和芯片制造，电网用水与排放数据仅限美国，且只取自单月。按算力加权，仅约 24% 的数据有特定站点月度用水记录，其余用区域平均值替代，OpenAI 预计这会使水耗估算偏高。OpenAI 还表示，因…",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/fd9f7fd8-76e8-44f4-bd72-29ae96b561e7"
     }
   ]
 }
