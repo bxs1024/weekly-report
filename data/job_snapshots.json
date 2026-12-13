@@ -1,11 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T23:19:40.847283+08:00",
+  "generated_at": "2026-12-13T15:27:44.722105+08:00",
   "entities": {
     "grab": {
       "entity": "Grab",
-      "observed_at": "2026-12-12T23:19:40.847283+08:00",
+      "observed_at": "2026-12-13T15:27:44.722105+08:00",
       "jobs": [
+        {
+          "id": "744000166814299",
+          "title": "Senior Manager, Mobility Marketplace (Special Projects)",
+          "url": "https://www.grab.careers/en/jobs/744000166814299/senior-manager-mobility-marketplace-special-projects/",
+          "function_tags": []
+        },
         {
           "id": "744000166614018",
           "title": "Senior Corporate Actuary, GrabInsure",
@@ -120,18 +126,12 @@
           "function_tags": [
             "partnerships"
           ]
-        },
-        {
-          "id": "744000166411082",
-          "title": "Associate, Quality Merchant Acquisition",
-          "url": "https://www.grab.careers/en/jobs/744000166411082/associate-quality-merchant-acquisition/",
-          "function_tags": []
         }
       ]
     },
     "stripe": {
       "entity": "Stripe",
-      "observed_at": "2026-12-12T23:19:40.847283+08:00",
+      "observed_at": "2026-12-13T15:27:44.722105+08:00",
       "jobs": [
         {
           "id": "8144196",
@@ -201,7 +201,7 @@
     },
     "shopify": {
       "entity": "Shopify",
-      "observed_at": "2026-12-12T23:19:40.847283+08:00",
+      "observed_at": "2026-12-13T15:27:44.722105+08:00",
       "jobs": [
         {
           "id": "62d779d3-51c8-4b0a-ab2e-1a440276bb37",
