@@ -1,11 +1,84 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T22:05:58.613044+08:00",
+  "generated_at": "2026-12-14T15:39:47.076702+08:00",
   "entities": {
     "grab": {
       "entity": "Grab",
-      "observed_at": "2026-12-13T22:05:58.613044+08:00",
+      "observed_at": "2026-12-14T15:39:47.076702+08:00",
       "jobs": [
+        {
+          "id": "744000166882539",
+          "title": "Associate, Self-Serve Platform Growth",
+          "url": "https://www.grab.careers/en/jobs/744000166882539/associate-self-serve-platform-growth/",
+          "function_tags": [
+            "engineering",
+            "sales"
+          ]
+        },
+        {
+          "id": "744000166882489",
+          "title": "Associate, Commercial Planning - Enterprise",
+          "url": "https://www.grab.careers/en/jobs/744000166882489/associate-commercial-planning-enterprise/",
+          "function_tags": []
+        },
+        {
+          "id": "744000166882349",
+          "title": "Marketplace Manager (Mobility)",
+          "url": "https://www.grab.careers/en/jobs/744000166882349/marketplace-manager-mobility/",
+          "function_tags": []
+        },
+        {
+          "id": "744000166871779",
+          "title": "Lead Product Manager, Data Platform",
+          "url": "https://www.grab.careers/en/jobs/744000166871779/lead-product-manager-data-platform/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
+        {
+          "id": "744000166871089",
+          "title": "Associate, Quality Merchant Acquisition",
+          "url": "https://www.grab.careers/en/jobs/744000166871089/associate-quality-merchant-acquisition/",
+          "function_tags": []
+        },
+        {
+          "id": "744000166869869",
+          "title": "Lead, Biz Ops and Project - Expansion",
+          "url": "https://www.grab.careers/en/jobs/744000166869869/lead-biz-ops-and-project-expansion/",
+          "function_tags": [
+            "operations"
+          ]
+        },
+        {
+          "id": "744000166869579",
+          "title": "Key Account Manager, Regional Restaurant Partnerships",
+          "url": "https://www.grab.careers/en/jobs/744000166869579/key-account-manager-regional-restaurant-partnerships/",
+          "function_tags": [
+            "partnerships"
+          ]
+        },
+        {
+          "id": "744000166869539",
+          "title": "Associate Key Account Manager, Regional Restaurant Partnerships",
+          "url": "https://www.grab.careers/en/jobs/744000166869539/associate-key-account-manager-regional-restaurant-partnerships/",
+          "function_tags": [
+            "partnerships"
+          ]
+        },
+        {
+          "id": "744000166868120",
+          "title": "Intern, Talent Acquisition",
+          "url": "https://www.grab.careers/en/jobs/744000166868120/intern-talent-acquisition/",
+          "function_tags": []
+        },
+        {
+          "id": "744000166824549",
+          "title": "Senior Database Engineer",
+          "url": "https://www.grab.careers/en/jobs/744000166824549/senior-database-engineer/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
         {
           "id": "744000166814299",
           "title": "Senior Manager, Mobility Marketplace (Special Projects)",
@@ -78,60 +151,12 @@
           "function_tags": [
             "partnerships"
           ]
-        },
-        {
-          "id": "744000166577229",
-          "title": "Software Engineering Manager II, Transaction Platform",
-          "url": "https://www.grab.careers/en/jobs/744000166577229/software-engineering-manager-ii-transaction-platform/",
-          "function_tags": [
-            "engineering"
-          ]
-        },
-        {
-          "id": "744000166576699",
-          "title": "Senior Site Reliability Engineer",
-          "url": "https://www.grab.careers/en/jobs/744000166576699/senior-site-reliability-engineer/",
-          "function_tags": [
-            "engineering"
-          ]
-        },
-        {
-          "id": "744000166575899",
-          "title": "Country GrabKios Commercial Manager",
-          "url": "https://www.grab.careers/en/jobs/744000166575899/country-grabkios-commercial-manager/",
-          "function_tags": []
-        },
-        {
-          "id": "744000166574819",
-          "title": "Head of People Experience, Delivery & Compliance",
-          "url": "https://www.grab.careers/en/jobs/744000166574819/head-of-people-experience-delivery-compliance/",
-          "function_tags": [
-            "compliance",
-            "operations"
-          ]
-        },
-        {
-          "id": "744000166574469",
-          "title": "Senior Sales Operations Analyst",
-          "url": "https://www.grab.careers/en/jobs/744000166574469/senior-sales-operations-analyst/",
-          "function_tags": [
-            "sales",
-            "operations"
-          ]
-        },
-        {
-          "id": "744000166574449",
-          "title": "Measurement & Insights Partner, QSR",
-          "url": "https://www.grab.careers/en/jobs/744000166574449/measurement-insights-partner-qsr/",
-          "function_tags": [
-            "partnerships"
-          ]
         }
       ]
     },
     "stripe": {
       "entity": "Stripe",
-      "observed_at": "2026-12-13T22:05:58.613044+08:00",
+      "observed_at": "2026-12-14T15:39:47.076702+08:00",
       "jobs": [
         {
           "id": "8144196",
@@ -201,7 +226,7 @@
     },
     "shopify": {
       "entity": "Shopify",
-      "observed_at": "2026-12-13T22:05:58.613044+08:00",
+      "observed_at": "2026-12-14T15:39:47.076702+08:00",
       "jobs": [
         {
           "id": "62d779d3-51c8-4b0a-ab2e-1a440276bb37",

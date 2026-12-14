@@ -1,20 +1,31 @@
 {
-  "observed_at": "2026-12-13T22:05:58.613044+08:00",
+  "observed_at": "2026-12-14T15:39:47.076702+08:00",
   "source_count": 3,
-  "raw_count": 49,
+  "raw_count": 53,
   "source_stats": {
     "Grab Jobs": {
       "method": "jobs_snapshot",
       "region": "亚太",
       "status": "ok",
       "fetch_status": "success",
-      "count": 0,
-      "inventory_count": 16,
-      "signal_count": 0,
-      "added_count": 0,
-      "removed_count": 0,
-      "clusters": {},
-      "removed_clusters": {}
+      "count": 16,
+      "inventory_count": 20,
+      "signal_count": 1,
+      "added_count": 10,
+      "removed_count": 6,
+      "clusters": {
+        "engineering": 3,
+        "sales": 1,
+        "operations": 1,
+        "partnerships": 2
+      },
+      "removed_clusters": {
+        "engineering": 2,
+        "compliance": 1,
+        "operations": 2,
+        "sales": 1,
+        "partnerships": 1
+      }
     },
     "Stripe Jobs": {
       "method": "jobs_snapshot",
@@ -43,6 +54,139 @@
       "removed_clusters": {}
     }
   },
-  "candidate_signals": [],
-  "promoted_count": 0
+  "candidate_signals": [
+    {
+      "candidate_id": "jobs-2a07f913f5fc8c6d",
+      "entity_id": "grab",
+      "entity": "Grab",
+      "region": "亚太",
+      "sector": "mobility_payment",
+      "source_type": "jobs_snapshot",
+      "signal_type": "function_buildout",
+      "cluster": "engineering",
+      "window": "2026-W51",
+      "window_start": "2026-12-14",
+      "window_end": "2026-12-14",
+      "detected_at": "2026-12-14T15:39:47.076702+08:00",
+      "baseline_count": 16,
+      "current_count": 20,
+      "added_count": 10,
+      "removed_count": 6,
+      "clusters": {
+        "engineering": 3,
+        "sales": 1,
+        "operations": 1,
+        "partnerships": 2
+      },
+      "removed_clusters": {
+        "engineering": 2,
+        "compliance": 1,
+        "operations": 2,
+        "sales": 1,
+        "partnerships": 1
+      },
+      "evidence_refs": [
+        {
+          "job_id": "744000166882539",
+          "title": "Associate, Self-Serve Platform Growth",
+          "url": "https://www.grab.careers/en/jobs/744000166882539/associate-self-serve-platform-growth/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000166882489",
+          "title": "Associate, Commercial Planning - Enterprise",
+          "url": "https://www.grab.careers/en/jobs/744000166882489/associate-commercial-planning-enterprise/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000166882349",
+          "title": "Marketplace Manager (Mobility)",
+          "url": "https://www.grab.careers/en/jobs/744000166882349/marketplace-manager-mobility/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000166871779",
+          "title": "Lead Product Manager, Data Platform",
+          "url": "https://www.grab.careers/en/jobs/744000166871779/lead-product-manager-data-platform/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000166871089",
+          "title": "Associate, Quality Merchant Acquisition",
+          "url": "https://www.grab.careers/en/jobs/744000166871089/associate-quality-merchant-acquisition/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000166869869",
+          "title": "Lead, Biz Ops and Project - Expansion",
+          "url": "https://www.grab.careers/en/jobs/744000166869869/lead-biz-ops-and-project-expansion/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000166869579",
+          "title": "Key Account Manager, Regional Restaurant Partnerships",
+          "url": "https://www.grab.careers/en/jobs/744000166869579/key-account-manager-regional-restaurant-partnerships/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000166869539",
+          "title": "Associate Key Account Manager, Regional Restaurant Partnerships",
+          "url": "https://www.grab.careers/en/jobs/744000166869539/associate-key-account-manager-regional-restaurant-partnerships/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000166868120",
+          "title": "Intern, Talent Acquisition",
+          "url": "https://www.grab.careers/en/jobs/744000166868120/intern-talent-acquisition/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000166824549",
+          "title": "Senior Database Engineer",
+          "url": "https://www.grab.careers/en/jobs/744000166824549/senior-database-engineer/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000166577229",
+          "title": "Software Engineering Manager II, Transaction Platform",
+          "url": "https://www.grab.careers/en/jobs/744000166577229/software-engineering-manager-ii-transaction-platform/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000166576699",
+          "title": "Senior Site Reliability Engineer",
+          "url": "https://www.grab.careers/en/jobs/744000166576699/senior-site-reliability-engineer/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000166575899",
+          "title": "Country GrabKios Commercial Manager",
+          "url": "https://www.grab.careers/en/jobs/744000166575899/country-grabkios-commercial-manager/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000166574819",
+          "title": "Head of People Experience, Delivery & Compliance",
+          "url": "https://www.grab.careers/en/jobs/744000166574819/head-of-people-experience-delivery-compliance/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000166574469",
+          "title": "Senior Sales Operations Analyst",
+          "url": "https://www.grab.careers/en/jobs/744000166574469/senior-sales-operations-analyst/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000166574449",
+          "title": "Measurement & Insights Partner, QSR",
+          "url": "https://www.grab.careers/en/jobs/744000166574449/measurement-insights-partner-qsr/",
+          "change": "removed"
+        }
+      ],
+      "status": "qualified",
+      "rejection_reason": "",
+      "promoted_event_id": ""
+    }
+  ],
+  "promoted_count": 1
 }
