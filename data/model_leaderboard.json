@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:19:34+08:00",
+  "generated_at": "2026-12-14T19:12:41+08:00",
   "fetched_date": "2026-12-14",
   "source": {
     "name": "AIHOT 大模型排行榜",
@@ -11,6 +11,18 @@
   "ranking": [
     {
       "rank": 1,
+      "name": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "release_date": "2026-12-11",
+      "completeness": "24 项评测 覆盖 73%",
+      "cache_price": "¥2.67",
+      "input_price": "¥53.44",
+      "output_price": "¥267.22",
+      "consensus_score": 77.4,
+      "detail_url": "https://aihot.virxact.com/leaderboard/gpt-6-3-astra"
+    },
+    {
+      "rank": 2,
       "name": "Claude Fable 5.2",
       "provider": "Anthropic",
       "release_date": "2026-11-09",
@@ -20,18 +32,6 @@
       "output_price": "¥267.22",
       "consensus_score": 76.9,
       "detail_url": "https://aihot.virxact.com/leaderboard/claude-fable-5-2"
-    },
-    {
-      "rank": 2,
-      "name": "GPT-6.3 Astra",
-      "provider": "OpenAI",
-      "release_date": "2026-12-11",
-      "completeness": "23 项评测 覆盖 69%",
-      "cache_price": "¥2.67",
-      "input_price": "¥53.44",
-      "output_price": "¥267.22",
-      "consensus_score": 76.2,
-      "detail_url": "https://aihot.virxact.com/leaderboard/gpt-6-3-astra"
     },
     {
       "rank": 3,
@@ -90,7 +90,7 @@
       "cache_price": "¥6.68",
       "input_price": "¥66.81",
       "output_price": "¥334.03",
-      "consensus_score": 72.1,
+      "consensus_score": 72.2,
       "detail_url": "https://aihot.virxact.com/leaderboard/gpt-6-astra"
     },
     {
@@ -126,7 +126,7 @@
       "cache_price": "¥0.5",
       "input_price": "¥10.02",
       "output_price": "¥50.1",
-      "consensus_score": 71.3,
+      "consensus_score": 71.4,
       "detail_url": "https://aihot.virxact.com/leaderboard/gemini-4-hydrogen"
     },
     {
@@ -150,7 +150,7 @@
       "cache_price": "¥0.67",
       "input_price": "¥13.36",
       "output_price": "¥66.81",
-      "consensus_score": 70.9,
+      "consensus_score": 71.0,
       "detail_url": "https://aihot.virxact.com/leaderboard/gpt-6-1-sol"
     },
     {
@@ -306,7 +306,7 @@
       "cache_price": "¥2",
       "input_price": "¥8",
       "output_price": "¥28",
-      "consensus_score": 65.9,
+      "consensus_score": 66.0,
       "detail_url": "https://aihot.virxact.com/leaderboard/glm-5-4"
     },
     {
@@ -582,7 +582,7 @@
       "cache_price": "¥0.0668",
       "input_price": "¥0.67",
       "output_price": "¥3.34",
-      "consensus_score": 60.2,
+      "consensus_score": 60.3,
       "detail_url": "https://aihot.virxact.com/leaderboard/gpt-6-luna"
     },
     {

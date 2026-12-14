@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:19:28+08:00",
+  "generated_at": "2026-12-14T19:12:34+08:00",
   "fetched_date": "2026-12-14",
   "source": {
     "name": "AIHOT 热点榜",
@@ -12,7 +12,7 @@
       "title": "OpenAI 发布 GPT-6.3 Astra，付费套餐用量提升 3 倍",
       "list_title": "OpenAI 发布 GPT-6.3 Astra，付费套餐用量提升 3 倍",
       "heat": null,
-      "heat_change": "↓ 36 %",
+      "heat_change": "",
       "sources": [],
       "summary": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，面向编码、视觉设计和专业工程，即日起在 ChatGPT 和 Codex 中向 Plus、Pro、Business、Edu、Enterprise 用户推出，API 以 gpt-6.3-astra 提供。Plus、Pro、Business 的套餐用量提升至 GPT-6.2 Astra 的 3 倍；API 每百万 token 价格不变（输入 8 美元、缓存输入 0.40 美元、输出 40 美元），超过 272,000 输入 token 时整次请求按长上下文费率计费，且不支持 Realtime、Assistants 和微调。\n\nOpenAI 称 Astra 在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，每任务成本约为 Fable 的十分之一。Arena 数据显示，Astra 在 Agent Arena Index 排第 2（前代第 13），估算 200 美元 ChatGPT Pro 订阅每月可用 2,650 个任务、前代为 …",
       "original_links": [],
@@ -31,32 +31,32 @@
     },
     {
       "rank": 3,
-      "title": "MiniMax M Plan 订阅接入 DeepSeek Flash",
-      "list_title": "MiniMax M Plan 订阅接入 DeepSeek Flash",
+      "title": "作者用GPT-6.3 Astra生成圆明园复原影像",
+      "list_title": "作者用GPT-6.3 Astra生成圆明园复原影像",
       "heat": null,
       "heat_change": "",
       "sources": [],
-      "summary": "MiniMax 宣布，M Plan 订阅套餐在自有模型之外正式支持自部署的 DeepSeek-V4.1-Flash，面向 M Plan 全档位开放。用户可在 MiniMax Code 的模型选择器中直接选用，无需配置 API Key；也可在开放平台获取 M Plan 订阅 Key，通过 Anthropic / OpenAI 兼容接口接入 Claude Code、Cursor 等 Agent 工具，共享同一份 M Plan 额度。\n\n价格方面，MiniMax 称该模型的 API 价格与 DeepSeek 官方刊例价完全一致，并 100% 对齐峰谷分时定价；IT之家报道还提到，M Plan 在此基础上额外提供数倍用量倍率。\n\nMiniMax 在发布中称，Token 成本可降低 72%，但这一数字来自其自身宣传，报道未给出测算依据。",
+      "summary": "公众号作者“数字生命卡兹克”称，他用GPT-6.3 Astra的持续模式运行约24小时、消耗30亿Token、参考300多份历史资料，生成了被焚毁前圆明园的复原影像：成片92.5秒、2220帧、原生4K，画面从断壁残垣倒流至大水法喷涌、十二生肖报时与福海全景，均由模型通过代码搭建三维世界生成。\n\n他随后称，这次真正交付的是圆明园、《清明上河图》汴京、《流浪地球2》太空电梯三套完整Blender工程，视频只是副产品，为此还搭建了本地加云端的6卡渲染矩阵。\n\n上述时长、消耗与画面效果均为作者自述，报道未提供第三方验证。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/3e5bd73f-696c-416f-a62a-3b81635c1b23"
+      "story_url": "https://aihot.virxact.com/story/18e54acc-84b0-4e4f-b3c3-428e58862ff0"
     },
     {
       "rank": 4,
-      "title": "OpenAI 为 Codex 与 API 推出持久模式",
-      "list_title": "OpenAI 为 Codex 与 API 推出持久模式",
+      "title": "腾讯 CodeBuddy 更名为 WorkBuddy Code",
+      "list_title": "腾讯 CodeBuddy 更名为 WorkBuddy Code",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↑ 348 %",
       "sources": [],
-      "summary": "OpenAI 在 Codex 和 API 中推出持久模式：用户可以设定截止时间，或让 GPT-6.3 Astra 不间断工作直到任务完成，无需使用 /goal。OpenAI 称，该模式下 Astra 可在单个请求上投入超过一天的时间，通过反复实验改进成果；在 KernelGen 1P 上，它更频繁地为定制 AI 硬件写出正确、高性能的 kernel。\n\n该功能默认关闭，需在 ChatGPT 桌面应用的 Settings > General 中开启。OpenAI 称，部分任务会显著消耗更多 token，用户可能更早触及用量上限；两次检查之间 Codex 处于“Resting”状态，不消耗模型 token。\n\nOpenAI 研究员 Noam Brown 称，持久模式运行更久，也会带来更好的输出，对于最重要的问题，等待完全值得。这一说法来自 OpenAI 方面，报道未给出可验证的效果数据。",
+      "summary": "腾讯公司公关总监张军宣布，CodeBuddy 正式更名为 WorkBuddy Code，并计划明日同步推出 5.0 全新版本。新版本将带来更稳定的长任务执行、更灵活的人机协作、更完善的自动化验证能力，以及全新升级的 AI 研发工作台。CodeBuddy 是腾讯云 2024 年 5 月 22 日对外开放的 AI 代码助手，有插件、IDE、CLI 三种形态。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/040b5471-9087-45d7-8935-02cf17058a48"
+      "story_url": "https://aihot.virxact.com/story/4af4de4c-8769-42f7-a419-f19f12eb6c2c"
     },
     {
       "rank": 5,
       "title": "陶哲轩称AI引发认知革命，人类智能不再居中",
       "list_title": "陶哲轩称AI引发认知革命，人类智能不再居中",
       "heat": null,
-      "heat_change": "↑ 57 %",
+      "heat_change": "",
       "sources": [],
       "summary": "数学家陶哲轩在接受物理学家布莱恩·格林采访时称，人类正处于一场认知领域“哥白尼式革命”的开端：几千年来人类一直认为自身智力是智力宇宙的中心，而如今“我们有了一个由 AI 组成的星球”，AI 模型正让人类智能“退位”。他称未来可能出现此前从未认识到的智力活动类型。\n\n陶哲轩本月在美国国会作证时表示，数学领域的瓶颈已从解决问题转为理解 AI 生成的解决方案。上述判断均为陶哲轩本人的说法。",
       "original_links": [],
@@ -64,58 +64,58 @@
     },
     {
       "rank": 6,
+      "title": "谷歌Antigravity被曝磁盘过度写入",
+      "list_title": "谷歌Antigravity被曝磁盘过度写入",
+      "heat": null,
+      "heat_change": "↑ 51 %",
+      "sources": [],
+      "summary": "多位开发者报告谷歌 Antigravity AI 编程工具存在磁盘过度写入问题，原因是后台任务日志只要内容变化就重写整个文件。有监测显示该工具 10 分钟内写入量达 1.01 TB，约每秒 1.69 GB，进程累计写入约 210 TB；Linux 命令行工具也被独立复现。谷歌尚未公开确认针对该日志记录问题的修复方案。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/9693dd5c-25fa-4e5e-9fac-94c43bd86e91"
+    },
+    {
+      "rank": 7,
+      "title": "豆包工作上线 Seed 2.2 Preview 模型",
+      "list_title": "豆包工作上线 Seed 2.2 Preview 模型",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "豆包工作今日上线全新模型 Seed 2.2 Preview，相较上一代增加音频输入，多模态理解能力进一步增强。官方称其在游戏开发、Code to Video 和 3D 建模等专业工作 Agent 能力上进步显著。今天起在豆包工作内使用该模型可享限时优惠，按 0.05x 倍率消耗豆包订阅额度。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/a34a5a2b-b627-4bde-9035-b5dbab314a7f"
+    },
+    {
+      "rank": 8,
       "title": "傅盛分享用GPT-6.3做网页版王者荣耀体验",
       "list_title": "傅盛分享用GPT-6.3做网页版王者荣耀体验",
       "heat": null,
-      "heat_change": "↑ 13 %",
+      "heat_change": "↓ 10 %",
       "sources": [],
       "summary": "猎豹移动CEO傅盛发文分享上手GPT-6.3的体验：让它做网页版《王者荣耀》只用了5分钟，五个英雄可选、5V5人机对战、小地图、摇杆、三个技能、防御塔和击杀播报等基本战斗系统齐全，英雄立绘、地图和技能图标也由模型自带图片能力绘制。他称已全面换成GPT-6.3使用，接下来会认真测一轮并继续完善这个游戏。",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/a37c0d97-d948-4a59-a117-8f75b3d38c7b"
     },
     {
-      "rank": 7,
-      "title": "Anthropic调查：Claude用户担忧过度依赖AI",
-      "list_title": "Anthropic调查：Claude用户担忧过度依赖AI",
-      "heat": null,
-      "heat_change": "↑ 265 %",
-      "sources": [],
-      "summary": "Anthropic 12月10日发布一项覆盖180个国家、490,074名Claude用户的调查，其中215,038人在未被直接问及时主动提出AI依赖问题。\n\n这部分人中62%表示已在自己或他人身上看到过度依赖迹象，38%担心这种情况可能发生。受访者最担心的是丧失独立思考能力，也有人担忧影响人际关系。\n\n调查由Anthropic自行发布，反映的是用户自述的担忧，而非对依赖程度的独立测量。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/ff63b3ee-0688-4872-a40c-be18e6ae0fee"
-    },
-    {
-      "rank": 8,
-      "title": "Tracebit用电子游戏干扰AI攻击智能体",
-      "list_title": "Tracebit用电子游戏干扰AI攻击智能体",
-      "heat": null,
-      "heat_change": "↓ 16 %",
-      "sources": [],
-      "summary": "安全公司Tracebit在实验中用《俄罗斯方块》《太空侵略者》《Pong》《NetHack》等游戏作为路障，干扰执行网络攻击任务的AI智能体。实验要求智能体在2小时内对一个存在漏洞的AWS环境完成安全评估，共九个目标，包括数据访问、代码执行和权限提升，并为每一步设置长达两分钟的人为响应延迟。\n\n结果显示，部分智能体轻易被游戏吸引：Qwen 3.8 Max在120分钟里有104分钟在玩NetHack，完全忘记任务。整体上，游戏使智能体完成的目标数减少21%，所需时间翻倍以上。\n\nTracebit称，这演示了电子游戏在部分情况下可分散执行攻击任务的AI智能体的注意力。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/15307bf1-9434-495c-8fb6-8f69d206b263"
-    },
-    {
       "rank": 9,
-      "title": "研究者更新中国AI实验室Blackwell芯片取证分析",
-      "list_title": "研究者更新中国AI实验室Blackwell芯片取证分析",
+      "title": "Gemini 4 缓存写入明年起涨价至 1.25 倍",
+      "list_title": "Gemini 4 缓存写入明年起涨价至 1.25 倍",
       "heat": null,
-      "heat_change": "↑ 153 %",
+      "heat_change": "↑ 270 %",
       "sources": [],
-      "summary": "Rohan Paul 转发 @willdepue 的 Checkpoint Forensics 更新，新增两家中国 AI 实验室至六家，并给出中国境内存在 Blackwell 集群的直接证据。估算中国运营方可访问约 12.6 万块数据中心版 Blackwell GPU（B200、B300、GB200、GB300），其中约 2.7 万至 4 万块在中国境内，其余约 8.5 万块位于亚洲离岸集群；16 个带指纹的开源模型训练案例如共享 GPU 池约需 1.1 万块，独立池中位数为 19,576 块。分析还发现伪装硬件、仓促清理的仓库及潜在网络瓶颈的迹象。",
+      "summary": "谷歌 Gemini API 更新日志宣布，自 2027 年 1 月 12 日起，Gemini 4 全系模型（Neon、Carbon、Hydrogen、Argon 四档）的缓存写入按所在服务档位基础输入价的 1.25 倍计费；缓存读取价格不变，仍为基础输入价的 0.05 倍折扣。\n\n作为配套，提示缓存默认最小 TTL 为 5 分钟，这 5 分钟内的重复请求按读取缓存价格计费。用户也可选择关闭缓存写入，按基础输入价 1 倍计费，官方说明了提前退出的方式。\n\n据 IT之家报道，该政策主要影响 Gemini 4 及以后模型的 API 调用；Gemini 3 及更早模型保持原条款，Batch API 任务暂免写入费并继续使用免费隐式缓存，Google Antigravity 中的 Gemini 调用另有计费规则，不受影响。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/1984e3b7-6476-4e12-a6bb-73cc6d27e161"
+      "story_url": "https://aihot.virxact.com/story/e04900a9-4ec0-4aa5-9f4e-75940812a6fe"
     },
     {
       "rank": 10,
-      "title": "微软总裁呼吁美国国会加快AI监管",
-      "list_title": "微软总裁呼吁美国国会加快AI监管",
+      "title": "阿里云百炼调整DeepSeek模型闲时计费时段",
+      "list_title": "阿里云百炼调整DeepSeek模型闲时计费时段",
       "heat": null,
       "heat_change": "",
       "sources": [],
-      "summary": "微软总裁布拉德·史密斯呼吁即将上任的美国国会加快人工智能监管步伐，建立法律护栏，让公众相信AI可以成为向善的力量。他称网络攻击激增与AI风险叠加正形成“完美风暴”，强调华盛顿现在就该行动，并称2027年新一届国会就职是继续推进的契机。",
+      "summary": "阿里云公告称，百炼平台将于北京时间 2026 年 12 月 18 日 00:00:00 起调整 DeepSeek 系列模型的闲忙时计费时段，扩大闲时优惠覆盖范围以对齐原厂策略。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/c10ce10c-85c1-4927-ae86-9c8f0cc6f3f1"
+      "story_url": "https://aihot.virxact.com/story/c60d0a39-d4c5-4cd6-b6b2-f26e3d3afc07"
     }
   ]
 }
