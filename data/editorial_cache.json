@@ -1335,108 +1335,108 @@
       "generated_at": "2026-12-13 22:11"
     },
     "weekly:2026-W51": {
-      "input_hash": "e2f6d0bc48eec9604e625fdc726a08bdee530cf682880caf50037ec8e64052dd",
+      "input_hash": "16b0da2de0b940f1188fd00268c22fd646f2b43ea95a80c2a7daf0bc61ca43fe",
       "editorial": {
-        "editorial_title": "AI入口争夺战：从韩国全民服务到拉美支付智能体",
-        "mainline": "韩国电信与互联网巨头联手推出全民AI服务，Naver同步收紧模型访问权限；拉美Nubank将AI智能体嵌入Pix支付核心流程。AI正从基础设施层向终端入口与交易闭环下沉，渠道合作与API接入权成为出海BD的关键筹码。",
+        "editorial_title": "AI入口争夺战：韩国联合体与拉美支付智能体",
+        "mainline": "韩国电信与互联网巨头联合推出全民AI服务，Naver同步收紧模型访问，AI入口正从开放API转向渠道绑定；拉美Nubank将智能体嵌入Pix支付核心流程，AI落地从对话层进入交易层。判断：出海BD应优先卡位本地渠道与支付闭环，而非通用模型能力。",
         "themes": {
-          "ai_infra": "SK电讯、KT与Kakao联合推出面向全民的AI服务，将本土算力采购与终端渠道绑定；Naver则宣布Bird智能体并限制对手访问，模型API的开放与封锁同步升级。南非AI政策资金缺口暴露新兴市场落地瓶颈。",
-          "expansion": "腾讯云扩展中东企业AI组合与区域合作，本地集成商迎来渠道窗口；三星扩大与Adyen合作并在德国接入Wero，欧洲支付本地化再进一步。Google暂停与Mercor合作，提示AI外包合作存在合规变数。",
-          "developer": "Futura Digital推出游戏侵权法律平台，把IP维权做成可订阅工具，法律科技与游戏产业交叉赛道出现新产品形态。Plaid计划2027年初IPO，开放银行基础设施的资本化路径趋于清晰；Etisalat斥资入股伊拉克电信商，中东电信整合继续。",
-          "payments": "Nubank推出支持Pix支付的AI智能体，把客服与交易自动化合并进核心支付链路；PayTabs Egypt与Klivvr合作灵活支付，中东收单场景扩容。Rappi寻求整体出售、Kotak银行故障致UPI中断，拉美与南亚支付生态的整合与稳定性风险并存。",
-          "compliance": "英国CMA出手阻止Meta封锁竞品AI，平台互操作与接入合规成为欧洲AI竞争的关键变量；法国降低游戏税收抵免门槛并加码live ops支持，欧洲游戏产业政策转向运营端。英国监管阻止Nexfibre交易，电信并购审查趋严。",
-          "commerce": "New York or Nowhere入驻洛克菲勒中心，北美零售品牌借旅游地标扩张线下渠道，客流运营与实体数字化工具需求上升。Shopify Forms支持安全更新现有客户，商户数据合规与CRM自动化成为平台竞争点。"
+          "ai_infra": "SK电讯、KT与Kakao联手把AI服务推向全民，Naver则推Bird智能体并限制对手访问，本土AI入口从开放API转向渠道绑定；Kakao Games加注LINE Games，内容侧同步补位。英国CMA阻止Meta封锁竞品AI，监管开始介入模型分发权。",
+          "expansion": "腾讯云在中东扩展企业AI组合与区域合作，中资云厂商以AI打包方式切入海湾市场；Naver与Theori合作推进AI安全技术，安全能力成为模型落地的前置条件。三星扩大Adyen合作并在德国接入Wero，支付与终端绑定继续加密。",
+          "payments": "Nubank推出支持Pix支付的AI智能体，拉美数字银行把智能体从客服推进到交易执行层；Kuda在阿布贾开设线下分行，数字银行反向补实体网点。Banca.me获债务股权融资，PayTabs Egypt与Klivvr合作灵活支付，区域支付基建继续加密。",
+          "developer": "Futura Digital推出游戏侵权法律平台，游戏IP维权从律所个案转向工具化产品；Plaid计划2027年初IPO，开放银行基础设施进入资本化窗口。Etisalat斥资入股伊拉克电信商，海湾运营商继续以并购补区域覆盖。",
+          "commerce": "Flipkart考虑关闭Shopsy以聚焦盈利，印度低价电商补贴模式开始收缩；New York or Nowhere入驻洛克菲勒中心，北美品牌借旅游地标扩张线下渠道。Shopify Forms支持安全更新现有客户，手袋品牌押注忠诚度运营，商户工具转向存量经营。",
+          "compliance": "法国降低游戏税收抵免门槛并加码live ops支持，中小工作室与运营外包需求被直接拉动；欧洲与盟友先行制定AI规则而美中缺席，合规标准出现区域分叉。英国监管阻止Nexfibre交易，电信并购审查趋严。"
         },
         "theme_titles": {
-          "ai_infra": "韩国电信三巨头联手推全民AI，Naver收紧模型访问",
-          "expansion": "腾讯云加码中东企业AI，三星在德国接入Wero",
-          "developer": "游戏IP维权工具化，Plaid锁定2027年初IPO",
+          "ai_infra": "韩国电信与Kakao联合推全民AI，Naver收紧模型访问",
+          "expansion": "腾讯云中东扩AI组合，Naver联手Theori做AI安全",
           "payments": "Nubank将AI智能体嵌入Pix支付流程",
-          "compliance": "CMA阻止Meta封锁竞品AI，法国下调游戏税收门槛",
-          "commerce": "纽约品牌入驻洛克菲勒中心，Shopify强化客户表单"
+          "developer": "Futura Digital推游戏侵权法律平台，Plaid筹备IPO",
+          "commerce": "Flipkart考虑关闭Shopsy，北美品牌押注地标门店",
+          "compliance": "法国降低游戏税收抵免门槛，英国叫停Nexfibre交易"
         }
       },
       "channel": "DeepSeek",
-      "generated_at": "2026-12-15 21:56"
+      "generated_at": "2026-12-16 04:06"
     },
     "monthly:2026-12": {
-      "input_hash": "93ef161e9daf1a103b3a7be25c529a82dc19dd4503d03f9af2d393fd0bba4e68",
+      "input_hash": "7ff852047dc240095cb96a4c53e4bb418a2b5da3bcf1348e31679326424a88ac",
       "editorial": {
-        "editorial_title": "亚太AI基建提速，欧洲合规收紧，支付降温",
-        "mainline": "本月结构变化集中在亚太AI基础设施与欧洲合规两条线：SK电讯、KT与Kakao联合推出全民AI服务，Naver将推Bird智能体并限制对手访问，AI与云基础设施事实数较基线增加24.9；同期CMA阻止Meta封锁竞品AI、欧盟AI脱衣应用禁令生效，合规与安全事实数增加14.2。与之相对，拉美支付与金融科技事实数较基线减少31.0，亚太开发者生态减少16.8，扩张与合作虽延续但事实数低于上月。判断：资源正从支付与开发者生态向AI基建和合规能力集中。",
+        "editorial_title": "AI基建向亚太集中，支付与生态同步收缩",
+        "mainline": "上月支付与开发者生态仍是扩张叙事，本月两者事实量分别较基线减少37条和21.7条，而AI与云基础设施虽小幅回落至165条，仍占绝对主导。变化来自亚太运营商与平台把AI服务推向全民、同时收紧对手访问，欧洲则以DMA调查和AI禁令加码合规。判断：资源正从支付、电商与开发者补贴转向AI基础设施与监管博弈，出海BD需重排区域优先级。",
         "themes": {
           "ai_infra": {
-            "narrative": "SK电讯、KT与Kakao联合推出全民AI服务，Naver将推Bird智能体并限制对手访问，Kakao Games向LINE Games投资2040万美元。AI基建从单点产品转向运营商联合分发与平台访问控制，亚太AI入口竞争进入排他阶段。",
+            "narrative": "SK电讯、KT与Kakao联合推出全民AI服务，Naver将推Bird AI智能体并限制对手访问，同期LINE Games获Kakao Games 2040万美元投资。亚太AI从单点产品转向运营商级分发与平台封闭，竞争焦点从模型转向入口控制。",
             "drivers": [
               "SK电讯、KT与Kakao联合推出全民AI服务",
               "Naver将推Bird AI智能体并限制对手访问",
-              "Kakao Games向LINE Games投资2040万美元"
+              "LINE Games获Kakao Games 2040万美元投资"
             ],
-            "uncertainty": "Naver限制对手访问可能引发监管介入，联合服务实际用户渗透率尚未披露。",
-            "next_validation": "验证Bird上线后的用户规模、访问限制是否被监管质询，以及三巨头联合服务的实际采用数据。"
+            "uncertainty": "事实量较基线减少12条，全民AI服务的实际付费与留存尚未验证。",
+            "next_validation": "下月看Naver Bird的对手访问限制是否落地，以及三家联合服务的用户规模披露。"
           },
           "expansion": {
-            "narrative": "腾讯云扩展中东企业AI组合与区域合作，三星扩大Adyen合作并在德国接入Wero，Meta在阿联酋推AI代理Muse并联合本地品牌。中资与平台企业在中东和欧洲以本地合作方式落地AI与支付，扩张从自建转向绑定本地伙伴。",
+            "narrative": "腾讯云扩展中东企业AI组合与区域合作，三星扩大与Adyen合作并在德国接入Wero，美团小象厨房内测。中资与韩企的扩张从流量合作转向本地支付与AI企业服务嵌入。",
             "drivers": [
               "腾讯云扩展中东企业AI组合与区域合作",
               "三星扩大Adyen合作并在德国接入Wero",
-              "Meta在阿联酋推出AI代理Muse并联合本地品牌"
+              "美团小象厨房内测，巨头涌入现炒厨房"
             ],
-            "uncertainty": "合作多为宣布阶段，中东AI组合与Wero接入的实际交易量未披露。",
-            "next_validation": "验证腾讯云中东AI组合的签约客户数、三星Wero在德国的实际开通与交易数据。"
-          },
-          "compliance": {
-            "narrative": "CMA出手阻止Meta封锁竞品AI，欧盟竞争负责人承诺更多DMA与反垄断调查，欧盟AI脱衣应用禁令生效最高罚3500万欧元。监管从调查转向执法与罚款落地，平台访问限制和AI应用内容成为欧洲合规高压线。",
-            "drivers": [
-              "CMA出手阻止Meta封锁竞品AI",
-              "欧盟竞争负责人承诺更多DMA与反垄断调查",
-              "欧盟AI脱衣应用禁令生效，最高罚€35M"
-            ],
-            "uncertainty": "CMA措施的执行力度与Meta是否上诉未定，DMA新调查范围尚未明确。",
-            "next_validation": "验证CMA对Meta的最终裁定、DMA新调查对象名单，以及首笔AI脱衣应用罚款是否落地。"
+            "uncertainty": "事实量较基线减少7.3条，中东AI组合的客户签约数未披露。",
+            "next_validation": "下月验证腾讯云中东AI组合是否公布具体企业客户，及Wero在德国的三星覆盖进度。"
           },
           "payments": {
-            "narrative": "Nubank推出AI智能体支持Pix支付并预计2031年前ROE超40%启动回购，Jumia联手mylo在埃及推分期付款，PayTabs Egypt与Klivvr合作灵活支付。拉美支付从规模扩张转向AI化与盈利承诺，新增支付合作集中在埃及等边缘市场。",
+            "narrative": "Nubank推出AI智能体支持Pix支付，并预计2031年前ROE超40%且启动回购；Jumia联手mylo在埃及推分期，Kuda在阿布贾开线下分行。拉美与非洲支付从铺量转向盈利与渠道下沉。",
             "drivers": [
               "Nubank推出AI智能体支持Pix支付",
               "Nubank预计2031年前ROE超40%并启动回购",
               "Jumia联手mylo在埃及推分期付款"
             ],
-            "uncertainty": "Nubank的ROE目标为远期指引，AI智能体对Pix交易的实际转化未披露。",
-            "next_validation": "验证Nubank AI智能体的Pix交易占比、回购执行进度，以及埃及分期合作的放款规模。"
+            "uncertainty": "事实量较基线减少37条，降温幅度最大，AI智能体对Pix交易量的贡献未知。",
+            "next_validation": "下月看Nubank是否披露AI智能体交易占比，及埃及分期合作的商户覆盖数。"
           },
-          "developer": {
-            "narrative": "新加坡整合创业扶持入口但无新增资金，e27分析指出赢新加坡不等于赢东南亚，GoTo创始人重组，芯片规则收紧。亚太开发者生态从资金驱动转向规则与整合，扶持入口合并但增量资金缺席，扩张门槛上升。",
+          "compliance": {
+            "narrative": "欧盟竞争负责人承诺更多DMA与反垄断调查，AI脱衣应用禁令生效并设最高3500万欧元罚款，法国降低游戏税收抵免门槛并加码live ops支持。欧洲监管从立法转向执法与产业激励并行。",
             "drivers": [
-              "新加坡整合创业扶持入口但无新增资金",
-              "e27分析：赢新加坡不等于赢东南亚",
-              "GoTo创始人重组，芯片规则收紧"
+              "欧盟竞争负责人承诺更多DMA与反垄断调查",
+              "欧盟AI脱衣应用禁令生效，最高罚€35M",
+              "法国降低游戏税收抵免门槛并加码live ops支持"
             ],
-            "uncertainty": "入口整合是否伴随后续资金安排未明，芯片规则收紧的具体适用范围待确认。",
-            "next_validation": "验证新加坡整合入口是否配套新资金池、芯片规则细则，以及GoTo重组后的业务调整。"
+            "uncertainty": "事实量较基线增加4条，但DMA新调查的具体对象与时间表未明确。",
+            "next_validation": "下月验证欧盟是否对具体平台启动新DMA调查，及AI禁令首批执法案例。"
           },
           "commerce": {
-            "narrative": "商户支持伊利诺伊州信用卡法案，Shopify发布产品更新，梅西百货高端业态Bloomingdale's和Bluemercury销售领涨。电商与商户侧从增长叙事转向支付规则博弈与高端业态分化，平台更新集中于产品能力而非扩张。",
+            "narrative": "商户支持伊利诺伊州信用卡法案，Shopify发布产品更新，梅西百货高端业态Bloomingdale's和Bluemercury销售领涨，New York or Nowhere入驻洛克菲勒中心。电商降温下，商户转向支付立法与高端业态。",
             "drivers": [
               "商户支持伊利诺伊州信用卡法案",
-              "Shopify发布产品更新",
+              "Shopify发布产品更新，可验证其产品、平台或生态能力发生变化",
               "梅西百货高端业态Bloomingdale's和Bluemercury销售领涨"
             ],
-            "uncertainty": "伊利诺伊法案能否通过未定，Shopify更新对商户转化的实际影响未披露。",
-            "next_validation": "验证伊利诺伊信用卡法案的立法进展、Shopify更新后的商户采用率，以及高端业态销售是否持续领涨。"
+            "uncertainty": "事实量较基线减少12.7条，伊利诺伊法案的通过前景与Shopify更新的商业影响未定。",
+            "next_validation": "下月看伊利诺伊信用卡法案是否进入表决，及Shopify更新后的商户采用数据。"
+          },
+          "developer": {
+            "narrative": "新加坡整合创业扶持入口但无新增资金，Futura Digital推出游戏侵权法律平台，GoTo创始人重组、芯片规则收紧、OJK定调，e27分析指出赢新加坡不等于赢东南亚。亚太开发者生态从补贴转向合规与整合。",
+            "drivers": [
+              "新加坡整合创业扶持入口但无新增资金",
+              "GoTo创始人重组，芯片规则收紧，OJK定调",
+              "e27分析：赢新加坡不等于赢东南亚"
+            ],
+            "uncertainty": "事实量较基线减少21.7条，降幅居前，GoTo重组后的战略方向尚未披露。",
+            "next_validation": "下月验证新加坡整合入口是否配套新资金，及GoTo重组后是否公布业务调整。"
           }
         },
         "theme_titles": {
-          "ai_infra": "韩国三巨头联合推全民AI，Naver Bird设访问壁垒",
+          "ai_infra": "韩日运营商与平台把AI推向全民并收紧访问",
           "expansion": "腾讯云扩中东AI组合，三星在德国接入Wero",
-          "compliance": "CMA阻止Meta封锁竞品AI，欧盟AI脱衣禁令生效",
-          "payments": "Nubank推AI智能体支持Pix，拉美支付事实数降31",
-          "developer": "新加坡整合创业扶持入口但无新增资金",
-          "commerce": "商户支持伊利诺伊信用卡法案，Shopify发产品更新"
+          "payments": "Nubank用AI智能体接Pix，拉美支付转向存量经营",
+          "compliance": "欧盟DMA调查加码，AI脱衣禁令最高罚3500万欧元",
+          "commerce": "商户支持伊利诺伊信用卡法案，Shopify更新产品能力",
+          "developer": "新加坡整合创业入口无新增资金，GoTo创始人重组"
         }
       },
       "channel": "DeepSeek",
-      "generated_at": "2026-12-15 21:56"
+      "generated_at": "2026-12-16 04:06"
     }
   }
 }
