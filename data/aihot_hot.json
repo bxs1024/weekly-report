@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T19:12:34+08:00",
-  "fetched_date": "2026-12-14",
+  "generated_at": "2026-12-15T17:31:47+08:00",
+  "fetched_date": "2026-12-15",
   "source": {
     "name": "AIHOT 热点榜",
     "url": "https://aihot.virxact.com/hot",
@@ -9,113 +9,113 @@
   "items": [
     {
       "rank": 1,
-      "title": "OpenAI 发布 GPT-6.3 Astra，付费套餐用量提升 3 倍",
-      "list_title": "OpenAI 发布 GPT-6.3 Astra，付费套餐用量提升 3 倍",
+      "title": "OpenAI 推出 Skydive：语音操控 Mac 电脑",
+      "list_title": "OpenAI 推出 Skydive：语音操控 Mac 电脑",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↑ 19 %",
       "sources": [],
-      "summary": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，面向编码、视觉设计和专业工程，即日起在 ChatGPT 和 Codex 中向 Plus、Pro、Business、Edu、Enterprise 用户推出，API 以 gpt-6.3-astra 提供。Plus、Pro、Business 的套餐用量提升至 GPT-6.2 Astra 的 3 倍；API 每百万 token 价格不变（输入 8 美元、缓存输入 0.40 美元、输出 40 美元），超过 272,000 输入 token 时整次请求按长上下文费率计费，且不支持 Realtime、Assistants 和微调。\n\nOpenAI 称 Astra 在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，每任务成本约为 Fable 的十分之一。Arena 数据显示，Astra 在 Agent Arena Index 排第 2（前代第 13），估算 200 美元 ChatGPT Pro 订阅每月可用 2,650 个任务、前代为 …",
+      "summary": "OpenAI 在 macOS 版 ChatGPT 桌面应用中推出 Skydive，用户授权后可通过语音或文字让 ChatGPT 实时点击、输入和导航电脑。该功能面向欧洲经济区、英国和瑞士以外的 Pro 用户，以及全球 Business Premium 用户开放；OpenAI 称正努力将其带给上述地区的 Pro 用户和 Windows 用户。\n\nOpenAI 称 Skydive 速度比现有 computer use 快 10 倍以上，The Verge 报道其基于 GPT-6.1 Terra 模型、速度是此前能力的 17 倍，在 OSWorld 2.1 上完成任务约需两分钟，旧方案为 11 分钟。用户可查看其操作并随时引导或停止。\n\n使用量方面，所有可用用户默认使用 Default 模型速度，ChatGPT Pro 500 用户还可使用更快的 Fastest 模式，但成本更高。TechCrunch 报道称，$100/月套餐每周约可用 5 小时，$500/月套餐每周约可用 25 小时；另有报道称空闲监听也计入用量，Plus 用户预计本月晚些时候获得访…",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/efef26d9-76ad-48e2-970d-ed4dd1b520d2"
+      "story_url": "https://aihot.virxact.com/story/628686ae-fc7b-4791-ae43-4432834cb19e"
     },
     {
       "rank": 2,
-      "title": "OpenAI称内部模型解决多个数学难题，结果待数学家验证",
-      "list_title": "OpenAI称内部模型解决多个数学难题，结果待数学家验证",
+      "title": "DeepSeek 发布 V4.1-Flash-1214，强化电脑操作与并行工具调用",
+      "list_title": "DeepSeek 发布 V4.1-Flash-1214，强化电脑操作与并行工具调用",
       "heat": null,
-      "heat_change": "↓ 16 %",
+      "heat_change": "",
       "sources": [],
-      "summary": "OpenAI公布其尚未公开发布的内部模型解决了十多个长期悬而未决的数学问题，包括广义黎曼猜想和数论方程，并称用另一种方法解决了黎曼猜想。OpenAI表示结果已在Lean编程语言中通过验证，但尚未经数学家验证；该公司过去也曾出现发布结果后又撤回的情况。\n\n此次共发布12篇论文，其中扩展黎曼猜想的证明约150页。数学教授Abhishek Saha评价称，该证明依赖AI生成的另两篇论文，是一套不同于人类数论传统的全新理论，并形容其像“超人类AI营造的迷幻梦境”。",
+      "summary": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214，网页端、App 与 API 已同步切换至新模型，API 调用方式与价格不变，仍用 deepseek-flash 访问；旧名称 deepseek-v4-flash 等仍被接受，但对应模型已停用。新版本强化 Computer Use 与并行工具调用：在 Agent 框架中授予权限并给出指令后，模型可读取屏幕、在后台操作电脑完成多步任务，并可在 DeepSeek Harness（需 0.3.0-rc2 及以上）、Codex、Claude Code、OpenCode 等框架调用。\n\n模型权重以 MIT 许可发布于 Hugging Face 和 ModelScope。DeepSeek 称新模型通过英伟达与昇腾 950DT GPU 联合训练，并行工具调用缩短了端到端任务耗时；第三方评测者称其在 Terminal Bench 4.1、SWE-sweep 等测试上较上一版提升，但距领先专有模型仍有差距。Arena 称该模型以 1701 分登顶 Code Arena: WebDev 开源模型…",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/306ee482-e54c-4938-b0b1-0506a87580d8"
+      "story_url": "https://aihot.virxact.com/story/1a63dfee-0634-4ca0-93c1-8a9749200751"
     },
     {
       "rank": 3,
-      "title": "作者用GPT-6.3 Astra生成圆明园复原影像",
-      "list_title": "作者用GPT-6.3 Astra生成圆明园复原影像",
+      "title": "Google 改版 Gemini 智能体并新增 Agent 标签页",
+      "list_title": "Google 改版 Gemini 智能体并新增 Agent 标签页",
       "heat": null,
       "heat_change": "",
       "sources": [],
-      "summary": "公众号作者“数字生命卡兹克”称，他用GPT-6.3 Astra的持续模式运行约24小时、消耗30亿Token、参考300多份历史资料，生成了被焚毁前圆明园的复原影像：成片92.5秒、2220帧、原生4K，画面从断壁残垣倒流至大水法喷涌、十二生肖报时与福海全景，均由模型通过代码搭建三维世界生成。\n\n他随后称，这次真正交付的是圆明园、《清明上河图》汴京、《流浪地球2》太空电梯三套完整Blender工程，视频只是副产品，为此还搭建了本地加云端的6卡渲染矩阵。\n\n上述时长、消耗与画面效果均为作者自述，报道未提供第三方验证。",
+      "summary": "Google 对 Gemini 应用进行改版，新增 Agent 标签页，把快速提问、长期计划和后台任务放进同一段连续对话，用户可同时委派多个任务并随时接手。该智能体即日起在美国、加拿大、澳大利亚和韩国逐步推送，覆盖 Android、iOS、网页、macOS 和 Windows，对符合条件的用户免费；Google Pay 结账仅限美国。\n\n智能体可接入 Personal Intelligence，在用户授权后读取和发送邮件、访问 Drive 文件并管理日历，Android 用户还可连接 Google Messages（beta）。Google 称，后台及网页任务运行在“专用、硬件隔离的虚拟机”中。升级版 Gemini Live 也在全球 Android 和 iOS 可用地区免费推出，其智能体能力覆盖 190 多个国家。Google Labs 的 Josh Woodward 表示，常规聊天仍是写作、编码和深度工作的最佳场景。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/18e54acc-84b0-4e4f-b3c3-428e58862ff0"
+      "story_url": "https://aihot.virxact.com/story/18301055-14a2-476f-909a-ef87c404f6f7"
     },
     {
       "rank": 4,
-      "title": "腾讯 CodeBuddy 更名为 WorkBuddy Code",
-      "list_title": "腾讯 CodeBuddy 更名为 WorkBuddy Code",
+      "title": "法庭文件披露Meta秘密扫描图书项目",
+      "list_title": "法庭文件披露Meta秘密扫描图书项目",
       "heat": null,
-      "heat_change": "↑ 348 %",
+      "heat_change": "",
       "sources": [],
-      "summary": "腾讯公司公关总监张军宣布，CodeBuddy 正式更名为 WorkBuddy Code，并计划明日同步推出 5.0 全新版本。新版本将带来更稳定的长任务执行、更灵活的人机协作、更完善的自动化验证能力，以及全新升级的 AI 研发工作台。CodeBuddy 是腾讯云 2024 年 5 月 22 日对外开放的 AI 代码助手，有插件、IDE、CLI 三种形态。",
+      "summary": "新解封的法庭文件披露，Meta 曾推进名为 Project Vellum 的秘密图书扫描项目，计划在数月内购买并扫描最多 2000 万本书，用于训练其 Muse-Spark 模型，重点包括 STEM 教科书。文件显示，有员工提出两周内花最多 8000 万美元购买 100 万本书，扫书行动还影响了扫描仪的全球供应。\n\n404 Media 获取的文件称，Meta 因 Anthropic 版权案判决认为盗版书训练存在法律风险、购买扫描更合法，因而从使用盗版书和期刊文章转向扫描图书，考虑收购小型书店连锁和私人图书馆，并雇佣承包商扫描后销毁图书；其曾在得州一处“超级站点”尝试扫描并销毁至少 300 万本书。Meta 回应称，法院已认定此类做法属于合理使用。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/4af4de4c-8769-42f7-a419-f19f12eb6c2c"
+      "story_url": "https://aihot.virxact.com/story/1a7b90f9-5fcd-4a78-a78d-6ebe10ca77b6"
     },
     {
       "rank": 5,
-      "title": "陶哲轩称AI引发认知革命，人类智能不再居中",
-      "list_title": "陶哲轩称AI引发认知革命，人类智能不再居中",
+      "title": "Claude 推出手机主屏小组件 beta 版",
+      "list_title": "Claude 推出手机主屏小组件 beta 版",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↓ 16 %",
       "sources": [],
-      "summary": "数学家陶哲轩在接受物理学家布莱恩·格林采访时称，人类正处于一场认知领域“哥白尼式革命”的开端：几千年来人类一直认为自身智力是智力宇宙的中心，而如今“我们有了一个由 AI 组成的星球”，AI 模型正让人类智能“退位”。他称未来可能出现此前从未认识到的智力活动类型。\n\n陶哲轩本月在美国国会作证时表示，数学领域的瓶颈已从解决问题转为理解 AI 生成的解决方案。上述判断均为陶哲轩本人的说法。",
+      "summary": "Anthropic 为 Claude 应用推出主屏幕小组件 beta 版，面向 Pro、Max 和 Ultra 套餐用户开放。用户用自然语言描述想查看的内容，Claude 即可生成会议笔记、发布倒计时、记分牌等组件，并可连接一个已授权应用或网站拉取数据、按需调用 Claude 提炼信息。\n\n该功能要求 iOS 26.4 或更高版本，或 Android 12 或更高版本；Android 端还支持滚动浏览和在组件内输入内容。Anthropic 称，组件目前无法分享，多数健康与金融类连接器不受支持，且 beta 阶段 Claude 可能无法一次生成正确。创建组件以及组件向 Claude 发起的请求都会计入套餐用量，即使应用已关闭。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/91009617-7034-4413-ade6-63e2c437ae71"
+      "story_url": "https://aihot.virxact.com/story/30fbdb7f-15f2-4392-a176-90e8189b69a0"
     },
     {
       "rank": 6,
-      "title": "谷歌Antigravity被曝磁盘过度写入",
-      "list_title": "谷歌Antigravity被曝磁盘过度写入",
+      "title": "Perplexity 年终数据：营收增 4.5 倍，估值 350 亿美元",
+      "list_title": "Perplexity 年终数据：营收增 4.5 倍，估值 350 亿美元",
       "heat": null,
-      "heat_change": "↑ 51 %",
+      "heat_change": "↑ 22 %",
       "sources": [],
-      "summary": "多位开发者报告谷歌 Antigravity AI 编程工具存在磁盘过度写入问题，原因是后台任务日志只要内容变化就重写整个文件。有监测显示该工具 10 分钟内写入量达 1.01 TB，约每秒 1.69 GB，进程累计写入约 210 TB；Linux 命令行工具也被独立复现。谷歌尚未公开确认针对该日志记录问题的修复方案。",
+      "summary": "Perplexity CEO Aravind Srinivas 在 LinkedIn 公布年终经营数据：公司营收同比增长 4.5 倍，亏损下降 47%，毛利率提升 19 个百分点，超过 50% 的收入来自按用量计费。Srinivas 称，公司近期以 350 亿美元估值完成一轮融资，较 2025 年的 200 亿美元上涨 75%，NVIDIA 提供了“大额支持”，但未披露融资规模。\n\n公司今年处理超过 1 千万亿 token，其中 Computer 和 Teammates 产品的 Agent 任务消耗了 74%。Srinivas 还称，总收入中 48% 来自企业业务，公司为 52 家世界五百强企业提供服务。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/9693dd5c-25fa-4e5e-9fac-94c43bd86e91"
+      "story_url": "https://aihot.virxact.com/story/4385e527-d75e-4e45-9917-da455d9e9446"
     },
     {
       "rank": 7,
-      "title": "豆包工作上线 Seed 2.2 Preview 模型",
-      "list_title": "豆包工作上线 Seed 2.2 Preview 模型",
+      "title": "可灵发布 Kling 4.5 Preview 视频模型",
+      "list_title": "可灵发布 Kling 4.5 Preview 视频模型",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↓ 12 %",
       "sources": [],
-      "summary": "豆包工作今日上线全新模型 Seed 2.2 Preview，相较上一代增加音频输入，多模态理解能力进一步增强。官方称其在游戏开发、Code to Video 和 3D 建模等专业工作 Agent 能力上进步显著。今天起在豆包工作内使用该模型可享限时优惠，按 0.05x 倍率消耗豆包订阅额度。",
+      "summary": "快手可灵发布视频模型 Kling 4.5 Preview，面向会员开放体验，并向部分企业客户与开发者开放 API 接入，同时支持 MCP 和 CLI 调用。可灵称此次上线的是预览版，正式版仍在迭代优化中。\n\n据可灵介绍，该版本单次可生成最长 45 秒视频，提示词最多支持 16,000 token，新增 480p 低成本样片模式，可先用样片验证创意再生成 1080p 正片，并支持 18 种新语言的对话及随剧情演进的立体声音乐生成。企业用户若已有明确剧本或分镜，可通过 API 选择 Precision Mode，用自有提示词进行更直接的控制。\n\n定价方面，可灵称会员体验价格 480p 最低 0.11 元/秒、1080p 最低 0.57 元/秒；其英文渠道另公布 480p 起价 0.014 美元/秒、1080p 为 0.072 美元/秒，并称目前仅在 Kling AI 网页平台提供。fal、Krea、Magnific、Higgsfield 和 NadouPro 已上线该预览版，Runware 宣布即将上线；Higgsfield 称部分国家可免费试用。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/a34a5a2b-b627-4bde-9035-b5dbab314a7f"
+      "story_url": "https://aihot.virxact.com/story/b4363c02-4f32-469b-b35d-5b81dc5232c6"
     },
     {
       "rank": 8,
-      "title": "傅盛分享用GPT-6.3做网页版王者荣耀体验",
-      "list_title": "傅盛分享用GPT-6.3做网页版王者荣耀体验",
+      "title": "韩国“全民 AI”上线，性能说法遭评测质疑",
+      "list_title": "韩国“全民 AI”上线，性能说法遭评测质疑",
       "heat": null,
-      "heat_change": "↓ 10 %",
+      "heat_change": "↑ 10 %",
       "sources": [],
-      "summary": "猎豹移动CEO傅盛发文分享上手GPT-6.3的体验：让它做网页版《王者荣耀》只用了5分钟，五个英雄可选、5V5人机对战、小地图、摇杆、三个技能、防御塔和击杀播报等基本战斗系统齐全，英雄立绘、地图和技能图标也由模型自带图片能力绘制。他称已全面换成GPT-6.3使用，接下来会认真测一轮并继续完善这个游戏。",
+      "summary": "韩国总统李在明宣布，面向全体国民的免费“全民 AI”服务于12月15日上线，由科学技术信息通信部联合 SK 电讯、KT、Kakao 推出，完全基于韩国本土模型，通过应用、网站及部分电话、短信、消息应用和电视渠道提供。副总理裴庆勋称其性能已达到海外付费 AI 的 90%，民众无需付款即可使用。\n\n但韩媒 The Elec 援引全球独立评测机构 Artificial Analysis 的结果称，参与项目的韩国企业自研模型智能指数仅 8 至 14 分，与海外前沿模型最高相差 58 分，与政府所称的九成性能存在明显差距。\n\n韩国政府计划在 2027 年投入约 1.89 亿美元，主要用于 GPU 等算力资源；12 月 15 日至 30 日将开展公开测试，收集准确性、偏见与安全方面的反馈。政府还计划将该服务接入公共和民间服务以提供智能体服务，完全体预计明年年底实现。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/a37c0d97-d948-4a59-a117-8f75b3d38c7b"
+      "story_url": "https://aihot.virxact.com/story/87fee9f7-589e-4f6c-8c82-88774cadeebd"
     },
     {
       "rank": 9,
-      "title": "Gemini 4 缓存写入明年起涨价至 1.25 倍",
-      "list_title": "Gemini 4 缓存写入明年起涨价至 1.25 倍",
-      "heat": null,
-      "heat_change": "↑ 270 %",
-      "sources": [],
-      "summary": "谷歌 Gemini API 更新日志宣布，自 2027 年 1 月 12 日起，Gemini 4 全系模型（Neon、Carbon、Hydrogen、Argon 四档）的缓存写入按所在服务档位基础输入价的 1.25 倍计费；缓存读取价格不变，仍为基础输入价的 0.05 倍折扣。\n\n作为配套，提示缓存默认最小 TTL 为 5 分钟，这 5 分钟内的重复请求按读取缓存价格计费。用户也可选择关闭缓存写入，按基础输入价 1 倍计费，官方说明了提前退出的方式。\n\n据 IT之家报道，该政策主要影响 Gemini 4 及以后模型的 API 调用；Gemini 3 及更早模型保持原条款，Batch API 任务暂免写入费并继续使用免费隐式缓存，Google Antigravity 中的 Gemini 调用另有计费规则，不受影响。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/e04900a9-4ec0-4aa5-9f4e-75940812a6fe"
-    },
-    {
-      "rank": 10,
-      "title": "阿里云百炼调整DeepSeek模型闲时计费时段",
-      "list_title": "阿里云百炼调整DeepSeek模型闲时计费时段",
+      "title": "ChatGPT 合并 Chat 与 Work，升级推理与浏览器",
+      "list_title": "ChatGPT 合并 Chat 与 Work，升级推理与浏览器",
       "heat": null,
       "heat_change": "",
       "sources": [],
-      "summary": "阿里云公告称，百炼平台将于北京时间 2026 年 12 月 18 日 00:00:00 起调整 DeepSeek 系列模型的闲忙时计费时段，扩大闲时优惠覆盖范围以对齐原厂策略。",
+      "summary": "OpenAI 将 ChatGPT 的 Chat 与 Work 合并为统一体验，取消独立的 Chat 和 Work 标签页，用户可在同一对话中从快速提问直接转到建站、制作幻灯片或完成网页任务。Instant 模式会对复杂任务自动启用更高推理，用户可用滑块调整思考深度；在更高推理下，任意模型都可使用内置浏览器，并在云端创建或编辑文件。\n\n官方称更新先向 Pro 用户推出，本周稍后覆盖 Plus 和 Business 用户，支持移动端、网页和桌面端；The Decoder 和 IT之家则称更新正面向全球 Plus、Pro、Business 套餐推出，Enterprise 客户预计未来几周跟进。The Decoder 称可在“设置→通用”中关闭“Automatic Higher Intelligence”以阻止自动切换，Instant 模式下的纯文本对话仍不限量；IT之家称 Plus、Pro、Business 套餐中 ChatGPT 与 Codex 共享额度，Codex 在桌面应用中仍为独立运行环境。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/c60d0a39-d4c5-4cd6-b6b2-f26e3d3afc07"
+      "story_url": "https://aihot.virxact.com/story/c5e39973-f7b5-4f1a-a77e-eec3f700ef34"
+    },
+    {
+      "rank": 10,
+      "title": "美国约80个政府机构遭利用IIS漏洞的AI黑客攻击",
+      "list_title": "美国约80个政府机构遭利用IIS漏洞的AI黑客攻击",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "路透社报道称，黑客利用微软 IIS 软件近期曝光的漏洞并借助 AI 工具，攻击了 NASA、能源部、专利商标局等约 80 个美国联邦、州和地方机构。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/e1d88347-af98-4fed-b767-57040332c38e"
     }
   ]
 }
