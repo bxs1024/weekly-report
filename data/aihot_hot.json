@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T18:25:01+08:00",
-  "fetched_date": "2026-12-16",
+  "generated_at": "2026-12-17T04:48:40+08:00",
+  "fetched_date": "2026-12-17",
   "source": {
     "name": "AIHOT 热点榜",
     "url": "https://aihot.virxact.com/hot",
@@ -12,29 +12,29 @@
       "title": "OpenAI 推出 Skydive：语音操控 Mac 电脑",
       "list_title": "OpenAI 推出 Skydive：语音操控 Mac 电脑",
       "heat": null,
-      "heat_change": "↓ 14 %",
+      "heat_change": "↓ 26 %",
       "sources": [],
-      "summary": "OpenAI 在 macOS 版 ChatGPT 桌面应用中推出 Skydive，用户授权后可通过语音或文字让 ChatGPT 实时点击、输入和导航电脑。该功能面向欧洲经济区、英国和瑞士以外的 Pro 用户，以及全球 Business Premium 用户开放；OpenAI 称正努力将其带给上述地区的 Pro 用户和 Windows 用户。\n\nOpenAI 称 Skydive 速度比现有 computer use 快 10 倍以上，The Verge 报道其基于 GPT-6.1 Terra 模型、速度是此前能力的 17 倍，在 OSWorld 2.1 上完成任务约需两分钟，旧方案为 11 分钟。用户可查看其操作并随时引导或停止。\n\n使用量方面，所有可用用户默认使用 Default 模型速度，ChatGPT Pro 500 用户还可使用更快的 Fastest 模式，但成本更高。TechCrunch 报道称，$100/月套餐每周约可用 5 小时，$500/月套餐每周约可用 25 小时；另有报道称空闲监听也计入用量，Plus 用户预计本月晚些时候获得访…",
+      "summary": "OpenAI 推出 Skydive，一个内置于 macOS ChatGPT 桌面应用的电脑操作界面，用户通过语音或文字指挥它实时点击、输入和导航，速度比现有 ChatGPT computer use 快 10 倍以上。",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/628686ae-fc7b-4791-ae43-4432834cb19e"
     },
     {
       "rank": 2,
-      "title": "DeepSeek 发布 V4.1-Flash-1214，强化电脑操作与并行工具调用",
-      "list_title": "DeepSeek 发布 V4.1-Flash-1214，强化电脑操作与并行工具调用",
+      "title": "Google DeepMind 发布网络安全模型 Gemini Titanium",
+      "list_title": "Google DeepMind 发布网络安全模型 Gemini Titanium",
       "heat": null,
-      "heat_change": "↓ 13 %",
+      "heat_change": "",
       "sources": [],
-      "summary": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 已同步切换至该版本，API 调用方式与价格不变，仍以 deepseek-flash 访问。新版本强化 Computer Use 与并行工具调用：借助 Agent 框架，用户授予权限并给出指令后，模型可在后台操作电脑、读取屏幕信息完成任务；其 CUA 能力可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用。\n\n第三方评测显示能力提升但排名不一。Artificial Analysis 测得智能指数 41 分（10 月版本 32 分），为开源权重模型第二，仅次于 Kimi K3.1 Pro；编码智能体指数升至 49 分，与 Kimi K3.1 Pro 并列开源权重第一，Terminal-Bench 4.1 从 28% 升至 54%。Arena 称其在 Agent Arena Index 以 1152 分、每任务中位成本 0.15 美元登上帕累托前沿，是前沿上唯一开放权重模型，但在另一项排名中落…",
+      "summary": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium，与 Wiz 合作训练，聚焦自主渗透测试。在双方共建的 42 个模拟环境基准上，Titanium 平均解决 76.19% 的任务（pass@1），高于 Gemini 4 Neon 的 46.03% 和 Gemini 4 Carbon 的 11.90%；Google 称其在 CWE-Bench v2、WebExploitBench v1.2 等外部基准上达到 SOTA，在 Chrome 测试中发现的已验证漏洞数量是同级竞争模型的 5 倍，含 140 个此前未知漏洞。\n\nTitanium 通过 Fairwind 计划下新增的 Fairwind Beacon 层级向获批伙伴开放，该层级要求额外审查和最强安全控制，仅限获批的关键基础设施运营商、盟国政府及授权红队与安全研究机构；API 现已开放，定价为每百万输入 token 6 美元、输出 30 美元。CodeMender 渠道将在未来几周向获批的 Fairwind Beacon 伙伴开放；Wiz Red Agent 的新…",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/1a63dfee-0634-4ca0-93c1-8a9749200751"
+      "story_url": "https://aihot.virxact.com/story/486967a2-da73-426c-9e54-2cb0709245e3"
     },
     {
       "rank": 3,
       "title": "Google DeepMind 发布音乐模型 Lyria 4",
       "list_title": "Google DeepMind 发布音乐模型 Lyria 4",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↓ 11 %",
       "sources": [],
       "summary": "Google DeepMind 发布音乐生成模型 Lyria 4，称其为“音乐版 Nano Banana”，定位为录音室协作者：生成前先制定带时间戳的歌曲结构规划，可创作最长 5 分钟、48kHz 的曲目，支持上传音频参考、单独替换段落或乐器、切换曲风，以及保留旋律的跨语言歌词翻译。\n\n模型已在 Google Flow Music 开放完整创作与编辑控制，并通过 Gemini API 和 AI Studio 的 Music Playground 提供生成与编辑能力；Gemini 应用面向符合条件的 Google AI Ultra 订阅者以早期预览形式推出，编辑功能稍后上线；YouTube Shorts 的 Dream Track 已可用，Studio 即将推出。API 目前支持上传乐器音轨，不支持上传带人声的音频。\n\nGoogle 称每首生成或编辑的曲目都带有不可感知的 SynthID 音频水印，可通过 Gemini 应用或 SynthID 检测门户验证。",
       "original_links": [],
@@ -42,28 +42,39 @@
     },
     {
       "rank": 4,
-      "title": "Google 改版 Gemini 智能体并新增 Agent 标签页",
-      "list_title": "Google 改版 Gemini 智能体并新增 Agent 标签页",
+      "title": "DeepSeek 发布 V4.1-Flash-1214，强化电脑操作与并行工具调用",
+      "list_title": "DeepSeek 发布 V4.1-Flash-1214，强化电脑操作与并行工具调用",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↓ 30 %",
       "sources": [],
-      "summary": "Google 对 Gemini 进行改版，使其外观和交互更接近 Meta Muse 等 AI 智能体，并在 Gemini 应用中新增 Agent 标签页。新版智能体可在一条连续对话中处理邮件提醒、购物、代打电话等任务，后台网页任务运行在 Google 所称的硬件隔离虚拟机中；用户可授权接入 Personal Intelligence，读取和发送邮件、访问 Drive 文件并管理日历，Android 用户还可连接 Google Messages（beta）。\n\n该智能体免费面向美国、加拿大、澳大利亚和韩国符合条件的用户推出，覆盖 Android、iOS、网页、macOS 和 Windows，Google Pay 结账仅限美国；Google 称明年将扩展到更多国家。升级版 Gemini Live 也在全球 Android 和 iOS 可用地区推出，可在用户挂断后继续执行任务。\n\n上线初期发布被控制在不到 50% 的灰度范围。Google Labs 的 Josh Woodward 次日表示，团队连夜修复两个 bug 后已开始全速放量。",
+      "summary": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 已同步切换至该版本，API 调用方式与价格不变，仍以 deepseek-flash 访问。新版本强化 Computer Use 与并行工具调用：借助 Agent 框架，用户授予权限并给出指令后，模型可在后台操作电脑、读取屏幕信息完成任务；其 CUA 能力可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用。\n\n第三方评测显示能力提升但排名不一。Artificial Analysis 测得智能指数 41 分（10 月版本 32 分），为开源权重模型第二，仅次于 Kimi K3.1 Pro；编码智能体指数升至 49 分，与 Kimi K3.1 Pro 并列开源权重第一，Terminal-Bench 4.1 从 28% 升至 54%。Arena 称其在 Agent Arena Index 以 1152 分、每任务中位成本 0.15 美元登上帕累托前沿，是前沿上唯一开放权重模型，但在另一项排名中落…",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/18301055-14a2-476f-909a-ef87c404f6f7"
+      "story_url": "https://aihot.virxact.com/story/1a63dfee-0634-4ca0-93c1-8a9749200751"
     },
     {
       "rank": 5,
+      "title": "Google 支付 10 亿美元 FTC 和解金，允许学校关闭搜索 AI 功能",
+      "list_title": "Google 支付 10 亿美元 FTC 和解金，允许学校关闭搜索 AI 功能",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "Google 在与 FTC 的和解中撤销了要求学校产品启用 AI Overviews 等功能的政策，并将支付 10 亿美元了结违反 COPPA、未经家长同意向未成年人推出 AI 的指控，这是迄今最大的 COPPA 和解。学校管理员和家长很快可选择不含 AI Overviews、AI Mode 和 Lens 的 Search 版本，但 Guided Learning 等功能仍会提供且可关闭。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/c6cbf7bc-bb80-4040-8472-6d8ca3f22d18"
+    },
+    {
+      "rank": 6,
       "title": "Google 发布 Gemini Decision 2 决策模型",
       "list_title": "Google 发布 Gemini Decision 2 决策模型",
       "heat": null,
       "heat_change": "",
       "sources": [],
-      "summary": "Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 以 79 分并列第一，较上代提升 13 分，端到端 API 延迟降至 120-170 ms。",
+      "summary": "Google DeepMind 发布 Gemini Decision 2 决策模型。它不逐字生成文本，而是针对共享输入一次性评估数百个判断题、选择题或打分题，返回布尔概率、选项和分数，用于分类、路由、聚类、排序和按评分标准打分。模型原生支持文本、图像、音频、视频和 PDF，上下文窗口为 262,144 token，单次请求最多可对共享输入提出 1,000 个问题。\n\nArtificial Analysis 评测显示，该模型在 Decision Index v2.1 上得 79 分，与 GLiDE v1.3 并列第一，较 Gemini Decision 1 提升 13 分；Google 称其端到端 API 延迟为 120–170 ms。模型已通过 Google AI Studio 的 Gemini Decisions API 和 Gemini API 提供，并在 Gemini for business（原 Vertex）中公开预览；Vercel AI Gateway 也已上线该模型。\n\n定价为每百万输入 token 0.10 美元、输出 token…",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/b00c5570-c66e-4df6-9f60-824224b6e9ca"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "Anthropic发布智能体团队规模化研究报告",
       "list_title": "Anthropic发布智能体团队规模化研究报告",
       "heat": null,
@@ -74,48 +85,37 @@
       "story_url": "https://aihot.virxact.com/story/38d08c0a-e90d-4d69-b8d4-fdf88dd5a8f6"
     },
     {
-      "rank": 7,
-      "title": "Claude 推出手机主屏小组件 beta 版",
-      "list_title": "Claude 推出手机主屏小组件 beta 版",
+      "rank": 8,
+      "title": "Adobe 为 Photoshop、Lightroom 推出关闭生成式 AI 设置",
+      "list_title": "Adobe 为 Photoshop、Lightroom 推出关闭生成式 AI 设置",
       "heat": null,
-      "heat_change": "↓ 16 %",
+      "heat_change": "↑ 293 %",
       "sources": [],
-      "summary": "Anthropic 为 Claude 应用推出主屏幕小组件 beta 版，面向 Pro、Max 和 Ultra 套餐用户开放。用户用自然语言描述想查看的内容，Claude 即可生成会议笔记、发布倒计时、记分牌等组件，并可连接一个已授权应用或网站拉取数据、按需调用 Claude 提炼信息。\n\n该功能要求 iOS 26.4 或更高版本，或 Android 12 或更高版本；Android 端还支持滚动浏览和在组件内输入内容。Anthropic 称，组件目前无法分享，多数健康与金融类连接器不受支持，且 beta 阶段 Claude 可能无法一次生成正确。\n\n据 The Decoder 和 IT之家报道，组件通常每 15 至 60 分钟刷新一次，每个组件在每台设备上每天可向 Claude 发起 30 次请求；连续七天未打开 Claude 应用，自动更新会暂停。创建组件以及组件向 Claude 发起的请求都会计入套餐用量，即使应用已关闭。",
+      "summary": "Adobe 在 Photoshop、Lightroom 等 Creative Cloud 应用中推出新设置，用户可在设置菜单取消勾选“Enable generative AI features”，关闭全部生成式 AI 功能。用户需更新至 Photoshop 28.1、Lightroom Classic 16.1 和 Lightroom 10.1。\n\n关闭后，生成式填充、生成式移除、生成式扩展等功能将被禁用，相关选项变灰；但主体选择、蒙版等不依赖生成式 AI 的 AI 功能仍可使用。\n\nAdobe 称，该设置将于明年 1 月扩展至 Illustrator 和 InDesign，并计划于明年春季登陆 Premiere 和 After Effects。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/30fbdb7f-15f2-4392-a176-90e8189b69a0"
+      "story_url": "https://aihot.virxact.com/story/8ea486b1-02f5-4bbd-bf39-cde7fe4e37b2"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "火山引擎发布Seedance 2.6视频生成模型",
       "list_title": "火山引擎发布Seedance 2.6视频生成模型",
       "heat": null,
-      "heat_change": "↑ 247 %",
+      "heat_change": "↓ 16 %",
       "sources": [],
       "summary": "字节跳动火山引擎在 2026 火山引擎原动力大会上正式推出 Seedance 2.6 视频生成模型，此前预告的“Seedance 全新版本”即为此版本。火山引擎称其为能力覆盖最全面、表现最均衡的新一代 SOTA 视频生成模型，在多模态任务、基础稳定性、专业视频质量与创意发挥四方面升级，强化参考、编辑、延长任务能力，改善运动稳定性与内容一致性。\n\n据火山引擎公众号，Seedance 2.6 相比 2.5 在高动态表现、画面美感和指令遵循三方面提升。模型提供旗舰版（支持 720P、1080P 及原生 4K）和 Flash 版（支持 720P、1080P），API 将于近期上线。火山引擎同时透露 Seedance 3.0 即将上线。",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/5124035f-1ac1-42aa-9ed5-8f1ba441b4c3"
     },
     {
-      "rank": 9,
-      "title": "OpenAI 提交 Jalapeño 芯片 AgentX 基准成绩",
-      "list_title": "OpenAI 提交 Jalapeño 芯片 AgentX 基准成绩",
-      "heat": null,
-      "heat_change": "↑ 11 %",
-      "sources": [],
-      "summary": "OpenAI 已提交首款自研 AI 推理芯片 Jalapeño 的 AgentX 基准测试成绩，每瓦性能是英伟达 Vera Rubin NVL72 的 17 倍。测试在 Meta 开源模型 Muse Spark Open 816B 上进行，P90 延迟约 4.4 秒时，Jalapeño 每兆瓦约 2,210 万 tok/s，Vera Rubin NVL72 约 129 万 tok/s。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/aec83d31-3a5f-4d84-8bac-88186d0227bc"
-    },
-    {
       "rank": 10,
-      "title": "GPT-6.3 Astra 复原碎纸文档",
-      "list_title": "GPT-6.3 Astra 复原碎纸文档",
+      "title": "四州起诉九家AI公司，请求冻结高风险模型发布",
+      "list_title": "四州起诉九家AI公司，请求冻结高风险模型发布",
       "heat": null,
-      "heat_change": "↑ 11 %",
+      "heat_change": "↑ 31 %",
       "sources": [],
-      "summary": "哇，GPT-6.3 Astra 只用一次扫描就整理并复原了 4 份被粉碎的文件。\n接下来请试试莎草纸残片吧，博物馆的抽屉里塞满了这种东西。",
+      "summary": "新墨西哥、罗德岛、肯塔基和新罕布什尔四州总检察长向罗德岛联邦地区法院起诉 OpenAI、Anthropic、Google、Meta、SpaceX、DeepSeek、月之暗面、阿里巴巴和 Z.ai 九家开发商，指控其明知风险仍开发防护不足的 AI 产品。\n\n诉讼不寻求损害赔偿，而是请求法院发布禁令冻结高风险模型发布，并将前沿 AI 开发称为“异常危险活动”——这一原则通常适用于炸药。若获准，第三方将审查公司内部流程，模型不得在缺乏人工参与的情况下通过“递归自我改进”扩展自身能力。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/effc7936-7f46-4d10-8ec7-69d3e547034b"
+      "story_url": "https://aihot.virxact.com/story/9c31d0fd-3905-4bf7-817a-b6d002d84307"
     }
   ]
 }
