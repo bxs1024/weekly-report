@@ -1,11 +1,82 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T03:59:02.070910+08:00",
+  "generated_at": "2026-12-16T16:27:51.768153+08:00",
   "entities": {
     "grab": {
       "entity": "Grab",
-      "observed_at": "2026-12-16T03:59:02.070910+08:00",
+      "observed_at": "2026-12-16T16:27:51.768153+08:00",
       "jobs": [
+        {
+          "id": "744000167375000",
+          "title": "Senior Software Engineer, Backend",
+          "url": "https://www.grab.careers/en/jobs/744000167375000/senior-software-engineer-backend/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
+        {
+          "id": "744000167372650",
+          "title": "Senior Software Reliability Engineer (Business Ecosystem)",
+          "url": "https://www.grab.careers/en/jobs/744000167372650/senior-software-reliability-engineer-business-ecosystem/",
+          "function_tags": [
+            "engineering",
+            "partnerships"
+          ]
+        },
+        {
+          "id": "744000167367009",
+          "title": "Associate, Strategy & Special Project - GrabFood (Food Locker and Local Partnership)",
+          "url": "https://www.grab.careers/en/jobs/744000167367009/associate-strategy-special-project-grabfood-food-locker-and-local-partnership/",
+          "function_tags": [
+            "partnerships"
+          ]
+        },
+        {
+          "id": "744000167365872",
+          "title": "Lead Software Engineer, Backend",
+          "url": "https://www.grab.careers/en/jobs/744000167365872/lead-software-engineer-backend/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
+        {
+          "id": "744000167364599",
+          "title": "Senior Software Engineer, Android (Consumer Experience)",
+          "url": "https://www.grab.careers/en/jobs/744000167364599/senior-software-engineer-android-consumer-experience/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
+        {
+          "id": "744000167364139",
+          "title": "Senior Infrastructure Engineer, Data Compute Platform",
+          "url": "https://www.grab.careers/en/jobs/744000167364139/senior-infrastructure-engineer-data-compute-platform/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
+        {
+          "id": "744000167359159",
+          "title": "Executive Search Partner",
+          "url": "https://www.grab.careers/en/jobs/744000167359159/executive-search-partner/",
+          "function_tags": [
+            "partnerships"
+          ]
+        },
+        {
+          "id": "744000167354499",
+          "title": "Lead, Biz Ops and Project - Expansion",
+          "url": "https://www.grab.careers/en/jobs/744000167354499/lead-biz-ops-and-project-expansion/",
+          "function_tags": [
+            "operations"
+          ]
+        },
+        {
+          "id": "744000167354119",
+          "title": "Intern, Talent Acquisition",
+          "url": "https://www.grab.careers/en/jobs/744000167354119/intern-talent-acquisition/",
+          "function_tags": []
+        },
         {
           "id": "744000167202309",
           "title": "Data Scientist (Supply Planning)",
@@ -81,74 +152,12 @@
           "function_tags": [
             "payments"
           ]
-        },
-        {
-          "id": "744000167073584",
-          "title": "Data Scientist (Analytics), Financial Services - Lending",
-          "url": "https://www.grab.careers/en/jobs/744000167073584/data-scientist-analytics-financial-services-lending/",
-          "function_tags": [
-            "payments"
-          ]
-        },
-        {
-          "id": "744000167077429",
-          "title": "Associate Data Analyst",
-          "url": "https://www.grab.careers/en/jobs/744000167077429/associate-data-analyst/",
-          "function_tags": []
-        },
-        {
-          "id": "744000166907799",
-          "title": "Senior Software Engineer, Backend",
-          "url": "https://www.grab.careers/en/jobs/744000166907799/senior-software-engineer-backend/",
-          "function_tags": [
-            "engineering"
-          ]
-        },
-        {
-          "id": "744000166890411",
-          "title": "Senior Software Engineer in Test",
-          "url": "https://www.grab.careers/en/jobs/744000166890411/senior-software-engineer-in-test/",
-          "function_tags": [
-            "engineering"
-          ]
-        },
-        {
-          "id": "744000166887841",
-          "title": "Software Engineer in Test",
-          "url": "https://www.grab.careers/en/jobs/744000166887841/software-engineer-in-test/",
-          "function_tags": [
-            "engineering"
-          ]
-        },
-        {
-          "id": "744000166885620",
-          "title": "Director, Deliveries Marketplace",
-          "url": "https://www.grab.careers/en/jobs/744000166885620/director-deliveries-marketplace/",
-          "function_tags": []
-        },
-        {
-          "id": "744000166886059",
-          "title": "Assistant Manager Country Sourcing SG/MY",
-          "url": "https://www.grab.careers/en/jobs/744000166886059/assistant-manager-country-sourcing-sgmy/",
-          "function_tags": []
-        },
-        {
-          "id": "744000166883225",
-          "title": "Specialist, GIP Demand Planning",
-          "url": "https://www.grab.careers/en/jobs/744000166883225/specialist-gip-demand-planning/",
-          "function_tags": []
-        },
-        {
-          "id": "744000166883041",
-          "title": "Assistant Marketing Manager - Mobility Expansion, Vietnam",
-          "url": "https://www.grab.careers/en/jobs/744000166883041/assistant-marketing-manager-mobility-expansion-vietnam/",
-          "function_tags": []
         }
       ]
     },
     "stripe": {
       "entity": "Stripe",
-      "observed_at": "2026-12-16T03:59:02.070910+08:00",
+      "observed_at": "2026-12-16T16:27:51.768153+08:00",
       "jobs": [
         {
           "id": "8144196",
@@ -217,7 +226,7 @@
     },
     "shopify": {
       "entity": "Shopify",
-      "observed_at": "2026-12-16T03:59:02.070910+08:00",
+      "observed_at": "2026-12-16T16:27:51.768153+08:00",
       "jobs": [
         {
           "id": "62d779d3-51c8-4b0a-ab2e-1a440276bb37",

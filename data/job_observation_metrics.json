@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-16T03:59:02.070910+08:00",
+  "observed_at": "2026-12-16T16:27:51.768153+08:00",
   "source_count": 3,
   "raw_count": 53,
   "source_stats": {
@@ -8,31 +8,33 @@
       "region": "亚太",
       "status": "ok",
       "fetch_status": "success",
-      "count": 0,
+      "count": 18,
       "inventory_count": 20,
-      "signal_count": 0,
-      "added_count": 0,
-      "removed_count": 0,
-      "clusters": {},
-      "removed_clusters": {}
+      "signal_count": 1,
+      "added_count": 9,
+      "removed_count": 9,
+      "clusters": {
+        "engineering": 5,
+        "partnerships": 3,
+        "operations": 1
+      },
+      "removed_clusters": {
+        "payments": 1,
+        "engineering": 3
+      }
     },
     "Stripe Jobs": {
       "method": "jobs_snapshot",
       "region": "全球",
       "status": "ok",
       "fetch_status": "success",
-      "count": 2,
+      "count": 0,
       "inventory_count": 8,
       "signal_count": 0,
-      "added_count": 1,
-      "removed_count": 1,
-      "clusters": {
-        "sales": 1
-      },
-      "removed_clusters": {
-        "sales": 1,
-        "operations": 1
-      }
+      "added_count": 0,
+      "removed_count": 0,
+      "clusters": {},
+      "removed_clusters": {}
     },
     "Shopify Jobs": {
       "method": "jobs_snapshot",
@@ -48,6 +50,147 @@
       "removed_clusters": {}
     }
   },
-  "candidate_signals": [],
+  "candidate_signals": [
+    {
+      "candidate_id": "jobs-2a07f913f5fc8c6d",
+      "entity_id": "grab",
+      "entity": "Grab",
+      "region": "亚太",
+      "sector": "mobility_payment",
+      "source_type": "jobs_snapshot",
+      "signal_type": "function_buildout",
+      "cluster": "engineering",
+      "window": "2026-W51",
+      "window_start": "2026-12-16",
+      "window_end": "2026-12-16",
+      "detected_at": "2026-12-16T16:27:51.768153+08:00",
+      "baseline_count": 20,
+      "current_count": 20,
+      "added_count": 9,
+      "removed_count": 9,
+      "clusters": {
+        "engineering": 5,
+        "partnerships": 3,
+        "operations": 1
+      },
+      "removed_clusters": {
+        "payments": 1,
+        "engineering": 3
+      },
+      "evidence_refs": [
+        {
+          "job_id": "744000167375000",
+          "title": "Senior Software Engineer, Backend",
+          "url": "https://www.grab.careers/en/jobs/744000167375000/senior-software-engineer-backend/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167372650",
+          "title": "Senior Software Reliability Engineer (Business Ecosystem)",
+          "url": "https://www.grab.careers/en/jobs/744000167372650/senior-software-reliability-engineer-business-ecosystem/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167367009",
+          "title": "Associate, Strategy & Special Project - GrabFood (Food Locker and Local Partnership)",
+          "url": "https://www.grab.careers/en/jobs/744000167367009/associate-strategy-special-project-grabfood-food-locker-and-local-partnership/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167365872",
+          "title": "Lead Software Engineer, Backend",
+          "url": "https://www.grab.careers/en/jobs/744000167365872/lead-software-engineer-backend/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167364599",
+          "title": "Senior Software Engineer, Android (Consumer Experience)",
+          "url": "https://www.grab.careers/en/jobs/744000167364599/senior-software-engineer-android-consumer-experience/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167364139",
+          "title": "Senior Infrastructure Engineer, Data Compute Platform",
+          "url": "https://www.grab.careers/en/jobs/744000167364139/senior-infrastructure-engineer-data-compute-platform/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167359159",
+          "title": "Executive Search Partner",
+          "url": "https://www.grab.careers/en/jobs/744000167359159/executive-search-partner/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167354499",
+          "title": "Lead, Biz Ops and Project - Expansion",
+          "url": "https://www.grab.careers/en/jobs/744000167354499/lead-biz-ops-and-project-expansion/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167354119",
+          "title": "Intern, Talent Acquisition",
+          "url": "https://www.grab.careers/en/jobs/744000167354119/intern-talent-acquisition/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167073584",
+          "title": "Data Scientist (Analytics), Financial Services - Lending",
+          "url": "https://www.grab.careers/en/jobs/744000167073584/data-scientist-analytics-financial-services-lending/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000167077429",
+          "title": "Associate Data Analyst",
+          "url": "https://www.grab.careers/en/jobs/744000167077429/associate-data-analyst/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000166907799",
+          "title": "Senior Software Engineer, Backend",
+          "url": "https://www.grab.careers/en/jobs/744000166907799/senior-software-engineer-backend/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000166890411",
+          "title": "Senior Software Engineer in Test",
+          "url": "https://www.grab.careers/en/jobs/744000166890411/senior-software-engineer-in-test/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000166887841",
+          "title": "Software Engineer in Test",
+          "url": "https://www.grab.careers/en/jobs/744000166887841/software-engineer-in-test/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000166885620",
+          "title": "Director, Deliveries Marketplace",
+          "url": "https://www.grab.careers/en/jobs/744000166885620/director-deliveries-marketplace/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000166886059",
+          "title": "Assistant Manager Country Sourcing SG/MY",
+          "url": "https://www.grab.careers/en/jobs/744000166886059/assistant-manager-country-sourcing-sgmy/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000166883225",
+          "title": "Specialist, GIP Demand Planning",
+          "url": "https://www.grab.careers/en/jobs/744000166883225/specialist-gip-demand-planning/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000166883041",
+          "title": "Assistant Marketing Manager - Mobility Expansion, Vietnam",
+          "url": "https://www.grab.careers/en/jobs/744000166883041/assistant-marketing-manager-mobility-expansion-vietnam/",
+          "change": "removed"
+        }
+      ],
+      "status": "qualified",
+      "rejection_reason": "",
+      "promoted_event_id": ""
+    }
+  ],
   "promoted_count": 0
 }
