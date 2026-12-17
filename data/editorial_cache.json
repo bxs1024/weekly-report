@@ -1335,108 +1335,108 @@
       "generated_at": "2026-12-13 22:11"
     },
     "weekly:2026-W51": {
-      "input_hash": "8f885b394bd64448ba1414a9ac80f62f46fc22ec5af9bf9e6415d5352ade6463",
+      "input_hash": "c6bdc0f76759ffe16288c6e371d8ec63394d7878977e1070ad0c2f1ed428879a",
       "editorial": {
-        "editorial_title": "AI入口战火烧向支付与搜索",
-        "mainline": "韩国Naver与Kakao在AI搜索入口正面交锋，Nubank把AI智能体直接嵌入Pix支付流程，AI正从对话层下沉为交易与支付的基础设施。谁掌握入口与结算环节，谁就掌握下一轮出海合作的分发权。",
+        "editorial_title": "AI入口战与支付基建重构",
+        "mainline": "韩国搜索入口的AI化竞争与拉美支付流程的智能体嵌入同步推进，前者重塑流量分发权，后者重写交易自动化路径。两线交汇指向同一判断：AI正从工具层下沉为交易与入口的底层协议，出海BD需重新评估本地伙伴的接口价值。",
         "themes": {
-          "ai_infra": "Naver Bird把搜索、预订与支付整合进单一入口，Kakao随即更新KakaoTalk应战，韩国AI助手竞争从功能比拼转向交易闭环。与此同时，字节Seedance 2.6压低AI视频价格，英国CMA出手阻止Meta封锁竞品AI，入口与分发权的监管博弈同步升温。",
-          "expansion": "腾讯云在中东扩展企业AI组合与区域合作，三星扩大与Adyen合作并在德国接入Wero，支付与云服务正沿区域合规通道落地。Naver联手Theori推进AI安全技术，Kakao Games以年终大更新拉动游戏内商业化，合作重心从流量转向本地化能力。",
-          "payments": "Nubank推出支持Pix支付的AI智能体，拉美数字银行开始把自动化嵌入核心结算环节。Kuda在阿布贾开设线下分行，Banca.me获1400万美元债务股权融资，PayTabs Egypt与Klivvr合作推灵活支付，线上智能体与线下网点、灵活支付并行扩张。",
-          "developer": "BT获准收购TalkTalk，英国宽带与固网市场集中度上升，供应商合同面临重新分配。Etisalat斥8500万美元入股伊拉克电信商，GoTo创始人重组叠加芯片规则收紧，Futura Digital推出游戏侵权法律平台，电信与平台生态的合规门槛同步抬高。",
-          "compliance": "法国降低游戏税收抵免门槛并加码live ops支持，中小工作室与运营外包需求被直接激活。Aurascape获5500万美元融资扩展企业AI安全平台，Nacha推出新措施打击ACH欺诈，欧洲与盟友先行制定AI规则而美中缺席，合规正成为出海的前置成本。",
-          "commerce": "Shopify再次购买功能支持订阅与定制，商户侧工具向复购与忠诚度运营倾斜。Flipkart考虑关闭Shopsy以聚焦盈利，手袋品牌押注忠诚度运营推5倍增长计划，New York or Nowhere入驻洛克菲勒中心，线上工具与线下地标渠道同时向留存要增长。"
+          "ai_infra": "Naver将搜索、预订与支付打包进Bird，Kakao随即更新KakaoTalk防守入口。字节Seedance 2.6压低AI视频价格，Cloudflare迁移指南则提示GraphQL弃用风险。入口与成本两端同时收紧，韩国AI助手竞争进入功能捆绑阶段。",
+          "expansion": "腾讯云在中东扩展企业AI组合并落地区域合作，Naver与Theori合作推进AI安全技术，Databricks推出Unity Ontology企业AI上下文层。Kakao Games年终大更新则显示游戏内商业化仍是韩国厂商的现金流支点。",
+          "payments": "Nubank推出支持Pix支付的AI智能体，把自动化从客服推进到交易执行。Ribbit Capital拟募资15亿美元设三只新基金，Kuda在阿布贾开线下分行，Banca.me获1400万美元融资。拉美与非洲的数字银行正同时补AI能力与物理网点。",
+          "developer": "BT获准收购TalkTalk，VMO2公开抨击审批过快，英国固网市场集中度将上升，供应商合同面临重新分配。Inwit股东筹划18亿欧元收购，Futura Digital推出游戏侵权法律平台，欧洲电信与内容资产同步进入整合期。",
+          "compliance": "法国下调游戏税收抵免门槛并加码live ops支持，中小工作室与运营外包商直接受益。Aurascape获5500万美元扩展企业AI安全平台，Nacha推新措施打击ACH欺诈，欧洲与盟友先行制定AI规则而美中缺席，合规成本正沿产业链重新分配。",
+          "commerce": "微信支付合作阿布扎比并在沙特设立港口物流公司，海湾支付与供应链基建同步推进。Shopify再次购买功能支持订阅与定制，欧盟接受速卖通整改计划但此前罚款5.5亿欧元，中东窗口与欧洲合规压力并行。"
         },
         "theme_titles": {
           "ai_infra": "韩国AI搜索入口战升级，Kakao与Naver正面交锋",
-          "expansion": "腾讯云中东扩AI组合，三星支付接入Wero",
+          "expansion": "腾讯云中东扩AI组合，Naver联手Theori补安全",
           "payments": "Nubank将AI智能体嵌入Pix支付流程",
-          "developer": "BT获准收购TalkTalk，英国固网格局重塑",
+          "developer": "BT收购TalkTalk获批，英国宽带格局重塑",
           "compliance": "法国降低游戏税收抵免门槛并加码live ops",
-          "commerce": "Shopify加码订阅定制，Flipkart考虑关停Shopsy"
+          "commerce": "微信支付落地阿布扎比，沙特设港口物流公司"
         }
       },
       "channel": "DeepSeek",
-      "generated_at": "2026-12-16 20:09"
+      "generated_at": "2026-12-17 08:02"
     },
     "monthly:2026-12": {
-      "input_hash": "59a966ba71a166f9c4bf2d2d0d209aa1d65d1a8de9ce6cfa6eae192af071f5bb",
+      "input_hash": "3c49473eae5af1bc29e557b6e724ae88b8d0a150847947e1072114c71f79afda",
       "editorial": {
-        "editorial_title": "亚太AI基建与合规双线升温，支付电商退潮",
-        "mainline": "上月支付与金融科技、开发者生态仍是亚太出海的主要叙事，本月这两条线的事实量分别回落至43和19，而AI与云基础设施升至173、合规与安全升至36。变化集中在亚太：Naver Bird整合搜索预订支付、Kakao跟进更新KakaoTalk、字节跳动发布Seedance 2.6，同时欧盟DMA调查与AI脱衣应用禁令落地。判断是出海资源正从支付扩张和开发者补贴，转向AI产品竞争与欧洲合规前置。",
+        "editorial_title": "AI基建持续加码，支付与平台生态同步降温",
+        "mainline": "上月支付与开发者生态仍是增量主线，本月两者分别较基线减少40.0和20.7个事实，降温明显；同期AI与云基础设施虽减少16.3个事实，仍以179个事实居首，且Kakao、Naver、字节跳动、Cloudflare、Databricks、腾讯云在亚太与中东持续推出产品与区域合作。判断：资源正从支付扩张和平台补贴转向AI基础设施与企业AI落地，但支付降温是否只是阶段性收缩，仍需下月数据确认。",
         "themes": {
           "ai_infra": {
-            "narrative": "亚太AI入口竞争从功能叠加转向正面替代：Naver Bird整合搜索、预订与支付，Kakao跟进更新KakaoTalk应对；字节跳动发布Seedance 2.6推高AI视频价格战。欧洲CMA同时出手阻止Meta封锁 rival AI，平台封锁与监管介入并行。",
+            "narrative": "Kakao更新KakaoTalk应对Naver Bird，Naver Bird整合搜索、预订与支付，字节跳动发布Seedance 2.6并推高AI视频价格竞争，Cloudflare发布GraphQL弃用名迁移指南。亚太AI产品竞争从入口功能转向整合与定价。",
             "drivers": [
-              "Naver Bird将搜索、预订、支付整合进单一入口",
-              "Kakao更新KakaoTalk以应对Naver Bird",
+              "Kakao跟进更新KakaoTalk应对Naver Bird",
+              "Naver Bird整合搜索预订支付功能",
               "字节跳动发布Seedance 2.6，AI视频价格战升温"
             ],
-            "uncertainty": "KakaoTalk更新能否止住用户迁移尚无数据；AI视频降价是否转化为份额未验证。",
-            "next_validation": "下月看Naver Bird与KakaoTalk的月活或使用时长变化，以及Seedance定价是否引发跟随降价。"
+            "uncertainty": "事实总量较基线减少16.3个，热度延续但增量收窄，价格战是否压缩利润尚不明确。",
+            "next_validation": "下月验证KakaoTalk与Naver Bird的整合功能是否落地，以及Seedance 2.6是否引发跟进降价。"
           },
           "expansion": {
-            "narrative": "亚太企业出海从单点合作转向区域组合：腾讯云扩展中东企业AI组合与区域合作，Naver与Theori合作推进AI安全技术，三星扩大Adyen合作并在德国接入Wero。扩张动作集中在AI能力与本地支付接入两端。",
+            "narrative": "腾讯云扩展中东企业AI组合与区域合作，Databricks推出Unity Ontology企业AI上下文层，Naver与Theori合作推进AI安全技术。区域扩张从渠道合作转向企业AI能力与安全配套。",
             "drivers": [
               "腾讯云扩展中东企业AI组合与区域合作",
-              "Naver与Theori合作推进AI安全技术",
-              "三星扩大Adyen合作并在德国接入Wero"
+              "Databricks推出Unity Ontology企业AI上下文层",
+              "Naver与Theori合作推进AI安全技术"
             ],
-            "uncertainty": "中东AI组合的客户落地与收入贡献未披露；Wero接入的德国覆盖范围有限。",
-            "next_validation": "下月看腾讯云中东是否公布具体客户或区域节点，三星Wero接入是否扩展至更多市场。"
+            "uncertainty": "事实数较基线减少4.7个，扩张节奏放缓，中东合作的实际收入贡献未披露。",
+            "next_validation": "下月验证腾讯云中东合作是否新增客户或区域节点，Databricks上下文层是否被企业采用。"
           },
           "payments": {
-            "narrative": "拉美支付本月事实量较基线减少31，增量集中在Nubank：推出AI智能体支持Pix支付，并预计2031年前ROE超40%启动回购。Jumia联手mylo在埃及推分期、Kuda在阿布贾开线下分行，扩张转向分期与线下。",
+            "narrative": "Nubank推出AI智能体支持Pix支付并预计2031年前ROE超40%并启动回购，Jumia联手mylo在埃及推分期付款。支付事实较基线减少40.0个，扩张重心转向存量变现与AI客服。",
             "drivers": [
               "Nubank推出AI智能体支持Pix支付",
               "Nubank预计2031年前ROE超40%并启动回购",
               "Jumia联手mylo在埃及推分期付款"
             ],
-            "uncertainty": "Nubank的ROE目标为远期指引，AI智能体对Pix交易量的实际拉动未披露。",
-            "next_validation": "下月看Nubank AI智能体的Pix使用数据，以及埃及分期与Kuda线下分行的扩张节奏。"
+            "uncertainty": "降温幅度大，但Nubank回购与ROE目标显示头部仍在加码，可能只是新进入者减少。",
+            "next_validation": "下月验证Nubank AI智能体Pix使用量，以及拉美是否出现新的支付牌照或融资事件。"
           },
           "compliance": {
-            "narrative": "欧洲合规从规则制定转向执法落地：欧盟竞争负责人承诺更多DMA与反垄断调查，AI脱衣应用禁令生效并设最高€35M罚款；法国降低游戏税收抵免门槛并加码live ops支持。亚太侧Extension AI加入Kakao、Toss漏洞赏金计划。",
+            "narrative": "欧盟竞争负责人承诺更多DMA与反垄断调查，欧盟AI脱衣应用禁令生效并设最高€35M罚款，Extension AI加入Kakao、Toss漏洞赏金计划。合规从立法转向执法与平台安全投入。",
             "drivers": [
               "欧盟竞争负责人承诺更多DMA与反垄断调查",
               "欧盟AI脱衣应用禁令生效，最高罚€35M",
-              "法国降低游戏税收抵免门槛并加码live ops支持"
+              "Extension AI加入Kakao、Toss漏洞赏金计划"
             ],
-            "uncertainty": "DMA调查对象与时间表未明确；法国税收抵免调整的实际受益范围待观察。",
-            "next_validation": "下月看欧盟是否对具体平台启动DMA正式调查，以及AI脱衣禁令首批执法案例。"
-          },
-          "commerce": {
-            "narrative": "全球电商与商户事实量较基线减少10.6，增量转向政策与高端零售：商户支持伊利诺伊州信用卡法案，Shopify发布产品更新，梅西百货旗下Bloomingdale's和Bluemercury销售领涨，New York or Nowhere入驻洛克菲勒中心。",
-            "drivers": [
-              "商户支持伊利诺伊州信用卡法案",
-              "Shopify发布产品更新",
-              "梅西百货高端业态Bloomingdale's和Bluemercury销售领涨"
-            ],
-            "uncertainty": "伊利诺伊信用卡法案的立法进度与商户支持的实际影响未定；Shopify更新内容未披露细节。",
-            "next_validation": "下月看伊利诺伊法案是否进入表决，以及Shopify更新是否带来商户工具或费率变化。"
+            "uncertainty": "事实数较基线增加6.7个，但调查承诺尚未转化为处罚决定，执法力度待观察。",
+            "next_validation": "下月验证欧盟是否对具体平台启动DMA正式调查，以及AI脱衣应用禁令首例处罚。"
           },
           "developer": {
-            "narrative": "亚太开发者与平台生态事实量较基线减少18.8，政策动作多于资金动作：新加坡整合创业扶持入口但无新增资金，BT获准收购TalkTalk，Futura Digital推出游戏侵权法律平台，GoTo创始人重组且芯片规则收紧。",
+            "narrative": "新加坡整合创业扶持入口但无新增资金，BT获准收购TalkTalk并遭VMO2抨击，Inwit股东筹划€1.8B收购。平台生态事实较基线减少20.7个，政策与并购替代了开发者补贴。",
             "drivers": [
               "新加坡整合创业扶持入口但无新增资金",
               "BT获准收购TalkTalk",
-              "GoTo创始人重组，芯片规则收紧"
+              "Inwit股东筹划€1.8B收购"
             ],
-            "uncertainty": "新加坡入口整合是否伴随后续资金未明；芯片规则收紧对亚太开发者的具体影响待评估。",
-            "next_validation": "下月看新加坡是否公布配套资金或申请数据，以及芯片规则收紧是否影响开发者工具链。"
+            "uncertainty": "降温明显，但并购与整合仍在推进，开发者生态收缩是否持续取决于资金是否重新投放。",
+            "next_validation": "下月验证新加坡扶持入口是否配套新增资金，以及BT-TalkTalk交易是否完成交割。"
+          },
+          "commerce": {
+            "narrative": "微信支付合作阿布扎比，沙特设港口物流公司，商户支持伊利诺伊州信用卡法案，Shopify发布产品更新。电商事实较基线减少13.7个，扩张转向中东物流与支付合规博弈。",
+            "drivers": [
+              "微信支付合作阿布扎比，沙特设港口物流公司",
+              "商户支持伊利诺伊州信用卡法案",
+              "Shopify发布产品更新"
+            ],
+            "uncertainty": "降温幅度中等，中东物流与支付合作尚处早期，信用卡法案走向未定。",
+            "next_validation": "下月验证微信支付阿布扎比合作是否上线，以及伊利诺伊州信用卡法案是否进入表决。"
           }
         },
         "theme_titles": {
-          "ai_infra": "Naver Bird与KakaoTalk互攻，字节AI视频压价",
-          "expansion": "腾讯云扩中东AI组合，三星在德国接入Wero",
-          "payments": "Nubank用AI智能体接Pix，拉美支付叙事收缩",
-          "compliance": "欧盟DMA调查加码，AI脱衣应用禁令生效",
-          "commerce": "伊利诺伊信用卡法案获商户支持，电商增量转高端业态",
-          "developer": "新加坡整合创业入口无新增资金，BT获准收购TalkTalk"
+          "ai_infra": "Kakao、Naver与字节跳动在亚太加码AI产品与视频定价",
+          "expansion": "腾讯云扩中东企业AI组合，Databricks推企业AI上下文层",
+          "payments": "Nubank推AI智能体支持Pix，拉美支付扩张明显降温",
+          "compliance": "欧盟承诺更多DMA调查，AI脱衣应用禁令生效",
+          "developer": "新加坡整合创业扶持入口，BT获准收购TalkTalk",
+          "commerce": "微信支付合作阿布扎比，商户反对伊利诺伊州信用卡法案"
         }
       },
       "channel": "DeepSeek",
-      "generated_at": "2026-12-16 20:10"
+      "generated_at": "2026-12-17 08:02"
     }
   }
 }
