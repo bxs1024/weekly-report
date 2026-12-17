@@ -1,23 +1,21 @@
 {
-  "observed_at": "2026-12-16T20:02:58.387836+08:00",
+  "observed_at": "2026-12-17T07:56:16.019366+08:00",
   "source_count": 3,
-  "raw_count": 53,
+  "raw_count": 52,
   "source_stats": {
     "Grab Jobs": {
       "method": "jobs_snapshot",
       "region": "亚太",
       "status": "ok",
       "fetch_status": "success",
-      "count": 4,
-      "inventory_count": 20,
-      "signal_count": 0,
+      "count": 5,
+      "inventory_count": 19,
+      "signal_count": 1,
       "added_count": 2,
-      "removed_count": 2,
-      "clusters": {
-        "sales": 1
-      },
+      "removed_count": 3,
+      "clusters": {},
       "removed_clusters": {
-        "payments": 1
+        "engineering": 1
       }
     },
     "Stripe Jobs": {
@@ -25,13 +23,17 @@
       "region": "全球",
       "status": "ok",
       "fetch_status": "success",
-      "count": 0,
+      "count": 2,
       "inventory_count": 8,
       "signal_count": 0,
-      "added_count": 0,
-      "removed_count": 0,
-      "clusters": {},
-      "removed_clusters": {}
+      "added_count": 1,
+      "removed_count": 1,
+      "clusters": {
+        "sales": 1
+      },
+      "removed_clusters": {
+        "sales": 1
+      }
     },
     "Shopify Jobs": {
       "method": "jobs_snapshot",
@@ -47,6 +49,64 @@
       "removed_clusters": {}
     }
   },
-  "candidate_signals": [],
+  "candidate_signals": [
+    {
+      "candidate_id": "jobs-68507b70e9a3a62f",
+      "entity_id": "grab",
+      "entity": "Grab",
+      "region": "亚太",
+      "sector": "mobility_payment",
+      "source_type": "jobs_snapshot",
+      "signal_type": "function_buildout",
+      "cluster": "mixed",
+      "window": "2026-W51",
+      "window_start": "2026-12-17",
+      "window_end": "2026-12-17",
+      "detected_at": "2026-12-17T07:56:16.019366+08:00",
+      "baseline_count": 20,
+      "current_count": 19,
+      "added_count": 2,
+      "removed_count": 3,
+      "clusters": {},
+      "removed_clusters": {
+        "engineering": 1
+      },
+      "evidence_refs": [
+        {
+          "job_id": "744000167436759",
+          "title": "Lead Product Strategist",
+          "url": "https://www.grab.careers/en/jobs/744000167436759/lead-product-strategist/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167435445",
+          "title": "Principal Product Strategist",
+          "url": "https://www.grab.careers/en/jobs/744000167435445/principal-product-strategist/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167081369",
+          "title": "Senior Product Designer, Business & Transaction Platform",
+          "url": "https://www.grab.careers/en/jobs/744000167081369/senior-product-designer-business-transaction-platform/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000167081109",
+          "title": "Manager, Paid Media - Philippines",
+          "url": "https://www.grab.careers/en/jobs/744000167081109/manager-paid-media-philippines/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000167078209",
+          "title": "Analyst, Finance Solutions Excellence",
+          "url": "https://www.grab.careers/en/jobs/744000167078209/analyst-finance-solutions-excellence/",
+          "change": "removed"
+        }
+      ],
+      "status": "accumulating",
+      "rejection_reason": "insufficient_cluster_strength",
+      "promoted_event_id": ""
+    }
+  ],
   "promoted_count": 0
 }
