@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-18T01:41:10+08:00",
+  "fetched_date": "2026-12-18",
+  "source": {
+    "name": "AIHOT 热点榜",
+    "url": "https://aihot.virxact.com/hot",
+    "note": "过去 48 小时最热的 AI 事件，按精选报道与讨论热度实时排序。本页为全球 AI 视野补充，点击跳转原始来源。"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "title": "Google DeepMind 发布网络安全模型 Gemini Titanium",
+      "list_title": "Google DeepMind 发布网络安全模型 Gemini Titanium",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium，与 Wiz 合作训练，聚焦自主渗透测试。在双方共建的 42 个模拟环境基准上，Titanium 平均解决 76.19% 的任务（pass@1），高于 Gemini 4 Neon 的 46.03% 和 Gemini 4 Carbon 的 11.90%；Google 称其在 CWE-Bench v2、WebExploitBench v1.2 等外部基准上达到 SOTA，在 Chrome 测试中发现的已验证漏洞数量是同级竞争模型的 5 倍，含 140 个此前未知漏洞。\n\nTitanium 通过 Fairwind 计划下新增的 Fairwind Beacon 层级向获批伙伴开放，该层级要求额外审查和最强安全控制，仅限获批的关键基础设施运营商、盟国政府及授权红队与安全研究机构；API 现已开放，定价为每百万输入 token 6 美元、输出 30 美元。CodeMender 渠道将在未来几周向获批的 Fairwind Beacon 伙伴开放；Wiz Red Agent 的新…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/486967a2-da73-426c-9e54-2cb0709245e3"
+    },
+    {
+      "rank": 2,
+      "title": "Meta发布Muse Video 2与Muse Image 2",
+      "list_title": "Meta发布Muse Video 2与Muse Image 2",
+      "heat": null,
+      "heat_change": "↓ 12 %",
+      "sources": [],
+      "summary": "Meta 发布 Muse Video 2 和 Muse Image 2，并开放 Muse 应用内及 Meta Model API 使用。Muse Video 2 可生成最长 30 秒、音画同步的单个片段，支持多场景拼接、片段延伸和关键帧编辑；Muse Image 2 用于图像生成与编辑。Meta 称两模型已用于 Instagram、Edits 和 WhatsApp，Muse 或 Meta AI 生成的图像和视频带有 Content Seal 隐形水印。\n\nMeta 公布的 Muse Video 2 定价为每输入和输出视频秒 0.08 美元，Muse Image 2 为每张 0.01 美元；IT之家报道称 Meta 当时未公布 API 详细定价和使用限制。Vercel AI Gateway、OpenRouter、fal 和 Higgsfield 已上线相关模型，其中 Higgsfield 称可免费试用 Muse Video 2，Vercel 称其 AI Gateway 按供应商价格收费、不对推理加收平台费。Higgsfield 还称 Muse Vi…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/ce469379-8f6c-45a2-b90e-c435286e195f"
+    },
+    {
+      "rank": 3,
+      "title": "Google 付 10 亿美元与 FTC 和解，学校可关闭搜索 AI",
+      "list_title": "Google 付 10 亿美元与 FTC 和解，学校可关闭搜索 AI",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "Google 同意向美国联邦贸易委员会（FTC）支付 10 亿美元，了结其违反《儿童在线隐私保护法》（COPPA）、未经家长同意向未成年人推出 AI 的指控；The Verge 称这是迄今最大的 COPPA 和解。作为和解的一部分，Google 撤销了要求学校产品启用 AI Overviews 等功能的政策。\n\nGoogle 宣布，K-12 学校管理员很快可选择不含 AI Overviews、AI Mode 和 Lens 的 Search 版本，但仍保留 Web、Images、Videos、News 和 Books 标签页；家长也可通过 Family Link 为孩子账户做类似设置。相关变化将在未来数月推出，和解协议预计于周三提交法院。\n\nGoogle 表示，Gemini 仍默认关闭，学生使用 Gemini 和 Search 时，家长与学校会继续收到通知；Guided Learning 等学习功能仍会提供，但可以关闭。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/c6cbf7bc-bb80-4040-8472-6d8ca3f22d18"
+    },
+    {
+      "rank": 4,
+      "title": "Google 发布 Gemini Live 1 与全双工模型 Duplex 1",
+      "list_title": "Google 发布 Gemini Live 1 与全双工模型 Duplex 1",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "Google 发布两款实时音视频对话模型：Gemini Live 1 面向生产级语音 Agent，支持 70 多种语言和 2,000 多种声音，并已在 Gemini API、Google AI Studio 上线，同时开始向 Gemini App 移动端的 Gemini Live 推送；Gemini Live Duplex 1 是首个全双工音视频模型，可同时看、听、说，支持插话不打断和边通话边推流视频，开发者可通过 Live Interactions API 接入。\n\n两者均支持隐式上下文缓存，Google 称缓存输入 token 可享 95% 折扣。Duplex 1 仅接受音频和视频（不含文本消息），按会话秒数计费，含视频的秒数费率更高，另按 token 计背景思考费用；Philipp Schmid 称其针对英语调优，适合重叠对话和实时视觉场景。\n\nArtificial Analysis 的评测显示，在 Big Bench Audio 口语推理题上 Duplex 1 得 98.3%（第 10）、Live 1 得 96.9%（第 15）；在轮次切…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/6c49b3a2-57ec-4fe5-801c-61478f54b7e9"
+    },
+    {
+      "rank": 5,
+      "title": "Google DeepMind 发布音乐模型 Lyria 4",
+      "list_title": "Google DeepMind 发布音乐模型 Lyria 4",
+      "heat": null,
+      "heat_change": "↓ 18 %",
+      "sources": [],
+      "summary": "Google DeepMind 发布音乐生成模型 Lyria 4，称其为“音乐版 Nano Banana”，定位为录音室协作者：生成前先制定带时间戳的歌曲结构规划，可创作最长 5 分钟、48kHz 的曲目，支持上传音频参考、单独替换段落或乐器、切换曲风，以及保留旋律的跨语言歌词翻译。\n\n模型已在 Google Flow Music 开放完整创作与编辑控制，并通过 Gemini API 和 AI Studio 的 Music Playground 提供生成与编辑能力；Gemini 应用面向符合条件的 Google AI Ultra 订阅者以早期预览形式推出，编辑功能稍后上线；YouTube Shorts 的 Dream Track 已可用，Studio 即将推出。API 目前支持上传乐器音轨，不支持上传带人声的音频。\n\nGoogle 称每首生成或编辑的曲目都带有不可感知的 SynthID 音频水印，可通过 Gemini 应用或 SynthID 检测门户验证。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/94ff9bbc-827f-4710-97cc-7e1093652d68"
+    },
+    {
+      "rank": 6,
+      "title": "Adobe 为 Photoshop、Lightroom 推出关闭生成式 AI 设置",
+      "list_title": "Adobe 为 Photoshop、Lightroom 推出关闭生成式 AI 设置",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "Adobe 在 Photoshop、Lightroom 等 Creative Cloud 应用中推出新设置，用户可在设置菜单取消勾选“Enable generative AI features”，关闭全部生成式 AI 功能。用户需更新至 Photoshop 28.1、Lightroom Classic 16.1 和 Lightroom 10.1。\n\n关闭后，生成式填充、生成式移除、生成式扩展等功能将被禁用，相关选项变灰；但主体选择、蒙版等不依赖生成式 AI 的 AI 功能仍可使用。\n\nAdobe 称，该设置将于明年 1 月扩展至 Illustrator 和 InDesign，并计划于明年春季登陆 Premiere 和 After Effects。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/8ea486b1-02f5-4bbd-bf39-cde7fe4e37b2"
+    },
+    {
+      "rank": 7,
+      "title": "Google 发布 Gemini Decision 2 决策模型",
+      "list_title": "Google 发布 Gemini Decision 2 决策模型",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "Google DeepMind 发布 Gemini Decision 2 决策模型。它不逐字生成文本，而是针对共享输入一次性评估数百个判断题、选择题或打分题，返回布尔概率、选项和分数，用于分类、路由、聚类、排序和按评分标准打分。模型原生支持文本、图像、音频、视频和 PDF，上下文窗口为 262,144 token，单次请求最多可对共享输入提出 1,000 个问题。\n\nArtificial Analysis 评测显示，该模型在 Decision Index v2.1 上得 79 分，与 GLiDE v1.3 并列第一，较 Gemini Decision 1 提升 13 分；Google 称其端到端 API 延迟为 120–170 ms。模型已通过 Google AI Studio 的 Gemini Decisions API 和 Gemini API 提供，并在 Gemini for business（原 Vertex）中公开预览；Vercel AI Gateway 也已上线该模型。\n\n定价为每百万输入 token 0.10 美元、输出 token…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/b00c5570-c66e-4df6-9f60-824224b6e9ca"
+    },
+    {
+      "rank": 8,
+      "title": "SpaceX 与 Broadcom 合作开发定制 AI 芯片",
+      "list_title": "SpaceX 与 Broadcom 合作开发定制 AI 芯片",
+      "heat": null,
+      "heat_change": "↑ 12 %",
+      "sources": [],
+      "summary": "据路透社报道，SpaceX 正与 Broadcom 合作开发定制 AI 芯片，以减少对 Nvidia 的依赖。\n生产最早可能在 2028 年中启动，但设计可能要到 2029 年才能进入制造。\n据报道该芯片将由 TSMC 制造，Tesla 与 SpaceX 在得州建设的 Terafab 工厂不参与。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/905c9c32-9855-4c49-8ef0-b11881bb6b40"
+    },
+    {
+      "rank": 9,
+      "title": "OpenAI 推出 Skydive：语音操控 Mac 电脑",
+      "list_title": "OpenAI 推出 Skydive：语音操控 Mac 电脑",
+      "heat": null,
+      "heat_change": "↓ 23 %",
+      "sources": [],
+      "summary": "OpenAI 在 macOS 版 ChatGPT 桌面应用中推出 Skydive，用户可通过语音或文字指令让模型实时观看屏幕、移动指针、点击输入和切换应用。OpenAI 称其以整桌面实时视频流取代此前的截图分析循环，Default 档速度比 ChatGPT computer use 快 17 倍，Pro 500 用户可用的 Fastest 档快 26 倍，但成本更高。\n\n该功能目前仅限 macOS，面向欧洲经济区、英国和瑞士以外的 Pro 用户及全球 Business Premium 用户开放；OpenAI 称将尽快扩展至上述地区的 Pro 用户和 Windows。TechCrunch 报道，Skydive 消耗大量 token：100 美元/月套餐每周约可用 5 小时，500 美元/月套餐约 25 小时；The Verge 记者称，几小时的表格工作就消耗了 Pro 套餐每周额度的 75%。\n\n多名微博网友反馈，用 Skydive 操作微信 Mac 版时，只要微信窗口出现在屏幕中且检测到电脑操作，微信就会强制登出账号；若微信窗口未出现在屏幕上，电…",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/628686ae-fc7b-4791-ae43-4432834cb19e"
+    },
+    {
+      "rank": 10,
+      "title": "Anthropic 洽谈约 170 亿美元贷款购买 Nvidia 芯片",
+      "list_title": "Anthropic 洽谈约 170 亿美元贷款购买 Nvidia 芯片",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "路透社报道，Anthropic 正洽谈约 170 亿美元贷款用于购买 Nvidia 芯片。\n参与放贷的机构包括 Blackstone、Apollo Global Management 和 Goldman Sachs，交易预计将在新一年完成。\n该贷款将通过 Nvidia 于 8 月与 6 家金融机构搭建的平台进行，该平台目标募资超过 5000 亿美元，并允许 Nvidia 为最多 25% 的交易（约 1250 亿美元）提供兜底。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/cf8d3f6e-7ee7-438b-99bd-c590a2c36422"
+    }
+  ]
+}
