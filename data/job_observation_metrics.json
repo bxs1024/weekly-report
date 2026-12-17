@@ -1,24 +1,27 @@
 {
-  "observed_at": "2026-12-17T14:51:24.351643+08:00",
+  "observed_at": "2026-12-18T05:57:21.968791+08:00",
   "source_count": 3,
-  "raw_count": 51,
+  "raw_count": 48,
   "source_stats": {
     "Grab Jobs": {
       "method": "jobs_snapshot",
       "region": "亚太",
       "status": "ok",
       "fetch_status": "success",
-      "count": 11,
-      "inventory_count": 18,
+      "count": 10,
+      "inventory_count": 16,
       "signal_count": 1,
-      "added_count": 5,
+      "added_count": 4,
       "removed_count": 6,
       "clusters": {
-        "engineering": 2
+        "ai": 1,
+        "operations": 1,
+        "engineering": 1
       },
       "removed_clusters": {
-        "sales": 1,
-        "operations": 2
+        "engineering": 2,
+        "partnerships": 1,
+        "operations": 1
       }
     },
     "Stripe Jobs": {
@@ -26,179 +29,120 @@
       "region": "全球",
       "status": "ok",
       "fetch_status": "success",
-      "count": 0,
-      "inventory_count": 8,
+      "count": 3,
+      "inventory_count": 7,
       "signal_count": 0,
-      "added_count": 0,
-      "removed_count": 0,
-      "clusters": {},
-      "removed_clusters": {}
+      "added_count": 1,
+      "removed_count": 2,
+      "clusters": {
+        "ai": 1
+      },
+      "removed_clusters": {
+        "ai": 1,
+        "sales": 1
+      }
     },
     "Shopify Jobs": {
       "method": "jobs_snapshot",
       "region": "全球",
       "status": "ok",
       "fetch_status": "success",
-      "count": 4,
+      "count": 0,
       "inventory_count": 25,
-      "signal_count": 1,
-      "added_count": 2,
-      "removed_count": 2,
-      "clusters": {
-        "engineering": 2,
-        "compliance": 1
-      },
-      "removed_clusters": {
-        "engineering": 2,
-        "compliance": 1
-      }
+      "signal_count": 0,
+      "added_count": 0,
+      "removed_count": 0,
+      "clusters": {},
+      "removed_clusters": {}
     }
   },
   "candidate_signals": [
     {
-      "candidate_id": "jobs-2a07f913f5fc8c6d",
+      "candidate_id": "jobs-123cd2906921c874",
       "entity_id": "grab",
       "entity": "Grab",
       "region": "亚太",
       "sector": "mobility_payment",
       "source_type": "jobs_snapshot",
       "signal_type": "function_buildout",
-      "cluster": "engineering",
+      "cluster": "ai",
       "window": "2026-W51",
-      "window_start": "2026-12-17",
-      "window_end": "2026-12-17",
-      "detected_at": "2026-12-17T14:51:24.351643+08:00",
-      "baseline_count": 19,
-      "current_count": 18,
-      "added_count": 5,
+      "window_start": "2026-12-18",
+      "window_end": "2026-12-18",
+      "detected_at": "2026-12-18T05:57:21.968791+08:00",
+      "baseline_count": 18,
+      "current_count": 16,
+      "added_count": 4,
       "removed_count": 6,
       "clusters": {
-        "engineering": 2
+        "ai": 1,
+        "operations": 1,
+        "engineering": 1
       },
       "removed_clusters": {
-        "sales": 1,
-        "operations": 2
+        "engineering": 2,
+        "partnerships": 1,
+        "operations": 1
       },
       "evidence_refs": [
         {
-          "job_id": "744000167595369",
-          "title": "Associate, Commercial Planning - Enterprise",
-          "url": "https://www.grab.careers/en/jobs/744000167595369/associate-commercial-planning-enterprise/",
+          "job_id": "744000167741819",
+          "title": "Head of People Experience, Operations and AI Transformation",
+          "url": "https://www.grab.careers/en/jobs/744000167741819/head-of-people-experience-operations-and-ai-transformation/",
           "change": "added"
         },
         {
-          "job_id": "744000167593819",
-          "title": "Intern, Talent Acquisition",
-          "url": "https://www.grab.careers/en/jobs/744000167593819/intern-talent-acquisition/",
+          "job_id": "744000167640214",
+          "title": "Principal Technology Strategist",
+          "url": "https://www.grab.careers/en/jobs/744000167640214/principal-technology-strategist/",
           "change": "added"
         },
         {
-          "job_id": "744000167592199",
-          "title": "Country Platform Safety Manager, Thailand",
-          "url": "https://www.grab.careers/en/jobs/744000167592199/country-platform-safety-manager-thailand/",
+          "job_id": "744000167600669",
+          "title": "Senior Software Engineer, Backend",
+          "url": "https://www.grab.careers/en/jobs/744000167600669/senior-software-engineer-backend/",
           "change": "added"
         },
         {
-          "job_id": "744000167585749",
-          "title": "Lead Software Engineer, Streaming Data",
-          "url": "https://www.grab.careers/en/jobs/744000167585749/lead-software-engineer-streaming-data/",
+          "job_id": "744000167584849",
+          "title": "Senior Project Manager",
+          "url": "https://www.grab.careers/en/jobs/744000167584849/senior-project-manager/",
           "change": "added"
         },
         {
           "job_id": "744000159541509",
           "title": "Senior Project Manager",
           "url": "https://www.grab.careers/en/jobs/744000159541509/senior-project-manager/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000167354119",
-          "title": "Intern, Talent Acquisition",
-          "url": "https://www.grab.careers/en/jobs/744000167354119/intern-talent-acquisition/",
           "change": "removed"
         },
         {
-          "job_id": "744000167107145",
-          "title": "Associate, Business Development",
-          "url": "https://www.grab.careers/en/jobs/744000167107145/associate-business-development/",
+          "job_id": "744000167375000",
+          "title": "Senior Software Engineer, Backend",
+          "url": "https://www.grab.careers/en/jobs/744000167375000/senior-software-engineer-backend/",
           "change": "removed"
         },
         {
-          "job_id": "744000167101914",
-          "title": "Assistant Customer Support Operation Manager",
-          "url": "https://www.grab.careers/en/jobs/744000167101914/assistant-customer-support-operation-manager/",
+          "job_id": "744000167364139",
+          "title": "Senior Infrastructure Engineer, Data Compute Platform",
+          "url": "https://www.grab.careers/en/jobs/744000167364139/senior-infrastructure-engineer-data-compute-platform/",
           "change": "removed"
         },
         {
-          "job_id": "744000167096479",
-          "title": "Associate, Premium Business Strategy & Operations - Mobility",
-          "url": "https://www.grab.careers/en/jobs/744000167096479/associate-premium-business-strategy-operations-mobility/",
+          "job_id": "744000167359159",
+          "title": "Executive Search Partner",
+          "url": "https://www.grab.careers/en/jobs/744000167359159/executive-search-partner/",
           "change": "removed"
         },
         {
-          "job_id": "744000167084124",
-          "title": "GrabFood Marketing Associate",
-          "url": "https://www.grab.careers/en/jobs/744000167084124/grabfood-marketing-associate/",
+          "job_id": "744000167354499",
+          "title": "Lead, Biz Ops and Project - Expansion",
+          "url": "https://www.grab.careers/en/jobs/744000167354499/lead-biz-ops-and-project-expansion/",
           "change": "removed"
         },
         {
-          "job_id": "744000167081959",
-          "title": "Regional Category & Sourcing Manager, Professional Services Procurement",
-          "url": "https://www.grab.careers/en/jobs/744000167081959/regional-category-sourcing-manager-professional-services-procurement/",
-          "change": "removed"
-        }
-      ],
-      "status": "qualified",
-      "rejection_reason": "",
-      "promoted_event_id": ""
-    },
-    {
-      "candidate_id": "jobs-4015169f2b25bf5e",
-      "entity_id": "shopify",
-      "entity": "Shopify",
-      "region": "全球",
-      "sector": "commerce_saas",
-      "source_type": "jobs_snapshot",
-      "signal_type": "function_buildout",
-      "cluster": "engineering",
-      "window": "2026-W51",
-      "window_start": "2026-12-17",
-      "window_end": "2026-12-17",
-      "detected_at": "2026-12-17T14:51:24.351643+08:00",
-      "baseline_count": 25,
-      "current_count": 25,
-      "added_count": 2,
-      "removed_count": 2,
-      "clusters": {
-        "engineering": 2,
-        "compliance": 1
-      },
-      "removed_clusters": {
-        "engineering": 2,
-        "compliance": 1
-      },
-      "evidence_refs": [
-        {
-          "job_id": "0871522f-151b-4afd-b82c-122c5d287ba7",
-          "title": "Engineering Manager, Identity and Access Management Remote - Americas, Canada",
-          "url": "https://www.shopify.com/careers/engineering-manager-identity-and-access-management_0871522f-151b-4afd-b82c-122c5d287ba7",
-          "change": "added"
-        },
-        {
-          "job_id": "a788d60e-512e-433d-b4f5-3acc7de45177",
-          "title": "Senior Security Compliance Engineer (PCI) Remote - Americas",
-          "url": "https://www.shopify.com/careers/senior-security-compliance-engineer-pci_a788d60e-512e-433d-b4f5-3acc7de45177",
-          "change": "added"
-        },
-        {
-          "job_id": "386f306c-05fb-4232-85c1-a4bbf5a20997",
-          "title": "Senior Security Compliance Engineer Remote - Americas",
-          "url": "https://www.shopify.com/careers/senior-security-compliance-engineer_386f306c-05fb-4232-85c1-a4bbf5a20997",
-          "change": "removed"
-        },
-        {
-          "job_id": "cc33c981-5ac7-4c32-9924-fda511771c5a",
-          "title": "Senior Staff Applied ML Engineer - Consumer Agents Remote - Americas",
-          "url": "https://www.shopify.com/careers/senior-staff-applied-ml-engineer-consumer-agents_cc33c981-5ac7-4c32-9924-fda511771c5a",
+          "job_id": "744000167202309",
+          "title": "Data Scientist (Supply Planning)",
+          "url": "https://www.grab.careers/en/jobs/744000167202309/data-scientist-supply-planning/",
           "change": "removed"
         }
       ],

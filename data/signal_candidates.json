@@ -1,7 +1,100 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T14:51:24.351643+08:00",
+  "generated_at": "2026-12-18T05:57:21.968791+08:00",
   "candidates": [
+    {
+      "candidate_id": "jobs-123cd2906921c874",
+      "entity_id": "grab",
+      "entity": "Grab",
+      "region": "亚太",
+      "sector": "mobility_payment",
+      "source_type": "jobs_snapshot",
+      "signal_type": "function_buildout",
+      "cluster": "ai",
+      "window": "2026-W51",
+      "window_start": "2026-12-18",
+      "window_end": "2026-12-18",
+      "detected_at": "2026-12-18T05:57:21.968791+08:00",
+      "baseline_count": 18,
+      "current_count": 16,
+      "added_count": 4,
+      "removed_count": 6,
+      "clusters": {
+        "ai": 1,
+        "operations": 1,
+        "engineering": 1
+      },
+      "removed_clusters": {
+        "engineering": 2,
+        "partnerships": 1,
+        "operations": 1
+      },
+      "evidence_refs": [
+        {
+          "job_id": "744000167741819",
+          "title": "Head of People Experience, Operations and AI Transformation",
+          "url": "https://www.grab.careers/en/jobs/744000167741819/head-of-people-experience-operations-and-ai-transformation/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167640214",
+          "title": "Principal Technology Strategist",
+          "url": "https://www.grab.careers/en/jobs/744000167640214/principal-technology-strategist/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167600669",
+          "title": "Senior Software Engineer, Backend",
+          "url": "https://www.grab.careers/en/jobs/744000167600669/senior-software-engineer-backend/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167584849",
+          "title": "Senior Project Manager",
+          "url": "https://www.grab.careers/en/jobs/744000167584849/senior-project-manager/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000159541509",
+          "title": "Senior Project Manager",
+          "url": "https://www.grab.careers/en/jobs/744000159541509/senior-project-manager/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000167375000",
+          "title": "Senior Software Engineer, Backend",
+          "url": "https://www.grab.careers/en/jobs/744000167375000/senior-software-engineer-backend/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000167364139",
+          "title": "Senior Infrastructure Engineer, Data Compute Platform",
+          "url": "https://www.grab.careers/en/jobs/744000167364139/senior-infrastructure-engineer-data-compute-platform/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000167359159",
+          "title": "Executive Search Partner",
+          "url": "https://www.grab.careers/en/jobs/744000167359159/executive-search-partner/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000167354499",
+          "title": "Lead, Biz Ops and Project - Expansion",
+          "url": "https://www.grab.careers/en/jobs/744000167354499/lead-biz-ops-and-project-expansion/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000167202309",
+          "title": "Data Scientist (Supply Planning)",
+          "url": "https://www.grab.careers/en/jobs/744000167202309/data-scientist-supply-planning/",
+          "change": "removed"
+        }
+      ],
+      "status": "accumulating",
+      "rejection_reason": "insufficient_cluster_strength",
+      "promoted_event_id": ""
+    },
     {
       "candidate_id": "jobs-4015169f2b25bf5e",
       "entity_id": "shopify",
