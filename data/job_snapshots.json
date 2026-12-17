@@ -1,11 +1,45 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T07:56:16.019366+08:00",
+  "generated_at": "2026-12-17T14:51:24.351643+08:00",
   "entities": {
     "grab": {
       "entity": "Grab",
-      "observed_at": "2026-12-17T07:56:16.019366+08:00",
+      "observed_at": "2026-12-17T14:51:24.351643+08:00",
       "jobs": [
+        {
+          "id": "744000167595369",
+          "title": "Associate, Commercial Planning - Enterprise",
+          "url": "https://www.grab.careers/en/jobs/744000167595369/associate-commercial-planning-enterprise/",
+          "function_tags": []
+        },
+        {
+          "id": "744000167593819",
+          "title": "Intern, Talent Acquisition",
+          "url": "https://www.grab.careers/en/jobs/744000167593819/intern-talent-acquisition/",
+          "function_tags": []
+        },
+        {
+          "id": "744000167592199",
+          "title": "Country Platform Safety Manager, Thailand",
+          "url": "https://www.grab.careers/en/jobs/744000167592199/country-platform-safety-manager-thailand/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
+        {
+          "id": "744000167585749",
+          "title": "Lead Software Engineer, Streaming Data",
+          "url": "https://www.grab.careers/en/jobs/744000167585749/lead-software-engineer-streaming-data/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
+        {
+          "id": "744000159541509",
+          "title": "Senior Project Manager",
+          "url": "https://www.grab.careers/en/jobs/744000159541509/senior-project-manager/",
+          "function_tags": []
+        },
         {
           "id": "744000167436759",
           "title": "Lead Product Strategist",
@@ -98,58 +132,16 @@
           ]
         },
         {
-          "id": "744000167354119",
-          "title": "Intern, Talent Acquisition",
-          "url": "https://www.grab.careers/en/jobs/744000167354119/intern-talent-acquisition/",
-          "function_tags": []
-        },
-        {
           "id": "744000167202309",
           "title": "Data Scientist (Supply Planning)",
           "url": "https://www.grab.careers/en/jobs/744000167202309/data-scientist-supply-planning/",
-          "function_tags": []
-        },
-        {
-          "id": "744000167107145",
-          "title": "Associate, Business Development",
-          "url": "https://www.grab.careers/en/jobs/744000167107145/associate-business-development/",
-          "function_tags": [
-            "sales"
-          ]
-        },
-        {
-          "id": "744000167101914",
-          "title": "Assistant Customer Support Operation Manager",
-          "url": "https://www.grab.careers/en/jobs/744000167101914/assistant-customer-support-operation-manager/",
-          "function_tags": [
-            "operations"
-          ]
-        },
-        {
-          "id": "744000167096479",
-          "title": "Associate, Premium Business Strategy & Operations - Mobility",
-          "url": "https://www.grab.careers/en/jobs/744000167096479/associate-premium-business-strategy-operations-mobility/",
-          "function_tags": [
-            "operations"
-          ]
-        },
-        {
-          "id": "744000167084124",
-          "title": "GrabFood Marketing Associate",
-          "url": "https://www.grab.careers/en/jobs/744000167084124/grabfood-marketing-associate/",
-          "function_tags": []
-        },
-        {
-          "id": "744000167081959",
-          "title": "Regional Category & Sourcing Manager, Professional Services Procurement",
-          "url": "https://www.grab.careers/en/jobs/744000167081959/regional-category-sourcing-manager-professional-services-procurement/",
           "function_tags": []
         }
       ]
     },
     "stripe": {
       "entity": "Stripe",
-      "observed_at": "2026-12-17T07:56:16.019366+08:00",
+      "observed_at": "2026-12-17T14:51:24.351643+08:00",
       "jobs": [
         {
           "id": "8144196",
@@ -218,7 +210,7 @@
     },
     "shopify": {
       "entity": "Shopify",
-      "observed_at": "2026-12-17T07:56:16.019366+08:00",
+      "observed_at": "2026-12-17T14:51:24.351643+08:00",
       "jobs": [
         {
           "id": "62d779d3-51c8-4b0a-ab2e-1a440276bb37",
@@ -281,6 +273,14 @@
           "id": "2f6e63f3-d3e2-4537-b994-ac46fc3fafa0",
           "title": "Engineering Manager - Edge Infrastructure Remote - Americas",
           "url": "https://www.shopify.com/careers/engineering-manager-edge-infrastructure_2f6e63f3-d3e2-4537-b994-ac46fc3fafa0",
+          "function_tags": [
+            "engineering"
+          ]
+        },
+        {
+          "id": "0871522f-151b-4afd-b82c-122c5d287ba7",
+          "title": "Engineering Manager, Identity and Access Management Remote - Americas, Canada",
+          "url": "https://www.shopify.com/careers/engineering-manager-identity-and-access-management_0871522f-151b-4afd-b82c-122c5d287ba7",
           "function_tags": [
             "engineering"
           ]
@@ -411,20 +411,12 @@
           ]
         },
         {
-          "id": "386f306c-05fb-4232-85c1-a4bbf5a20997",
-          "title": "Senior Security Compliance Engineer Remote - Americas",
-          "url": "https://www.shopify.com/careers/senior-security-compliance-engineer_386f306c-05fb-4232-85c1-a4bbf5a20997",
+          "id": "a788d60e-512e-433d-b4f5-3acc7de45177",
+          "title": "Senior Security Compliance Engineer (PCI) Remote - Americas",
+          "url": "https://www.shopify.com/careers/senior-security-compliance-engineer-pci_a788d60e-512e-433d-b4f5-3acc7de45177",
           "function_tags": [
             "engineering",
             "compliance"
-          ]
-        },
-        {
-          "id": "cc33c981-5ac7-4c32-9924-fda511771c5a",
-          "title": "Senior Staff Applied ML Engineer - Consumer Agents Remote - Americas",
-          "url": "https://www.shopify.com/careers/senior-staff-applied-ml-engineer-consumer-agents_cc33c981-5ac7-4c32-9924-fda511771c5a",
-          "function_tags": [
-            "engineering"
           ]
         }
       ]

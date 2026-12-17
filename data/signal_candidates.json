@@ -1,7 +1,62 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T07:56:16.019366+08:00",
+  "generated_at": "2026-12-17T14:51:24.351643+08:00",
   "candidates": [
+    {
+      "candidate_id": "jobs-4015169f2b25bf5e",
+      "entity_id": "shopify",
+      "entity": "Shopify",
+      "region": "全球",
+      "sector": "commerce_saas",
+      "source_type": "jobs_snapshot",
+      "signal_type": "function_buildout",
+      "cluster": "engineering",
+      "window": "2026-W51",
+      "window_start": "2026-12-17",
+      "window_end": "2026-12-17",
+      "detected_at": "2026-12-17T14:51:24.351643+08:00",
+      "baseline_count": 25,
+      "current_count": 25,
+      "added_count": 2,
+      "removed_count": 2,
+      "clusters": {
+        "engineering": 2,
+        "compliance": 1
+      },
+      "removed_clusters": {
+        "engineering": 2,
+        "compliance": 1
+      },
+      "evidence_refs": [
+        {
+          "job_id": "0871522f-151b-4afd-b82c-122c5d287ba7",
+          "title": "Engineering Manager, Identity and Access Management Remote - Americas, Canada",
+          "url": "https://www.shopify.com/careers/engineering-manager-identity-and-access-management_0871522f-151b-4afd-b82c-122c5d287ba7",
+          "change": "added"
+        },
+        {
+          "job_id": "a788d60e-512e-433d-b4f5-3acc7de45177",
+          "title": "Senior Security Compliance Engineer (PCI) Remote - Americas",
+          "url": "https://www.shopify.com/careers/senior-security-compliance-engineer-pci_a788d60e-512e-433d-b4f5-3acc7de45177",
+          "change": "added"
+        },
+        {
+          "job_id": "386f306c-05fb-4232-85c1-a4bbf5a20997",
+          "title": "Senior Security Compliance Engineer Remote - Americas",
+          "url": "https://www.shopify.com/careers/senior-security-compliance-engineer_386f306c-05fb-4232-85c1-a4bbf5a20997",
+          "change": "removed"
+        },
+        {
+          "job_id": "cc33c981-5ac7-4c32-9924-fda511771c5a",
+          "title": "Senior Staff Applied ML Engineer - Consumer Agents Remote - Americas",
+          "url": "https://www.shopify.com/careers/senior-staff-applied-ml-engineer-consumer-agents_cc33c981-5ac7-4c32-9924-fda511771c5a",
+          "change": "removed"
+        }
+      ],
+      "status": "accumulating",
+      "rejection_reason": "insufficient_cluster_strength",
+      "promoted_event_id": ""
+    },
     {
       "candidate_id": "jobs-68507b70e9a3a62f",
       "entity_id": "grab",
