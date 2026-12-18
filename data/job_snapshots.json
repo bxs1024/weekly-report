@@ -1,17 +1,44 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T05:57:21.968791+08:00",
+  "generated_at": "2026-12-18T14:11:50.592010+08:00",
   "entities": {
     "grab": {
       "entity": "Grab",
-      "observed_at": "2026-12-18T05:57:21.968791+08:00",
+      "observed_at": "2026-12-18T14:11:50.592010+08:00",
       "jobs": [
         {
-          "id": "744000167741819",
-          "title": "Head of People Experience, Operations and AI Transformation",
-          "url": "https://www.grab.careers/en/jobs/744000167741819/head-of-people-experience-operations-and-ai-transformation/",
+          "id": "744000167805199",
+          "title": "Product Analyst, Grab Support",
+          "url": "https://www.grab.careers/en/jobs/744000167805199/product-analyst-grab-support/",
           "function_tags": [
-            "ai",
+            "operations"
+          ]
+        },
+        {
+          "id": "744000167804979",
+          "title": "Senior Data Scientist (Analytics), Mobility",
+          "url": "https://www.grab.careers/en/jobs/744000167804979/senior-data-scientist-analytics-mobility/",
+          "function_tags": []
+        },
+        {
+          "id": "744000167799665",
+          "title": "Intern [GIP] - Strategy & Planning (Solo)",
+          "url": "https://www.grab.careers/en/jobs/744000167799665/intern-gip-strategy-planning-solo/",
+          "function_tags": []
+        },
+        {
+          "id": "744000167800229",
+          "title": "Intern [GIP] - Offensive Security Engineer",
+          "url": "https://www.grab.careers/en/jobs/744000167800229/intern-gip-offensive-security-engineer/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
+        {
+          "id": "744000167798149",
+          "title": "Head of People Experience, Operations and Transformation",
+          "url": "https://www.grab.careers/en/jobs/744000167798149/head-of-people-experience-operations-and-transformation/",
+          "function_tags": [
             "operations"
           ]
         },
@@ -58,9 +85,9 @@
           ]
         },
         {
-          "id": "744000167584849",
+          "id": "744000159541509",
           "title": "Senior Project Manager",
-          "url": "https://www.grab.careers/en/jobs/744000167584849/senior-project-manager/",
+          "url": "https://www.grab.careers/en/jobs/744000159541509/senior-project-manager/",
           "function_tags": []
         },
         {
@@ -88,45 +115,12 @@
           "title": "KAM GrabFood, Associate",
           "url": "https://www.grab.careers/en/jobs/744000167383609/kam-grabfood-associate/",
           "function_tags": []
-        },
-        {
-          "id": "744000167372650",
-          "title": "Senior Software Reliability Engineer (Business Ecosystem)",
-          "url": "https://www.grab.careers/en/jobs/744000167372650/senior-software-reliability-engineer-business-ecosystem/",
-          "function_tags": [
-            "engineering",
-            "partnerships"
-          ]
-        },
-        {
-          "id": "744000167367009",
-          "title": "Associate, Strategy & Special Project - GrabFood (Food Locker and Local Partnership)",
-          "url": "https://www.grab.careers/en/jobs/744000167367009/associate-strategy-special-project-grabfood-food-locker-and-local-partnership/",
-          "function_tags": [
-            "partnerships"
-          ]
-        },
-        {
-          "id": "744000167365872",
-          "title": "Lead Software Engineer, Backend",
-          "url": "https://www.grab.careers/en/jobs/744000167365872/lead-software-engineer-backend/",
-          "function_tags": [
-            "engineering"
-          ]
-        },
-        {
-          "id": "744000167364599",
-          "title": "Senior Software Engineer, Android (Consumer Experience)",
-          "url": "https://www.grab.careers/en/jobs/744000167364599/senior-software-engineer-android-consumer-experience/",
-          "function_tags": [
-            "engineering"
-          ]
         }
       ]
     },
     "stripe": {
       "entity": "Stripe",
-      "observed_at": "2026-12-18T05:57:21.968791+08:00",
+      "observed_at": "2026-12-18T14:11:50.592010+08:00",
       "jobs": [
         {
           "id": "8144196",
@@ -187,7 +181,7 @@
     },
     "shopify": {
       "entity": "Shopify",
-      "observed_at": "2026-12-18T05:57:21.968791+08:00",
+      "observed_at": "2026-12-18T14:11:50.592010+08:00",
       "jobs": [
         {
           "id": "62d779d3-51c8-4b0a-ab2e-1a440276bb37",
