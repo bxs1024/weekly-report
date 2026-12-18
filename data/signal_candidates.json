@@ -1,7 +1,137 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T14:11:50.592010+08:00",
+  "generated_at": "2026-12-19T05:49:39.026560+08:00",
   "candidates": [
+    {
+      "candidate_id": "jobs-77261a1d07831231",
+      "entity_id": "grab",
+      "entity": "Grab",
+      "region": "亚太",
+      "sector": "mobility_payment",
+      "source_type": "jobs_snapshot",
+      "signal_type": "function_buildout",
+      "cluster": "partnerships",
+      "window": "2026-W51",
+      "window_start": "2026-12-19",
+      "window_end": "2026-12-19",
+      "detected_at": "2026-12-19T05:49:39.026560+08:00",
+      "baseline_count": 16,
+      "current_count": 18,
+      "added_count": 9,
+      "removed_count": 7,
+      "clusters": {
+        "partnerships": 2,
+        "operations": 1,
+        "sales": 1,
+        "payments": 1,
+        "engineering": 1
+      },
+      "removed_clusters": {
+        "engineering": 2,
+        "sales": 1
+      },
+      "evidence_refs": [
+        {
+          "job_id": "744000167851924",
+          "title": "Associate, Merchant Acquisition",
+          "url": "https://www.grab.careers/en/jobs/744000167851924/associate-merchant-acquisition/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167847719",
+          "title": "Intern [GIP]- Marketing & Partnership Execution",
+          "url": "https://www.grab.careers/en/jobs/744000167847719/intern-gip-marketing-partnership-execution/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167836309",
+          "title": "Country Head of People Operations, Vietnam",
+          "url": "https://www.grab.careers/en/jobs/744000167836309/country-head-of-people-operations-vietnam/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167825109",
+          "title": "Business Excellence Assistant Manager",
+          "url": "https://www.grab.careers/en/jobs/744000167825109/business-excellence-assistant-manager/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167822939",
+          "title": "Merchant Growth Manager, Scaled",
+          "url": "https://www.grab.careers/en/jobs/744000167822939/merchant-growth-manager-scaled/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167822079",
+          "title": "Data Scientist (Analytics), Financial Services",
+          "url": "https://www.grab.careers/en/jobs/744000167822079/data-scientist-analytics-financial-services/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167817909",
+          "title": "Executive Search Talent Partner",
+          "url": "https://www.grab.careers/en/jobs/744000167817909/executive-search-talent-partner/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167810409",
+          "title": "Promo & Campaign Operation Team Lead",
+          "url": "https://www.grab.careers/en/jobs/744000167810409/promo-campaign-operation-team-lead/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167806159",
+          "title": "Software Engineer, Mobile (Android)",
+          "url": "https://www.grab.careers/en/jobs/744000167806159/software-engineer-mobile-android/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167592199",
+          "title": "Country Platform Safety Manager, Thailand",
+          "url": "https://www.grab.careers/en/jobs/744000167592199/country-platform-safety-manager-thailand/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000167585749",
+          "title": "Lead Software Engineer, Streaming Data",
+          "url": "https://www.grab.careers/en/jobs/744000167585749/lead-software-engineer-streaming-data/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000159541509",
+          "title": "Senior Project Manager",
+          "url": "https://www.grab.careers/en/jobs/744000159541509/senior-project-manager/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000167436759",
+          "title": "Lead Product Strategist",
+          "url": "https://www.grab.careers/en/jobs/744000167436759/lead-product-strategist/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000167435445",
+          "title": "Principal Product Strategist",
+          "url": "https://www.grab.careers/en/jobs/744000167435445/principal-product-strategist/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000167395909",
+          "title": "Senior Associate, Business Development - eCommerce",
+          "url": "https://www.grab.careers/en/jobs/744000167395909/senior-associate-business-development-ecommerce/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000167383609",
+          "title": "KAM GrabFood, Associate",
+          "url": "https://www.grab.careers/en/jobs/744000167383609/kam-grabfood-associate/",
+          "change": "removed"
+        }
+      ],
+      "status": "promoted",
+      "rejection_reason": "",
+      "promoted_event_id": "event-jobs-77261a1d07831231"
+    },
     {
       "candidate_id": "jobs-1a630a5bf6e60b41",
       "entity_id": "grab",
