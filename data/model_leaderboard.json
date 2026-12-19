@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T10:50:42+08:00",
-  "fetched_date": "2026-12-19",
+  "generated_at": "2026-12-20T00:34:18+08:00",
+  "fetched_date": "2026-12-20",
   "source": {
     "name": "AIHOT 大模型排行榜",
     "leaderboard_url": "https://aihot.virxact.com/leaderboard",
@@ -215,18 +215,6 @@
     },
     {
       "rank": 18,
-      "name": "Qwen4 Max",
-      "provider": "Alibaba",
-      "release_date": "2026-11-16",
-      "completeness": "33 项评测 覆盖 85%",
-      "cache_price": "¥0.5",
-      "input_price": "¥10",
-      "output_price": "¥30",
-      "consensus_score": 67.9,
-      "detail_url": "https://aihot.virxact.com/leaderboard/qwen-4-max"
-    },
-    {
-      "rank": 19,
       "name": "Kimi K3.1 Pro",
       "provider": "Moonshot AI",
       "release_date": "2026-10-23",
@@ -236,6 +224,18 @@
       "output_price": "¥68",
       "consensus_score": 67.9,
       "detail_url": "https://aihot.virxact.com/leaderboard/kimi-k-3-1-pro"
+    },
+    {
+      "rank": 19,
+      "name": "Qwen4 Max",
+      "provider": "Alibaba",
+      "release_date": "2026-11-16",
+      "completeness": "33 项评测 覆盖 85%",
+      "cache_price": "¥0.5",
+      "input_price": "¥10",
+      "output_price": "¥30",
+      "consensus_score": 67.9,
+      "detail_url": "https://aihot.virxact.com/leaderboard/qwen-4-max"
     },
     {
       "rank": 20,
@@ -426,7 +426,7 @@
       "cache_price": "¥0.0268",
       "input_price": "¥0.67",
       "output_price": "¥3.35",
-      "consensus_score": 64.1,
+      "consensus_score": 64.0,
       "detail_url": "https://aihot.virxact.com/leaderboard/muse-ember"
     },
     {
@@ -551,18 +551,6 @@
     },
     {
       "rank": 46,
-      "name": "MiMo-V2.6-Pro",
-      "provider": "Xiaomi",
-      "release_date": "2026-09-21",
-      "completeness": "30 项评测 覆盖 82%",
-      "cache_price": "¥0.025",
-      "input_price": "¥3",
-      "output_price": "¥6",
-      "consensus_score": 62.4,
-      "detail_url": "https://aihot.virxact.com/leaderboard/mimo-v-2-6-pro"
-    },
-    {
-      "rank": 47,
       "name": "Grok 4.6",
       "provider": "xAI",
       "release_date": "2026-08-12",
@@ -572,6 +560,18 @@
       "output_price": "¥40.22",
       "consensus_score": 62.4,
       "detail_url": "https://aihot.virxact.com/leaderboard/grok-4-6"
+    },
+    {
+      "rank": 47,
+      "name": "MiMo-V2.6-Pro",
+      "provider": "Xiaomi",
+      "release_date": "2026-09-21",
+      "completeness": "30 项评测 覆盖 82%",
+      "cache_price": "¥0.025",
+      "input_price": "¥3",
+      "output_price": "¥6",
+      "consensus_score": 62.4,
+      "detail_url": "https://aihot.virxact.com/leaderboard/mimo-v-2-6-pro"
     },
     {
       "rank": 48,
@@ -594,7 +594,7 @@
       "cache_price": "¥0.2",
       "input_price": "¥2",
       "output_price": "¥8",
-      "consensus_score": 62.2,
+      "consensus_score": 62.1,
       "detail_url": "https://aihot.virxact.com/leaderboard/ernie-5-5-flash-preview"
     },
     {
