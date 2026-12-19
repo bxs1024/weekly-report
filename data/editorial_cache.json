@@ -1335,108 +1335,108 @@
       "generated_at": "2026-12-13 22:11"
     },
     "weekly:2026-W51": {
-      "input_hash": "73c2c6212b230427bf2e8379bc314edadfce3166588a3680bd1c110c735ea76b",
+      "input_hash": "aa730abd107cc59bcdc4484e2c73a3eb977f95bcd70fd743b84641ceaaceee7d",
       "editorial": {
-        "editorial_title": "韩国AI智能体入公服，拉美银行上AI代理",
-        "mainline": "韩国把免费AI智能体做成国家级公共服务，三大运营商与平台联合承建，预算流向本地化部署；拉美数字银行同步把AI代理嵌入核心业务。两条线合起来看，AI采购正从模型层转向本地交付与行业集成，出海BD的切入点随之迁移。",
+        "editorial_title": "AI智能体下沉公共服务，支付与云网同步出海",
+        "mainline": "韩国将免费AI智能体纳入国家级公共服务，由运营商与平台联合承建，AI预算开始流向本地化部署与运营；与此同时，微信支付落地阿布扎比、腾讯云借咨询伙伴切入日本，出海路径从产品输出转向与本地基建和渠道绑定。",
         "themes": {
-          "ai_infra": "韩国以免费智能体服务把SKT、Kakao、KT拉进同一承建体系，Naver Cloud同步重组扩编AI工厂业务；Databricks则主张企业上下文须全公司统筹。采购重心从算力转向本地交付与数据治理。",
-          "expansion": "VNPT与乐天Symphony共建下一代电信基础设施，东南亚5G供应链向日本供应商打开窗口；腾讯云联手Gravitation Consulting切入日本市场，NAVER D2SF三度加注Kristin，区域合作从设备延伸到渠道与资本。",
-          "payments": "Nubank把AI代理嵌入银行服务，Revolut在英国补齐信用卡产品线，Klover将BNPL推到结账页之外；Ribbit Capital拟募15亿美元设三只新基金。数字银行竞争从账户转向AI自动化与场景外延。",
-          "compliance": "法国降低游戏税收抵免门槛并加码live ops支持，中小工作室与运营外包需求随之上升；Nacha收紧ACH反欺诈，Aurascape融资5500万美元做企业AI安全。欧洲与盟友先行立规，美中缺席。",
-          "developer": "e27呼吁初创公司重估用户参与指标，并解析越南初创的海外注册控股架构；短租客流增速超过游客增速，比特币年内跌49.6%仍跑赢多家企业软件股。增长范式与估值锚点同时松动。",
-          "commerce": "微信支付合作阿布扎比并在沙特设立港口物流公司，中东支付与物流基建同步推进；Meta与Adobe假日购物早期数据出炉，Shopify Tax支持按订单查看交易费用。海湾供应链成为中资出海新落点。"
+          "ai_infra": "韩国把免费AI智能体做成公共服务，SKT、Kakao、KT联合承建，Naver Cloud同步重组AI工厂业务，Databricks则主张企业上下文需全公司统筹。AI预算正从模型采购转向本地部署与运营，承建方与集成商窗口打开。",
+          "expansion": "VNPT与乐天Symphony合作建设下一代电信基础设施，东南亚5G供应链向日本供应商打开；腾讯云则联合Gravitation Consulting深耕日本市场。区域扩张正从直营转向与本地电信、咨询渠道绑定。",
+          "payments": "Nubank上线AI Agents，Revolut在英国推信用卡，Klover把BNPL延伸到结账页外，Ribbit Capital拟募资15亿美元设三只新基金。拉美与欧洲数字银行正把AI客服、风控和场景化信贷做成标配，供应商合作窗口随之打开。",
+          "developer": "e27呼吁初创公司重估用户参与指标，并解析越南初创的海外注册控股架构；短租客流增速超过游客增速，比特币年内跌49.6%仍跑赢多家企业软件股。增长范式与估值锚点同时松动，SaaS获客成本核算逻辑面临调整。",
+          "compliance": "法国降低游戏税收抵免门槛并加码live ops支持，利好中小工作室与运营外包；Aurascape获5500万美元扩展企业AI安全平台，Nacha推新措施打击ACH欺诈。欧洲与盟友先行制定AI规则，美中缺席，合规与安全预算向本地服务商集中。",
+          "commerce": "微信支付合作阿布扎比并在沙特设立港口物流公司，中东数字支付与物流基建同步推进；Shopify支持按订单查看税务交易费用，Meta与Adobe假日购物数据指向线上消费韧性。海湾市场成为中资支付与供应链出海的新落点。"
         },
         "theme_titles": {
-          "ai_infra": "韩国AI智能体入公服，Naver Cloud重组AI工厂",
-          "expansion": "越南电信引入日本Open RAN，腾讯云借咨询商进日本",
-          "payments": "Nubank上线AI代理，Revolut英国补信用卡",
-          "compliance": "法国下调游戏税收抵免门槛，欧洲先行AI规则",
+          "ai_infra": "韩国国家级AI智能体落地，运营商与平台联合承建",
+          "expansion": "越南电信引入日本Open RAN，腾讯云借伙伴进日本",
+          "payments": "Nubank上线AI智能体，拉美数字银行转向自动化",
           "developer": "东南亚创投重估用户指标，越南控股架构受关注",
+          "compliance": "法国降低游戏税收抵免门槛，欧洲AI规则先行",
           "commerce": "微信支付落地阿布扎比，沙特设港口物流公司"
         }
       },
       "channel": "DeepSeek",
-      "generated_at": "2026-12-19 05:55"
+      "generated_at": "2026-12-19 14:00"
     },
     "monthly:2026-12": {
-      "input_hash": "16f9a4e875f36348a5d3f259eeb522332752fd4e2aa8ff7b558510cfebd36979",
+      "input_hash": "6689fcaa6b02109f31a0136b952ca3601ae09c6661a0b725f0ac08c0b40d6a09",
       "editorial": {
-        "editorial_title": "AI基建热度未退，支付与开发者生态同步收缩",
-        "mainline": "上月支付与开发者生态仍是出海叙事的主轴，本月两者事实量分别较基线回落46.7和24.0，降温最明显；同期AI与云基础设施虽较基线少20.0个事实，仍在亚太连续三周出现，韩国三家电信与平台方联合推免费AI智能体、Naver Cloud重组AI工厂业务。资金与注意力正从支付、开发者工具向AI基建与合规集中，欧洲合规事实较基线增6.7，欧盟DMA调查与AI应用禁令同步推进。",
+        "editorial_title": "亚太AI基建加码，支付与开发者生态退潮",
+        "mainline": "上月支付与开发者生态仍是亚太扩张的主要叙事，本月两者事实量分别较基线减少46.7和23.0，而AI与云基础设施虽较基线回落15.0，仍以207条事实居首。变化来自韩国三家电信与平台同步推出免费AI智能体、Naver Cloud重组AI工厂业务，以及欧盟加快游戏工作室国家援助审批，显示资源正从交易与开发者工具向算力、模型分发和监管适配集中。判断：出海BD的议价重心正从渠道合作转向基础设施与合规能力。",
         "themes": {
           "ai_infra": {
-            "narrative": "亚太AI基建本月从单点产品转向联合供给：韩国SKT、Kakao、KT联合推出免费AI智能体，Naver Cloud重组并扩展AI工厂业务；Databricks则主张企业上下文需全公司统筹建设，供给重心从算力转向组织级数据与上下文。",
+            "narrative": "韩国SKT、Kakao、KT联合推出免费AI智能体，Naver Cloud重组并扩展AI工厂业务，Databricks主张企业上下文需全公司统筹建设。亚太AI基建从单点模型竞争转向分发入口与组织级数据治理，免费智能体可能压低应用层定价。",
             "drivers": [
               "韩国SKT、Kakao、KT联合推出免费AI智能体",
               "Naver Cloud重组扩展AI工厂业务",
               "Databricks主张企业上下文需全公司统筹建设"
             ],
-            "uncertainty": "免费智能体能否转化为付费云与AI工厂订单尚无证据，事实量较基线仍少20.0。",
-            "next_validation": "下月验证韩国三家联合智能体是否进入商用收费，以及Naver Cloud AI工厂是否披露客户或收入。"
+            "uncertainty": "免费智能体的商业化路径未明，事实量较基线仍减少15.0，热度未必持续。",
+            "next_validation": "下月验证免费智能体是否进入收费或企业版，以及Naver Cloud AI工厂是否公布新客户。"
           },
           "expansion": {
-            "narrative": "亚太扩张本月以电信基建与渠道代理为主：VNPT与乐天Symphony合作建设下一代电信基础设施，腾讯云与Gravitation Consulting深化合作拓展日本市场；NAVER D2SF三度参投Kristin B轮，显示同一资本方在延续下注。",
+            "narrative": "腾讯云与Gravitation Consulting深化合作拓展日本市场，VNPT与乐天Symphony合作建设下一代电信基础设施，NAVER D2SF三度参投Kristin B轮。亚太扩张从直接设点转向借本地咨询与电信伙伴落地，合作深度替代覆盖广度。",
             "drivers": [
-              "VNPT与乐天Symphony合作建设下一代电信基础设施",
               "腾讯云与Gravitation Consulting深化合作拓展日本市场",
+              "VNPT与乐天Symphony合作建设下一代电信基础设施",
               "NAVER D2SF三度参投Kristin B轮"
             ],
-            "uncertainty": "合作多为框架性安排，事实量较基线少9.7，尚未见落地合同或收入披露。",
-            "next_validation": "下月验证VNPT与乐天Symphony是否公布建设节点，腾讯云日本合作是否出现具体客户或渠道签约。"
+            "uncertainty": "合作多为框架性安排，事实量较基线减少8.7，实际收入贡献尚不可见。",
+            "next_validation": "下月验证腾讯云日本合作是否出现具体客户或产品落地，VNPT项目是否进入部署阶段。"
           },
           "payments": {
-            "narrative": "拉美支付本月从扩张转向盈利与效率：Nubank上线AI Agents功能，并预计2031年前ROE超40%、启动回购；Jumia联手mylo在埃及推分期付款，Revolut在英国推出信用卡，增量集中在分期与信用卡而非新市场。",
+            "narrative": "Nubank上线AI Agents功能并预计2031年前ROE超40%、启动回购，Jumia联手mylo在埃及推分期付款，Revolut在英国推出信用卡。拉美支付从规模扩张转向盈利与AI服务化，事实量较基线减少46.7，融资与新品节奏明显放缓。",
             "drivers": [
               "Nubank上线AI Agents功能",
               "Nubank预计2031年前ROE超40%并启动回购",
               "Jumia联手mylo在埃及推分期付款"
             ],
-            "uncertainty": "事实量较基线少46.7，降温幅度最大，可能只是报道口径变化而非业务收缩。",
-            "next_validation": "下月验证Nubank AI Agents是否带来可披露的运营指标，以及埃及分期与Revolut信用卡是否扩至更多市场。"
+            "uncertainty": "Nubank的ROE目标为前瞻指引，AI Agents对收入的实际拉动尚未验证。",
+            "next_validation": "下月验证Nubank AI Agents是否披露用户或收入数据，埃及分期合作是否扩展至更多市场。"
           },
           "compliance": {
-            "narrative": "欧洲合规本月从立法转向执行与激励并行：欧盟竞争负责人承诺更多DMA与反垄断调查，AI脱衣应用禁令生效并设最高€35M罚款；法国则降低游戏税收抵免门槛并加码live ops支持，监管与产业扶持同步加码。",
+            "narrative": "欧盟AI脱衣应用禁令生效并设最高€35M罚款，欧盟竞争负责人承诺更多DMA与反垄断调查，法国降低游戏税收抵免门槛并加码live ops支持。欧洲监管从立法转向执法与产业激励并行，合规成本与补贴机会同时上升。",
             "drivers": [
-              "欧盟竞争负责人承诺更多DMA与反垄断调查",
               "欧盟AI脱衣应用禁令生效，最高罚€35M",
+              "欧盟竞争负责人承诺更多DMA与反垄断调查",
               "法国降低游戏税收抵免门槛并加码live ops支持"
             ],
-            "uncertainty": "调查承诺与禁令执行力度尚未见处罚案例，事实量较基线仅增6.7。",
-            "next_validation": "下月验证欧盟是否对具体平台启动DMA正式调查，以及AI脱衣禁令是否出现首笔罚款。"
+            "uncertainty": "DMA调查承诺尚未转化为具体案件，法国税收抵免的实际申请量未知。",
+            "next_validation": "下月验证欧盟是否对具体平台启动DMA调查，法国游戏税收抵免是否出现首批获批项目。"
           },
           "developer": {
-            "narrative": "全球开发者与创业生态本月转向存量优化：新加坡整合创业扶持入口但无新增资金，e27呼吁初创公司重估用户参与指标；比特币年内跌49.6%仍跑赢多家企业软件股，反映软件估值承压。",
+            "narrative": "新加坡整合创业扶持入口但无新增资金，e27呼吁初创公司重估用户参与指标，比特币年内跌49.6%仍跑赢多家企业软件股。开发者生态从补贴驱动转向效率与指标重估，事实量较基线减少23.0，融资与工具发布同步收缩。",
             "drivers": [
               "新加坡整合创业扶持入口但无新增资金",
               "e27呼吁初创公司重估用户参与指标",
               "比特币年内跌49.6%仍跑赢多家企业软件股"
             ],
-            "uncertainty": "事实量较基线少24.0，降温明显，但样本含比特币与短租等非开发者事件，口径可能偏宽。",
-            "next_validation": "下月验证新加坡整合入口是否配套新资金或补贴，以及企业软件估值是否继续跑输比特币。"
+            "uncertainty": "入口整合是否提升扶持效率尚无数据，指标重估可能只是短期叙事。",
+            "next_validation": "下月验证新加坡整合入口是否公布申请量或拨款数据，东南亚初创是否调整披露指标。"
           },
           "commerce": {
-            "narrative": "电商与物流本月向中东延伸：微信支付合作阿布扎比，沙特设港口物流公司；美国商户支持伊利诺伊州信用卡法案，Shopify发布产品更新，梅西百货高端业态销售领涨，增量集中在高端零售与支付合规。",
+            "narrative": "微信支付合作阿布扎比、沙特设港口物流公司，Shopify发布产品更新，梅西百货高端业态Bloomingdale's和Bluemercury销售领涨。电商与物流从规模扩张转向中东节点布局与高端业态分化，事实量较基线减少15.0。",
             "drivers": [
               "微信支付合作阿布扎比，沙特设港口物流公司",
-              "商户支持伊利诺伊州信用卡法案",
-              "Shopify发布产品更新"
+              "Shopify发布产品更新",
+              "梅西百货高端业态Bloomingdale's和Bluemercury销售领涨"
             ],
-            "uncertainty": "事实量较基线少15.0，中东动作多为合作与设立，尚未见货量或交易数据。",
-            "next_validation": "下月验证微信支付阿布扎比合作是否上线具体商户，沙特港口物流公司是否披露运营时间表。"
+            "uncertainty": "中东物流与支付合作多为框架协议，Shopify更新对商户留存的影响未量化。",
+            "next_validation": "下月验证微信支付阿布扎比合作是否上线具体商户，沙特港口物流公司是否公布运营时间表。"
           }
         },
         "theme_titles": {
-          "ai_infra": "韩国电信与平台联合推免费AI智能体，Naver Cloud重组AI工厂",
-          "expansion": "VNPT联手乐天Symphony建电信基建，腾讯云借Gravitation进日本",
-          "payments": "Nubank转推AI Agents与回购，拉美支付叙事让位于盈利",
-          "compliance": "欧盟加码DMA调查并执行AI脱衣应用禁令，法国下调游戏税收门槛",
-          "developer": "新加坡整合创业扶持入口却无新增资金，e27呼吁重估参与指标",
-          "commerce": "微信支付落地阿布扎比，沙特设港口物流公司，商户反信用卡法案"
+          "ai_infra": "韩国电信三强联合推免费AI智能体，Naver Cloud重组AI工厂",
+          "expansion": "腾讯云借Gravitation Consulting深化日本市场，VNPT联手乐天Symphony建电信基建",
+          "payments": "Nubank上线AI Agents并启动回购，Jumia联手mylo在埃及推分期",
+          "compliance": "欧盟AI脱衣应用禁令生效最高罚€35M，法国下调游戏税收抵免门槛",
+          "developer": "新加坡整合创业扶持入口但无新增资金，e27呼吁重估用户参与指标",
+          "commerce": "微信支付合作阿布扎比并设沙特港口物流公司，Shopify发布产品更新"
         }
       },
       "channel": "DeepSeek",
-      "generated_at": "2026-12-19 05:55"
+      "generated_at": "2026-12-19 14:00"
     }
   }
 }
