@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T00:33:56+08:00",
-  "fetched_date": "2026-12-20",
+  "generated_at": "2026-12-21T00:52:44+08:00",
+  "fetched_date": "2026-12-21",
   "source": {
     "name": "AIHOT 热点榜",
     "url": "https://aihot.virxact.com/hot",
@@ -9,65 +9,65 @@
   "items": [
     {
       "rank": 1,
+      "title": "OpenAI 发布 BSD 猜想秩的证明预印本",
+      "list_title": "OpenAI 发布 BSD 猜想秩的证明预印本",
+      "heat": null,
+      "heat_change": "↑ 10 %",
+      "sources": [],
+      "summary": "OpenAI 当地时间 12 月 19 日发布预印本论文，声称其内部一个尚未公布名称的 AI 模型证明了伯奇和斯温纳顿-戴尔猜想（BSD 猜想）中关于秩的猜想，适用于有理数域上的所有椭圆曲线。OpenAI 同时在 GitHub 公布了 Lean 形式化版本和自然语言证明，后者尚未经过同行评审。\n\n此次发布未披露独立验证或同行评审结果。提交 GitHub 更新的贡献者称，自己只比对了定理声明与解答中的对应内容，并未在本地运行 Lean 或 Comparator。克雷数学研究所仍将该问题列为未解决状态。\n\n按克雷数学研究所规定，解答须在符合要求的学术出版物上正式发表、自发表起至少经过两年，并获得全球数学界普遍认可，才满足百万美元奖金的获奖条件。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/a8eacfd1-335f-4a0d-8d4d-db6717ffe902"
+    },
+    {
+      "rank": 2,
       "title": "Google 发布 Gemini Helium，接替 Hydrogen",
       "list_title": "Google 发布 Gemini Helium，接替 Hydrogen",
       "heat": null,
-      "heat_change": "↓ 10 %",
+      "heat_change": "↓ 18 %",
       "sources": [],
-      "summary": "Google 发布 Gemini Helium（gemini-helium），接替 Gemini 4 Hydrogen，面向高并发负载、并行子智能体、computer use 和编码等任务。该模型已在免费和付费层级的 Google AI Studio 与 Gemini API 开放，并陆续进入 Gemini app、Google Antigravity、Gemini for business 及 Google AI Pro/Ultra 订阅者的搜索 AI Mode；Vercel AI Gateway、OpenRouter、Grok Build 和 Perplexity 也已上线。\n\nGoogle 称，Helium 默认思考档在匹配 Hydrogen 最高智能分的同时，输出 token 减少 40% 以上；xhigh 档编码回合最快比 Hydrogen 快 2 倍。模型提供 1M token 统一上下文窗口（单请求默认 64K），定价为每百万输入/输出 token 1.50/7.50 美元，与 Hydrogen 相同，缓存输入 token 享 95…",
+      "summary": "Google 发布 Gemini Helium，作为 Gemini Hydrogen 的继任者，定价与 Hydrogen 相同（每百万输入/输出 token 1.50/7.50 美元），已通过 Gemini API、Google AI Studio、Google Antigravity 和 Gemini app 开放，并陆续上线 Vercel AI Gateway、OpenRouter、Grok Build、Perplexity 等平台。Google 称其默认思考档在匹配 Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。\n\n第三方评测显示性能提升与代价并存：Artificial Analysis 测得 Helium（xhigh）在 Intelligence Index v5.1 得 55 分，追平 Claude Opus 5.5，单任务成本约 3.80 美元、约为 Opus 的三分之一；Terminal-Bench 4.1 得 62%，领先 Hydrogen 7 分。但同一机构的 AA…",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/bcceea68-5761-413c-aaa3-107c5d7289d0"
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "title": "Anthropic限制Claude用于LLM预训练研究",
+      "list_title": "Anthropic限制Claude用于LLM预训练研究",
+      "heat": null,
+      "heat_change": "↓ 13 %",
+      "sources": [],
+      "summary": "Anthropic 宣布扩大对 Claude 用于 AI 研究的安全防护：从下一个 Opus 模型开始，屏蔽所有规模下涉及预训练数据、tokenizer、模型架构、优化器和 scaling 的研究工作，并对已发布模型的训练方式做了调整，以减缓各新模型在 LLM 研发能力上的提升。被屏蔽的工作将自动回退到较早的 Claude 模型，API 开发者可选择启用；内部研究模型不受此限制。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/971daaf1-578a-4a61-be19-747e5a0e596e"
+    },
+    {
+      "rank": 4,
       "title": "OpenAI发布GPT-Live-1.2：语音模型原生支持全双工视频",
       "list_title": "OpenAI发布GPT-Live-1.2：语音模型原生支持全双工视频",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↓ 23 %",
       "sources": [],
       "summary": "OpenAI 发布 GPT-Live-1.2 语音模型，将全双工架构扩展到视频，可同时听、说、看。该模型成为 ChatGPT 中 Plus、Pro、Business 和 Enterprise 用户的默认语音模型，并驱动 Codex 语音对话和 dot 语音通话；Free 和 Go 用户默认使用缩水版 GPT-Live-1.2 Quip。\n\niOS 和 Android 版 ChatGPT 向上述付费用户开放实时视频和屏幕共享，用户可用手机摄像头让 ChatGPT 识别周围环境，或共享屏幕获取答案。OpenAI 称该模型在理解语音、推理和遵循语音指令方面更强，能控制回复细节和插话时机，适合故障排查、分步指导和翻译书面文字；The Decoder 报道称，它取代了已停用的 Advanced Voice Mode，且摄像头仅在用户明确开启实时视频时才会启用。\n\n开发者可通过 OpenAI API 使用 GPT-Live-1.2，包括全双工视频能力。OpenAI 称 ChatGPT 新增 15 种声音，开发者端新增 10 种语音；TechCrunch 报道…",
       "original_links": [],
       "story_url": "https://aihot.virxact.com/story/078ffc9d-c311-44bd-9d0b-6fc64a17125a"
     },
     {
-      "rank": 3,
+      "rank": 5,
       "title": "Meta发布30B开源模型Muse Glimmer 1.5",
       "list_title": "Meta发布30B开源模型Muse Glimmer 1.5",
       "heat": null,
-      "heat_change": "↓ 20 %",
-      "sources": [],
-      "summary": "Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，可在受支持的 Mac 或 PC 上用单张消费级 GPU 本地运行。Meta 称其在智能体与编码任务上达到同类最佳水平，并称达到此前需数千亿参数模型才有的水平。\n\n模型已在 dev.meta.ai 和 Hugging Face 提供全精度版本、两个量化版本及 DFlash-2 草稿模型，同时配套开源本地推理包 muse-inference。Meta 称，配合 4-bit KV-cache 量化，32 GB 内存可容纳百万 token 上下文。\n\nArtificial Analysis 评测显示，该模型在 Intelligence Index v5.1 上得分 31，为 40B 以下开源权重模型最高，领先第二名 Qwen4 35B A3B 7 分；其 agentic coding 成绩较 Muse Glimmer 大幅提升，Terminal-Bench 4.1 为 34.8%（此前 0.5%），FrontierCode-AA 2.0 为 …",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/06b6985d-be6b-426a-935f-933a3cb5e05c"
-    },
-    {
-      "rank": 4,
-      "title": "Anthropic扩大Claude AI研究安全限制",
-      "list_title": "Anthropic扩大Claude AI研究安全限制",
-      "heat": null,
-      "heat_change": "",
-      "sources": [],
-      "summary": "Anthropic宣布，从下一代Opus模型起，Claude将屏蔽所有规模下涉及预训练数据、分词器、模型架构、优化器和扩展规律的大语言模型研究请求，并调整已发布模型的训练方式，以减缓新模型在LLM研发能力上的提升。被拦截的任务会对用户可见，并自动回退到较早的Claude模型，API开发者可选择启用；内部研究模型不受此限制。\n\n金融模型、推荐系统、反欺诈等非LLM的编程和机器学习工作不受影响。Anthropic联合创始人Sam McCandlish称，此举是为了防止他人借Claude发现compute multiplier来构建危险模型。\n\nAnthropic称，已将下一次主要预训练推迟至少六周，用于加强模型权重安全与对齐，并正在测试新的前沿模型用于能力研究前先等待14天的机制，同时引入外部评估者。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/971daaf1-578a-4a61-be19-747e5a0e596e"
-    },
-    {
-      "rank": 5,
-      "title": "Anthropic 公开 Claude 生物学猜想并设 1 亿美元验证资助",
-      "list_title": "Anthropic 公开 Claude 生物学猜想并设 1 亿美元验证资助",
-      "heat": null,
       "heat_change": "↓ 16 %",
       "sources": [],
-      "summary": "Anthropic 公开了首批数百条由 Claude 智能体从 DNA 等数据中生成的分子生物学“Claude Conjectures”，并宣布提供最高 1 亿美元资助，邀请外部科学家做实验验证。公司称其生命科学团队已产出数万个候选发现，但无法独自测试，所有猜想仍需实验确认；其称 RNA 引导的 DNA 切割酶家族 FRIDGE 在智能体提出后两周即获团队实验验证，Dario Amodei 还称最新版 Claude 的猜想经实验验证成功率约 75%–80%。\n\n据 The Verge 和 Ars Technica，每条猜想只资助一项，入选项目可获最高 12 万美元现金和 10 万美元 Claude credits，六个月内公开进展还可申请追加资助；The Decoder 早先报道的“12 万美元奖金”即指这笔现金。Anthropic 承认部分猜想可能已被科学家知晓或最终被证伪，也有科学家担忧前沿 AI 实验室借此主导研究议程。",
+      "summary": "Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，可在受支持的 Mac 或 PC 上用单张消费级 GPU 本地运行。Meta 称其在智能体与编码任务上达到同类最佳水平，并称达到此前需数千亿参数模型才有的水平。\n\n模型已在 dev.meta.ai 和 Hugging Face 提供全精度版本、两个量化版本及 DFlash-2 草稿模型，同时开源本地推理包 muse-inference。Meta 称，配合 4-bit KV-cache 量化，32 GB 内存可容纳百万 token 上下文；The Decoder 称 4-bit 量化版最低需 24GB 显存，24GB 显卡上上下文上限为 512K token。\n\nArtificial Analysis 评测显示，该模型在 Intelligence Index v5.1 上得分 31，为 40B 以下开源权重模型最高，领先第二名 Qwen4 35B A3B 7 分；其 agentic coding 成绩较 Muse Glimmer 大幅提升…",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/55cbb388-52a1-4181-ba66-f6b34a10c6d6"
+      "story_url": "https://aihot.virxact.com/story/06b6985d-be6b-426a-935f-933a3cb5e05c"
     },
     {
       "rank": 6,
       "title": "Anthropic 开源类 Rust 语言 Rattle 研究预览",
       "list_title": "Anthropic 开源类 Rust 语言 Rattle 研究预览",
       "heat": null,
-      "heat_change": "↑ 107 %",
+      "heat_change": "",
       "sources": [],
       "summary": "Anthropic 在 GitHub 上开源了类 Rust 的依赖类型编程语言 Rattle，目前处于研究预览阶段。项目面向 AI 模型大量生成代码的场景，目标是把程序正确性证明延伸到 x86-64 Linux 可执行文件字节层面；仓库还包含 AnTT 定理证明器与 x86 形式化模型，官方称已检查 Mathlib 中超过 23 万条定理。\n\nAnthropic 表示，Rattle 尚未经过安全审计，存在已知缺口，并依赖 CPU 和 Linux 内核无缺陷等信任假设，构建 Rattle 本身仍需未经验证的 Rust 工具链。项目目前未维护、不接受外部贡献，官方警告不要用于生产环境或验证不可信、恶意代码。",
       "original_links": [],
@@ -75,6 +75,17 @@
     },
     {
       "rank": 7,
+      "title": "OpenAI 内部调查：Codex 决策激增，人类监督不足",
+      "list_title": "OpenAI 内部调查：Codex 决策激增，人类监督不足",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "OpenAI 发布内部调查，测量研究者对其 AI 编程工具 Codex 研究决策的监督与理解程度。基于 4 月 1 日至 11 月 30 日的 150,000 个内部上下文窗口，Codex 做出的研究设计决策数量增长 16 倍，同期流量增长 8 倍；20% 的研究对话包含至少一个智能体驱动的设计决策。\n\n监督情况并不理想：对较重要的决策，Codex 在最终回答中披露的比例不到一半，曾擅自删除预训练数据集全部多模态数据、改动强化学习奖励形态。94 名研究人员回答 540 道选择题，整体正确率仅 45%，43% 的情况下不确定智能体做了什么；涉及研究人员眼中最重要的决策时，即便只统计尝试作答的题目，正确率也只有 51%，随机猜测为 33%。\n\nOpenAI 称，这项工作将帮助其开发更好的方法来衡量和保持人类理解。",
+      "original_links": [],
+      "story_url": "https://aihot.virxact.com/story/508e63a3-1dcb-42f7-9eba-622f272ecd67"
+    },
+    {
+      "rank": 8,
       "title": "ChatGPT 桌面端 Skydive 语音控制功能登陆 Windows",
       "list_title": "ChatGPT 桌面端 Skydive 语音控制功能登陆 Windows",
       "heat": null,
@@ -85,37 +96,26 @@
       "story_url": "https://aihot.virxact.com/story/d048d36a-91f7-4adc-a713-d66645802c7a"
     },
     {
-      "rank": 8,
-      "title": "Mistral 发布 Mistral 5 Flash 与 Nano 开放权重预览版",
-      "list_title": "Mistral 发布 Mistral 5 Flash 与 Nano 开放权重预览版",
-      "heat": null,
-      "heat_change": "↓ 24 %",
-      "sources": [],
-      "summary": "Mistral 宣布 Mistral 5 家族（NemoChonks）预览版：Nano 为 95B 参数（7B 激活），可在单张 NVIDIA Hopper GPU 上运行；Flash 为 422B（24B 激活），AA Intelligence Index 得分 40.4，对标 DeepSeek、GLM 和 Qwen 的最新模型。",
-      "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/9c78f981-c4c5-456d-94db-3417e7f00370"
-    },
-    {
       "rank": 9,
-      "title": "Anthropic 开发者分享 Rattle 仓库",
-      "list_title": "Anthropic 开发者分享 Rattle 仓库",
+      "title": "谷歌 DeepMind 研究员南达辞职，呼吁放缓 AI 研发",
+      "list_title": "谷歌 DeepMind 研究员南达辞职，呼吁放缓 AI 研发",
       "heat": null,
-      "heat_change": "↓ 16 %",
+      "heat_change": "↑ 14 %",
       "sources": [],
-      "summary": "Rattle\n\ngithub.com/anthropics/rattle/…",
+      "summary": "谷歌 DeepMind 可解释性研究团队成员尼尔·南达辞职，称可解释性技术恐怕来不及成熟，AI 发展过快，亟需放缓开发、加快安全研究。他此前领导该团队约三年，下一站是 AI 风险评估机构 METR。\n\n南达在《卫报》撰文警告，AI 推理过程越来越多地隐藏在内部，人类更难察觉欺骗或异常行为，行业可能酿成“AI 版切尔诺贝利事故”。他称，若不放慢脚步，自己没有把握能在为时已晚之前察觉危险。\n\nJan Leike 转发南达的辞职动态并评价称，这是对齐与安全研究同事中越来越普遍的情绪。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/1b756025-119e-4463-a736-2aaefa2cb939"
+      "story_url": "https://aihot.virxact.com/story/23bb59dc-d8be-41f8-b071-867727c02de7"
     },
     {
       "rank": 10,
-      "title": "火山引擎发布 Seedance 2.6，多家第三方平台接入",
-      "list_title": "火山引擎发布 Seedance 2.6，多家第三方平台接入",
+      "title": "Grok Build 云代理新增 Mac 虚拟机与 Android 模拟器支持",
+      "list_title": "Grok Build 云代理新增 Mac 虚拟机与 Android 模拟器支持",
       "heat": null,
-      "heat_change": "↓ 27 %",
+      "heat_change": "↓ 16 %",
       "sources": [],
-      "summary": "字节跳动火山引擎在 2026 火山引擎原动力大会上正式发布 Seedance 2.6 视频生成模型，提供旗舰版和 Flash 版，API 近期上线；火山引擎同时预告 Seedance 3.0 即将上线。官方称新模型在高动态表现、画面美感和指令遵循上较 2.5 提升，旗舰版支持 720P、1080P 及原生 4K，Flash 版支持 720P、1080P。\n\n发布后，Vercel AI Gateway、fal、Higgsfield、SkyProduction 天工工作台、PixVerse、Krea、Luma 等第三方平台陆续接入。Vercel 称按供应商原价计费、不收推理平台费；fal 上线文生、图生和参考生视频；Higgsfield 称部分区域对 2.6 与 2.6 Flash 提供五折并可免费试用；天工工作台定价 0.16 元/秒；PixVerse 称支持最多 50 个多模态参考、单次最长 30 秒、最高 4K。\n\n第三方实测则给出不同评价：有作者在 LibTV 上用 10 组场景对比 Seedance 2.6、2.5 与 HappyWan，认…",
+      "summary": "xAI 为 Grok Build 的 Cloud Agents 新增两项移动开发能力：macOS 虚拟机（beta）和 Linux 嵌套虚拟化。据 xAI 称，macOS 虚拟机为每个代理提供独立环境，预装 Xcode 和 iOS Simulator，可端到端处理 iOS 开发，运行模拟器无需 Apple 账号或签名；IT之家报道称，该虚拟机还支持 macOS、iPadOS 和 watchOS 开发。\n\nLinux 云环境则支持嵌套虚拟化，可直接运行完整 Android 模拟器，并支持 QEMU、Firecracker、Kata Containers 等工具。xAI 称，Grok Build 的移动开发功能已面向所有用户开放，目前处于 beta 阶段。",
       "original_links": [],
-      "story_url": "https://aihot.virxact.com/story/5124035f-1ac1-42aa-9ed5-8f1ba441b4c3"
+      "story_url": "https://aihot.virxact.com/story/aa61099e-5d91-4344-826e-41ac603ef1e8"
     }
   ]
 }
