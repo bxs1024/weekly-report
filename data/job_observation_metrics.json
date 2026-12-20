@@ -1,15 +1,15 @@
 {
-  "observed_at": "2026-12-20T13:52:41.797308+08:00",
+  "observed_at": "2026-12-21T05:24:56.859553+08:00",
   "source_count": 3,
-  "raw_count": 50,
+  "raw_count": 32,
   "source_stats": {
     "Grab Jobs": {
       "method": "jobs_snapshot",
       "region": "亚太",
-      "status": "ok",
-      "fetch_status": "success",
+      "status": "failed",
+      "fetch_status": "failed",
       "count": 0,
-      "inventory_count": 18,
+      "inventory_count": 0,
       "signal_count": 0,
       "added_count": 0,
       "removed_count": 0,
