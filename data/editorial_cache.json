@@ -1335,108 +1335,108 @@
       "generated_at": "2026-12-13 22:11"
     },
     "weekly:2026-W51": {
-      "input_hash": "0def132298aefdf9ed0200148789c1188bc2d4cff12f5f1fbc7d895fc9ea2eda",
+      "input_hash": "d9d4fc8e7466bfed92516e6da312a441e461ebef50f4bc1d48bcd8f6f6489b23",
       "editorial": {
-        "editorial_title": "韩国算力补贴绑定使用量，拉美银行上线AI智能体",
-        "mainline": "韩国政府把GPU补贴与AI使用量挂钩，本土平台获得政策性算力支持，但广告主业同时面临AI助手分流；拉美数字银行开始把AI智能体嵌入核心服务。两条线索指向同一判断：算力与AI能力正从采购项变为绑定使用量的运营资产，出海BD需重新评估与本地平台、金融机构的合作切入点。",
+        "editorial_title": "算力补贴绑定使用量，支付与云同步出海",
+        "mainline": "韩国把GPU补贴直接挂钩AI使用量，本土平台在政策性算力与广告收入承压之间重新定位；同时腾讯云、微信支付在中东同步落子，云与支付基建的出海窗口正在打开。",
         "themes": {
-          "ai_infra": "韩国政府将GPU补贴与AI使用量绑定，本土平台获得政策性算力支持；Naver Cloud同步重组并扩展AI工厂业务，Databricks则主张企业上下文需全公司统筹。算力采购正从一次性投入转向按使用量结算的运营模式，云合作窗口随之打开。",
-          "expansion": "越南VNPT与乐天Symphony合作建设下一代电信基础设施，东南亚运营商开始引入日本Open RAN供应商；腾讯云则借Gravitation Consulting深化日本市场拓展。5G与云网设备供应链出现新的合作窗口，中资云厂商正以本地咨询商为跳板进入日韩市场。",
-          "payments": "Nubank把AI Agents嵌入数字银行服务，Revolut在英国推出信用卡，Klover将BNPL拓展至结账页外场景，Ribbit Capital拟募资15亿美元设三只新基金。拉美与欧洲数字银行正从获客转向服务自动化，AI客服、风控与自动化供应商的金融科技合作窗口随之打开。",
-          "developer": "e27呼吁初创公司重估用户参与指标，并解析越南初创海外注册控股架构；东南亚短租市场客流增速超过游客增速，比特币年内跌49.6%仍跑赢多家企业软件股。用户增长范式正在转向，SaaS与消费应用的获客成本核算逻辑面临调整。",
-          "compliance": "法国降低游戏税收抵免门槛并加码live ops支持，利好中小工作室与运营服务商；Aurascape获5500万美元扩展企业AI安全平台，Nacha推出新措施打击ACH欺诈。欧洲与盟友先行制定AI规则而美中缺席，合规与安全投入正从成本项变为市场准入前提。",
-          "commerce": "微信支付合作阿布扎比并在沙特设立港口物流公司，中东数字支付与物流基建同步推进；Shopify支持按订单查看税务交易费用，Meta与Adobe发布假日购物早期数据。海湾市场的支付与供应链合作窗口正在打开，商户侧税务与履约透明度成为新竞争点。"
+          "ai_infra": "韩国以GPU补贴绑定AI使用量，本土平台获得政策性算力支持，但投资者同时警告AI助手正在侵蚀Naver和Kakao的广告收入。Naver Cloud重组并扩展AI工厂业务，Databricks则主张企业上下文需全公司统筹建设，算力采购与云合作机会随之显现。",
+          "expansion": "腾讯云在中东一次合作四家企业，带动本地数据中心与集成商采购需求；越南VNPT与乐天Symphony合作建设下一代电信基础设施，NAVER D2SF三度参投Kristin B轮。亚太厂商正以合作与资本双线切入区域基建。",
+          "payments": "Nubank上线AI Agents功能，把智能体引入数字银行服务；Revolut在英国推出信用卡，Klover将BNPL拓展至结账页外场景，Ribbit Capital拟募资15亿美元设三只新基金。拉美与欧洲的金融科技正从渠道扩张转向AI客服、风控与自动化供应商合作。",
+          "developer": "e27呼吁初创公司重估用户参与指标，东南亚短租市场客流增速超过游客增速，获客成本核算逻辑面临调整；Resquad AI推出阿拉伯语vibe coding平台，比特币年内跌49.6%仍跑赢多家企业软件股，开发者生态的估值锚正在移动。",
+          "compliance": "法国降低游戏税收抵免门槛并加码live ops支持，利好中小工作室与运营外包服务商；Nacha推出新措施打击ACH欺诈，Aurascape获5500万美元扩展企业AI安全平台，欧洲与盟友先行制定AI规则而美中缺席，合规与安全投入正在前置。",
+          "commerce": "微信支付合作阿布扎比并在沙特设立港口物流公司，中东数字支付与物流基建同步推进；Meta与Adobe发布假日购物早期数据，Shopify支持按订单查看税务交易费用，商户侧的结算与履约工具正在细化。"
         },
         "theme_titles": {
           "ai_infra": "韩国GPU补贴挂钩使用量，Naver Cloud重组AI工厂",
-          "expansion": "越南电信引入日本Open RAN，腾讯云借咨询商进日本",
-          "payments": "Nubank上线AI智能体，Revolut英国推信用卡",
-          "developer": "东南亚创投重估用户参与指标，越南控股架构受关注",
-          "compliance": "法国降低游戏税收抵免门槛，AI安全平台获5500万美元",
-          "commerce": "微信支付合作阿布扎比，沙特设港口物流公司"
+          "expansion": "腾讯云中东连签四家，VNPT联手乐天建电信基建",
+          "payments": "Nubank上线AI Agents，拉美数字银行转向智能体",
+          "developer": "东南亚创投重估用户参与指标，阿拉伯语vibe coding平台出现",
+          "compliance": "法国降低游戏税收抵免门槛，欧洲先行制定AI规则",
+          "commerce": "微信支付落地阿布扎比，沙特设港口物流公司"
         }
       },
       "channel": "DeepSeek",
-      "generated_at": "2026-12-20 05:14"
+      "generated_at": "2026-12-20 13:58"
     },
     "monthly:2026-12": {
-      "input_hash": "b0d65af3283443c8c33205b593a668d79d2633cfe2666f4a235b1cab9bdd6228",
+      "input_hash": "d2514f5f9ebb52f77e58c4d009c581929bae3f067ae8c48754adc59eb3164ce6",
       "editorial": {
-        "editorial_title": "AI基建独撑，支付与开发者生态退潮",
-        "mainline": "上月多条赛道同步扩张，本月结构明显收窄：AI与云基础设施仍是唯一维持三位数事实量的方向，韩国以GPU补贴挂钩使用量推动全民AI落地，Naver Cloud重组AI工厂业务；与此同时，拉美支付与全球开发者生态事实量分别较基线减少46.7和22.0，降温集中在融资与产品发布节奏。判断：资源正从广撒网式扩张向少数基础设施与合规能力集中，出海BD的窗口在亚太AI基建与欧洲合规，而非支付和开发者工具。",
+        "editorial_title": "AI基建承压，支付降温，合规加码",
+        "mainline": "上月亚太AI与云基础设施仍在扩张，本月事实量较基线回落17.3个，韩国“Everyone's AI”日活达203万、GPU补贴挂钩使用量，Naver Cloud重组扩展AI工厂，显示补贴驱动与商业化压力并存。与此同时，拉美支付金融科技事实量较基线腰斩，Nubank转向AI Agents与回购，Jumia在埃及推分期，扩张节奏明显放缓。判断：亚太AI基建进入补贴换规模的验证期，支付金融科技从铺量转向存量经营。",
         "themes": {
           "ai_infra": {
-            "narrative": "韩国“Everyone's AI”日活达203万，GPU补贴与使用量挂钩，把算力补贴从建设端转向调用端；Naver Cloud同步重组扩展AI工厂业务，Databricks则主张企业上下文需全公司统筹建设。补贴机制与组织方式同时变化，指向AI基建从铺算力转向拼使用率。",
+            "narrative": "韩国“Everyone's AI”日活达203万，GPU补贴与使用量挂钩；Naver Cloud重组扩展AI工厂业务。投资者警告AI助手威胁Naver和Kakao广告收入，Databricks主张企业上下文需全公司统筹。",
             "drivers": [
-              "韩国GPU补贴与使用量挂钩",
+              "韩国“Everyone's AI”日活203万，GPU补贴挂钩使用量",
               "Naver Cloud重组扩展AI工厂业务",
-              "Databricks主张企业上下文需全公司统筹建设"
+              "投资者警告AI助手威胁Naver和Kakao广告业务"
             ],
-            "uncertainty": "投资者警告AI助手威胁Naver和Kakao广告业务，使用量增长未必转化为平台收入。",
-            "next_validation": "下月验证GPU补贴是否带来可计费的调用量增长，以及Naver Cloud重组后AI工厂订单是否落地。"
+            "uncertainty": "补贴挂钩使用量能否转化为付费收入尚不明确，广告业务受AI助手冲击的幅度未量化。",
+            "next_validation": "下月验证Naver Cloud AI工厂是否披露新增客户或收入，以及“Everyone's AI”日活是否在补贴调整后维持。"
           },
           "expansion": {
-            "narrative": "腾讯云与Gravitation Consulting深化合作拓展日本市场，VNPT与乐天Symphony合作建设下一代电信基础设施，NAVER D2SF三度参投Kristin B轮。扩张动作从单点投资转向本地伙伴绑定，电信与云基建成为亚太出海的主要载体。",
+            "narrative": "腾讯云与4家中东企业合作，德盟机器人获数亿元融资；VNPT与乐天Symphony合作建设下一代电信基础设施。NAVER D2SF三度参投Kristin B轮，Kakao Games发布年终大更新。",
             "drivers": [
-              "腾讯云与Gravitation Consulting深化合作拓展日本市场",
+              "腾讯云合作4家中东企业，德盟机器人获数亿元融资",
               "VNPT与乐天Symphony合作建设下一代电信基础设施",
               "NAVER D2SF三度参投Kristin B轮"
             ],
-            "uncertainty": "合作多为框架性协议，尚无收入或客户规模数据佐证落地深度。",
-            "next_validation": "下月验证腾讯云日本合作是否出现具体客户或收入披露，VNPT与乐天项目是否进入建设阶段。"
+            "uncertainty": "中东合作与越南电信基建的落地节奏未披露，参投轮次是否带来后续业务协同不明。",
+            "next_validation": "下月验证腾讯云中东合作是否公布具体项目或收入贡献，VNPT与乐天Symphony是否进入部署阶段。"
           },
           "payments": {
-            "narrative": "Nubank上线AI Agents功能并预计2031年前ROE超40%、启动回购，Jumia联手mylo在埃及推分期付款，Revolut在英国推出信用卡。支付赛道本月事实量较基线减少46.7，动作集中在头部机构的AI化与盈利指引，而非新市场扩张。",
+            "narrative": "Nubank上线AI Agents功能，预计2031年前ROE超40%并启动回购；Jumia联手mylo在埃及推分期付款，Revolut在英国推出信用卡。拉美支付事实量较基线腰斩，扩张转向存量经营。",
             "drivers": [
               "Nubank上线AI Agents功能",
               "Nubank预计2031年前ROE超40%并启动回购",
               "Jumia联手mylo在埃及推分期付款"
             ],
-            "uncertainty": "Nubank的ROE目标为前瞻指引，AI Agents对收入的实际贡献尚未披露。",
-            "next_validation": "下月验证Nubank AI Agents是否披露用户或交易数据，以及拉美支付新增融资是否继续收缩。"
+            "uncertainty": "Nubank的ROE目标与回购能否兑现存疑，Jumia埃及分期规模未披露。",
+            "next_validation": "下月验证Nubank AI Agents是否带来可量化用户或收入变化，Jumia埃及分期是否扩展至更多市场。"
           },
           "compliance": {
-            "narrative": "欧盟AI脱衣应用禁令生效、最高罚€35M，欧盟竞争负责人承诺更多DMA与反垄断调查，法国降低游戏税收抵免门槛并加码live ops支持。监管从立法转向执法与补贴调整并行，欧洲合规成本上升但游戏扶持出现松动。",
+            "narrative": "欧盟竞争负责人承诺更多DMA与反垄断调查，AI脱衣应用禁令生效、最高罚€35M；Extension AI加入Kakao、Toss漏洞赏金计划，法国降低游戏税收抵免门槛并加码live ops支持。",
             "drivers": [
-              "欧盟AI脱衣应用禁令生效，最高罚€35M",
               "欧盟竞争负责人承诺更多DMA与反垄断调查",
+              "欧盟AI脱衣应用禁令生效，最高罚€35M",
               "法国降低游戏税收抵免门槛并加码live ops支持"
             ],
-            "uncertainty": "DMA调查仍为承诺阶段，实际立案对象与时间表未明确。",
-            "next_validation": "下月验证欧盟是否对具体平台启动DMA调查，以及法国税收抵免调整是否落地为可申请细则。"
+            "uncertainty": "DMA调查是否转化为实际处罚未定，法国税收抵免调整对游戏出海的实际拉动待观察。",
+            "next_validation": "下月验证欧盟是否对具体平台启动DMA正式调查，法国游戏税收抵免是否出现新增申请案例。"
           },
           "developer": {
-            "narrative": "新加坡整合创业扶持入口但无新增资金，e27呼吁初创公司重估用户参与指标，比特币年内跌49.6%仍跑赢多家企业软件股。开发者与平台生态事实量较基线减少22.0，扶持从增量资金转向流程整合，估值参照系也在重估。",
+            "narrative": "e27呼吁初创公司重估用户参与指标，新加坡整合创业扶持入口但无新增资金；比特币年内跌49.6%仍跑赢多家企业软件股，东南亚短租客流增速超游客增速。开发者生态事实量较基线下降22.7个。",
             "drivers": [
-              "新加坡整合创业扶持入口但无新增资金",
               "e27呼吁初创公司重估用户参与指标",
+              "新加坡整合创业扶持入口但无新增资金",
               "比特币年内跌49.6%仍跑赢多家企业软件股"
             ],
-            "uncertainty": "入口整合可能只是行政简化，未必反映扶持力度下降。",
-            "next_validation": "下月验证新加坡是否推出新增资金或补贴，以及开发者工具类融资是否继续低于基线。"
+            "uncertainty": "新加坡整合入口无新增资金，对初创的实际支持力度不明；短租客流增速能否持续未验证。",
+            "next_validation": "下月验证新加坡整合入口是否配套新资金或政策，东南亚短租客流增速是否延续。"
           },
           "commerce": {
-            "narrative": "微信支付合作阿布扎比、沙特设港口物流公司，商户支持伊利诺伊州信用卡法案，Shopify发布产品更新，梅西百货高端业态销售领涨。电商与物流事实量较基线减少15.0，动作集中在支付通道与高端零售，而非规模扩张。",
+            "narrative": "微信支付合作阿布扎比，沙特设港口物流公司；商户支持伊利诺伊州信用卡法案，Shopify发布产品更新，梅西百货高端业态Bloomingdale's和Bluemercury销售领涨。电商物流事实量较基线下降15.7个。",
             "drivers": [
               "微信支付合作阿布扎比，沙特设港口物流公司",
               "商户支持伊利诺伊州信用卡法案",
-              "Shopify发布产品更新"
+              "Shopify发布产品更新，可验证其产品、平台或生态能力发生变化"
             ],
-            "uncertainty": "伊利诺伊州信用卡法案的商户立场能否影响立法结果尚不明确。",
-            "next_validation": "下月验证微信支付阿布扎比合作是否上线具体商户场景，以及伊利诺伊州法案是否进入表决。"
+            "uncertainty": "微信支付阿布扎比合作与沙特港口物流公司的落地规模未披露，伊利诺伊州法案走向不明。",
+            "next_validation": "下月验证微信支付阿布扎比合作是否上线具体商户场景，沙特港口物流公司是否公布运营时间表。"
           }
         },
         "theme_titles": {
-          "ai_infra": "韩国GPU补贴挂钩使用量，Naver Cloud重组AI工厂",
-          "expansion": "腾讯云借Gravitation进日本，VNPT联手乐天建电信基建",
-          "payments": "Nubank上线AI Agents，拉美支付事实量较基线减半",
-          "compliance": "欧盟AI脱衣应用禁令生效，DMA调查承诺加码",
-          "developer": "新加坡整合创业扶持入口但无新增资金，开发者生态降温",
-          "commerce": "微信支付合作阿布扎比，Shopify更新产品能力"
+          "ai_infra": "韩国AI补贴挂钩GPU使用量，Naver Cloud重组扩AI工厂",
+          "expansion": "腾讯云中东合作4家企业，VNPT与乐天Symphony建电信基建",
+          "payments": "Nubank上线AI Agents并启动回购，Jumia埃及推分期",
+          "compliance": "欧盟承诺更多DMA调查，AI脱衣应用禁令生效罚€35M",
+          "developer": "e27呼吁重估用户参与指标，新加坡整合创业扶持入口",
+          "commerce": "微信支付合作阿布扎比，沙特设港口物流公司"
         }
       },
       "channel": "DeepSeek",
-      "generated_at": "2026-12-20 05:14"
+      "generated_at": "2026-12-20 13:58"
     }
   }
 }
