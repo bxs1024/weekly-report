@@ -1,53 +1,85 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>全球互联网百晓生 · 事件流</title>
-  <subtitle>高价值事件推送，日报日期：2026-12-20</subtitle>
+  <subtitle>高价值事件推送，日报日期：2026-12-21</subtitle>
   <id>tag:weekly-report,2026:main</id>
-  <updated>2026-12-20T21:30:37Z</updated>
+  <updated>2026-12-21T06:56:03Z</updated>
   <link href="https://bxs1024.github.io/weekly-report/" rel="alternate"/>
   <link href="feed.xml" rel="self" type="application/atom+xml"/>
   <author><name>Global Internet Intelligence Station</name></author>
   <rights>CC BY-NC 4.0</rights>
 
   <entry>
-    <title>Beltone VC以风险债融资支持qlub</title>
-    <link href="https://www.wamda.com/2026/12/beltone-venture-capital-backs-qlub-venture-debt-financing"/>
-    <id>tag:weekly-report,2026:event-887e7558</id>
-    <published>2026-12-20T00:00:00Z</published>
-    <updated>2026-12-20T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Beltone Venture Capital backs qlub with venture debt financing&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;中东风投Beltone Venture Capital以风险债形式向餐饮支付平台qlub提供融资&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;中东餐饮支付赛道获风险债支持，区域支付基础设施与商户收单合作机会增加&lt;/p&gt;&lt;p&gt;标签：资金流向 | 类型：funding | 地区：中东 | 来源：WAMDA&lt;/p&gt;</summary>
+    <title>Von Dutch两年营收从$25M增至$350M</title>
+    <link href="https://www.modernretail.co/operations/how-von-dutchs-new-owners-took-the-brand-from-25-million-to-350-million-in-2-years/?utm_campaign=modernretaildis&amp;utm_medium=rss&amp;utm_source=general-rss"/>
+    <id>tag:weekly-report,2026:event-c6ad2055</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;How Von Dutch’s new owners took the brand from $25 million to $350 million in 2 years&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;Von Dutch新股东在两年内将品牌规模从2500万美元做到3.5亿美元，通过运营与渠道扩张实现增长。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;全球服饰品牌Von Dutch两年规模增长14倍，品牌运营与电商渠道能力成为估值杠杆&lt;/p&gt;&lt;p&gt;标签：背景补充 | 类型：strategy | 地区：全球 | 来源：Modern Retail&lt;/p&gt;</summary>
   </entry>
   <entry>
-    <title>FTC与DOJ要求AI反向收购雇佣须提交并购申报</title>
-    <link href="https://thenextweb.com/news/ftc-doj-reverse-acquihires-hsr-merger-filing"/>
-    <id>tag:weekly-report,2026:event-758aa02a</id>
-    <published>2026-12-20T00:00:00Z</published>
-    <updated>2026-12-20T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;FTC and DOJ say AI ‘reverse acquihires’ now need a merger filing&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;美国FTC与DOJ明确AI领域“反向收购雇佣”（reverse acquihire）交易需按并购规则提交HSR申报&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;北美AI人才收购监管收紧，大厂挖角式并购交易结构与合规成本将上升&lt;/p&gt;&lt;p&gt;标签：警示信号 | 类型：strategy | 地区：欧洲 | 来源：The Next Web&lt;/p&gt;</summary>
+    <title>印度占星App借助AI超越约会App</title>
+    <link href="https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"/>
+    <id>tag:weekly-report,2026:event-5f1b3b5c</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;In India, astrology apps have overtaken dating apps, with a boost from AI&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;TechCrunch报道印度占星类App下载量与活跃度已超过约会类App，AI功能成为主要增长推手&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;印度消费AI应用赛道出现结构性迁移，占星类App的AI化带来本地化模型与支付变现合作机会&lt;/p&gt;&lt;p&gt;标签：合作机会 | 类型：industry_report | 地区：亚太 | 来源：TechCrunch&lt;/p&gt;</summary>
   </entry>
   <entry>
-    <title>Meta发布单GPU可跑的编程模型Muse Glimmer 1.5</title>
-    <link href="https://thenextweb.com/news/meta-muse-glimmer-1-5-open-weight-coding-model-single-gpu"/>
-    <id>tag:weekly-report,2026:event-40ec6f0c</id>
-    <published>2026-12-20T00:00:00Z</published>
-    <updated>2026-12-20T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Meta releases Muse Glimmer 1.5, a free coding model for one consumer&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;Meta发布开源权重编程模型Muse Glimmer 1.5，可在单张消费级GPU上运行&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;Meta推出低门槛开源编程模型，降低AI编程工具部署成本，开发者工具与边缘AI推理硬件生态受益&lt;/p&gt;&lt;p&gt;标签：合作机会 | 类型：strategy | 地区：欧洲 | 来源：The Next Web&lt;/p&gt;</summary>
+    <title>e27讨论创作者带货的客户归属问题</title>
+    <link href="https://e27.co/when-creators-become-your-sales-force-who-owns-the-customer-20261217/"/>
+    <id>tag:weekly-report,2026:event-f7df106a</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;When creators become your sales force, who owns the customer?&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;e27刊发评论文章，讨论创作者成为销售渠道后客户归属权与数据所有权的争议。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;东南亚创作者电商渠道崛起，客户数据归属争议影响CRM与营销技术采购决策&lt;/p&gt;&lt;p&gt;标签：背景补充 | 类型：other | 地区：东南亚 | 来源：e27 东南亚科技产业分析&lt;/p&gt;</summary>
   </entry>
   <entry>
-    <title>病毒视频显示GPT-6.3 Astra可被用作间谍工具</title>
-    <link href="https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents"/>
-    <id>tag:weekly-report,2026:event-8dbb3fd3</id>
-    <published>2026-12-20T00:00:00Z</published>
-    <updated>2026-12-20T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Viral clips turn GPT-6.3 Astra into a spy tool, and some of it holds up&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;网络流传的病毒式短视频展示GPT-6.3 Astra被用于提取隐私信息、还原碎纸文件等间谍式用途，部分演示被验证确实可行&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;北美AI大模型能力外溢至隐私窃取场景，AI安全合规与数据防泄漏需求将上升&lt;/p&gt;&lt;p&gt;标签：警示信号 | 类型：other | 地区：欧洲 | 来源：The Next Web&lt;/p&gt;</summary>
+    <title>新加坡民众看好2027经济但忧AI抢岗</title>
+    <link href="https://www.techinasia.com/news/singaporeans-expect-2027-cost-ai-job-fears"/>
+    <id>tag:weekly-report,2026:event-cb8dde53</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Singaporeans expect better 2027 despite cost, AI job fears&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;调查显示新加坡民众对2027年经济预期改善，但对生活成本与AI冲击就业仍存担忧&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;新加坡AI就业焦虑上升，将带动企业AI技能培训与劳动力转型服务采购需求&lt;/p&gt;&lt;p&gt;标签：背景补充 | 类型：industry_report | 地区：亚太 | 来源：Tech in Asia&lt;/p&gt;</summary>
   </entry>
   <entry>
-    <title>Resquad AI推出阿拉伯语vibe coding平台</title>
-    <link href="https://www.wamda.com/2026/12/resquad-ai-launches-arabic-vibe-coding-platform"/>
-    <id>tag:weekly-report,2026:event-432ddcfa</id>
-    <published>2026-12-20T00:00:00Z</published>
-    <updated>2026-12-20T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Resquad AI launches Arabic-first vibe coding platform&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;中东AI公司Resquad AI推出阿拉伯语优先的vibe coding编程平台&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;中东本地化AI编程工具落地，阿拉伯语开发者生态与本地AI应用合作机会显现&lt;/p&gt;&lt;p&gt;标签：合作机会 | 类型：strategy | 地区：中东 | 来源：WAMDA&lt;/p&gt;</summary>
+    <title>预测三星2027年AI存储反超SK海力士</title>
+    <link href="https://www.techinasia.com/news/samsung-forecast-top-sk-hynix-ai-memory-2027"/>
+    <id>tag:weekly-report,2026:event-ae659d01</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Samsung forecast to top SK hynix in AI memory in 2027&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;机构预测三星将在2027年AI存储芯片领域反超SK海力士，重夺市场份额领先地位&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;AI存储供应链格局或于2027年生变，HBM采购方需提前评估双供应商策略与议价空间&lt;/p&gt;&lt;p&gt;标签：背景补充 | 类型：industry_report | 地区：亚太 | 来源：Tech in Asia&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>Milkbasket取消付费会员计划</title>
+    <link href="https://inc42.com/buzz/reliance-owned-milkbasket-scraps-paid-membership-programme/"/>
+    <id>tag:weekly-report,2026:event-8d867cc4</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Reliance-Owned Milkbasket Scraps Paid Membership Programme&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;信实集团旗下印度生鲜电商Milkbasket取消付费会员计划，调整订阅运营模式&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;印度即时生鲜电商订阅变现受挫，反映该赛道单位经济模型承压，影响本地配送与支付合作方预期&lt;/p&gt;&lt;p&gt;标签：警示信号 | 类型：strategy | 地区：亚太 | 来源：Inc42&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>Cambridge Associates建议AI投资聚焦细分而非全栈</title>
+    <link href="https://e27.co/cambridge-associates-tells-investors-to-stay-in-ai-but-stop-buying-the-whole-stack-20261221/"/>
+    <id>tag:weekly-report,2026:event-7e787704</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Cambridge Associates tells investors to stay in AI, but stop buying the whole stack&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;投资咨询机构Cambridge Associates建议投资者继续配置AI资产，但不要全栈买入，应聚焦细分环节。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;东南亚AI投资策略转向细分环节，AI基础设施全栈采购预算可能被压缩&lt;/p&gt;&lt;p&gt;标签：警示信号 | 类型：industry_report | 地区：东南亚 | 来源：e27 东南亚科技产业分析&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>e27评论呼吁警惕低质AI内容滥用</title>
+    <link href="https://e27.co/dont-throw-ai-slop-grenades-20261217/"/>
+    <id>tag:weekly-report,2026:event-8e075852</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Don’t throw AI slop grenades&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;e27刊发评论文章，批评企业滥用低质AI生成内容（AI slop），呼吁审慎使用AI工具。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;东南亚市场对低质AI生成内容警惕上升，企业AI内容采购与工具选型标准趋严&lt;/p&gt;&lt;p&gt;标签：警示信号 | 类型：other | 地区：东南亚 | 来源：e27 东南亚科技产业分析&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>e27指出企业AI岗位多为非专职配置</title>
+    <link href="https://e27.co/every-company-has-an-ai-person-now-most-of-them-were-never-hired-for-it-20261217/"/>
+    <id>tag:weekly-report,2026:event-9a16840b</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Every company has an AI person now. Most of them were never hired for it&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;e27刊发评论文章，指出多数企业已设AI负责人岗位，但多数并非专职招聘而来。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;东南亚企业AI组织能力建设滞后，AI人才与培训服务存在采购机会&lt;/p&gt;&lt;p&gt;标签：合作机会 | 类型：other | 地区：东南亚 | 来源：e27 东南亚科技产业分析&lt;/p&gt;</summary>
   </entry>
   <entry>
     <title>全球AI视野 Top5 · 2026-12-21</title>
