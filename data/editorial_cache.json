@@ -1360,108 +1360,108 @@
       "generated_at": "2026-12-21 05:30"
     },
     "monthly:2026-12": {
-      "input_hash": "d1a411c1aae4398362bbcf2f2593aead07f9fe2ece91fc1fc09f058f5f94182b",
+      "input_hash": "a9e4f93600fb3003b4bfe72f10039a27ebfa5b3affa86406fe8a4d9b4f0f328a",
       "editorial": {
-        "editorial_title": "AI基建加码，支付与平台生态退潮",
-        "mainline": "上月支付与开发者生态仍是亚太出海的主要叙事，本月两者事实量分别较基线下降53.0和22.0，降温明显；同期AI与云基础设施在4个周次持续出现，NH投资证券新设AX部门、Databricks发布多模型选型指南，合规侧FTC与DOJ要求AI反向收购雇佣提交并购申报、欧盟AI脱衣应用禁令生效。资金与注意力正从支付、平台生态转向AI基建与监管应对，出海BD需重排优先级。",
+        "editorial_title": "AI基建吸走注意力，支付与开发者生态退潮",
+        "mainline": "上月支付与开发者生态仍是高频话题，本月两者事实量分别较基线减少48条和19条，而AI与云基础设施在亚太连续四周出现、较基线微增，合规与安全在欧洲同步走强。变化的原因是资源与监管注意力同时向AI基建和规则制定集中：NH投资证券新设AX部门并挖角Kakao Pay AI负责人，欧盟则推进DMA调查与AI应用禁令。判断是出海BD的窗口正从支付、开发者工具转向AI基础设施与合规能力，区域扩张虽仍延续但事实量已较基线回落12.7条。",
         "themes": {
           "ai_infra": {
-            "narrative": "NH投资证券新设AX部门并挖角Kakao Pay AI负责人，Databricks发布2026多AI模型选型指南，即梦发布Seedance 2.6视频模型；该方向在4个周次持续出现，事实量仅较基线微降5.7，是本月唯一未明显退潮的主线。",
+            "narrative": "NH投资证券新设AX部门并挖角Kakao Pay AI负责人，即梦发布Seedance 2.6视频模型，Databricks与Cloudflare分别更新多模型选型指南和SQL API文档，AI基建在亚太连续四周保持高频。",
             "drivers": [
               "NH投资证券新设AX部门并挖角Kakao Pay AI负责人",
-              "Databricks发布2026多AI模型选型指南",
-              "即梦发布Seedance 2.6视频AI模型"
+              "即梦发布Seedance 2.6视频AI模型",
+              "Databricks发布2026多AI模型选型指南"
             ],
-            "uncertainty": "事实量较基线仍为负值，且证据多为产品文档与人事动作，缺少大额基建资本开支信号。",
-            "next_validation": "下月是否出现亚太机构AI基建的资本开支或采购公告，以及模型发布是否转化为企业部署。"
+            "uncertainty": "事实量较基线仅增0.3条，增量主要来自机构组织调整而非新增基础设施投资。",
+            "next_validation": "下月是否出现新的亚太AI基建融资或数据中心项目，而非仅部门与文档更新。"
           },
           "expansion": {
-            "narrative": "腾讯云合作4家中东企业、德盟机器人获数亿元融资，VNPT与乐天Symphony合作建设下一代电信基础设施，NAVER D2SF三度参投Kristin B轮；区域扩张在4个周次持续，但事实量较基线降14.7。",
+            "narrative": "腾讯云合作4家中东企业、德盟机器人获数亿元融资，VNPT与乐天Symphony合作建设下一代电信基础设施，NAVER D2SF三度参投Kristin B轮，区域扩张仍跨四周延续但事实量较基线减少12.7条。",
             "drivers": [
               "腾讯云合作4家中东企业，德盟机器人获数亿元融资",
               "VNPT与乐天Symphony合作建设下一代电信基础设施",
               "NAVER D2SF三度参投Kristin B轮"
             ],
-            "uncertainty": "合作与跟投居多，缺少新增落地收入或产能证据，扩张节奏可能放缓。",
-            "next_validation": "下月腾讯云中东合作是否进入交付阶段，VNPT与乐天Symphony项目是否公布建设时间表。"
+            "uncertainty": "Gojek推出司机子女实习计划属本地社会责任动作，不构成跨境扩张证据。",
+            "next_validation": "下月中东与东南亚是否出现新的跨境合资或融资落地，而非仅合作意向。"
           },
           "payments": {
-            "narrative": "拉美支付事实量较基线降53.0，为降幅最大方向；Nubank上线AI Agents功能并预计2031年前ROE超40%、启动回购，Jumia联手mylo在埃及推分期付款，FIS与PayPal任命新高管，动作从扩张转向效率与治理。",
+            "narrative": "支付与金融科技事实量较基线减少48条，本月动作集中在存量业务延伸：Nubank上线AI Agents并预计2031年前ROE超40%启动回购，Jumia联手mylo在埃及推分期，Whatnot以礼品卡加码直播电商。",
             "drivers": [
               "Nubank上线AI Agents功能",
               "Nubank预计2031年前ROE超40%并启动回购",
               "Jumia联手mylo在埃及推分期付款"
             ],
-            "uncertainty": "Nubank的ROE目标为远期指引，AI Agents功能尚处上线初期，难以确认收入贡献。",
-            "next_validation": "下月Nubank AI Agents的用户与交易数据，以及埃及分期付款合作的商户覆盖进展。"
+            "uncertainty": "降温可能源于统计口径变化，Nubank回购与ROE指引显示头部机构仍在扩张。",
+            "next_validation": "下月是否出现新的支付牌照、跨境结算或融资事件，而非仅产品功能更新。"
           },
           "compliance": {
-            "narrative": "FTC与DOJ要求AI反向收购雇佣须提交并购申报，欧盟竞争负责人承诺更多DMA与反垄断调查，欧盟AI脱衣应用禁令生效、最高罚€35M；合规事实量较基线增7.3，是本月唯一正增长方向。",
+            "narrative": "欧盟竞争负责人承诺更多DMA与反垄断调查，AI脱衣应用禁令生效并设最高€35M罚款，FTC与DOJ要求AI反向收购雇佣须提交并购申报，合规与安全事实量较基线增加9.3条。",
             "drivers": [
-              "FTC与DOJ要求AI反向收购雇佣须提交并购申报",
               "欧盟竞争负责人承诺更多DMA与反垄断调查",
-              "欧盟AI脱衣应用禁令生效，最高罚€35M"
+              "欧盟AI脱衣应用禁令生效，最高罚€35M",
+              "FTC与DOJ要求AI反向收购雇佣须提交并购申报"
             ],
-            "uncertainty": "多为监管表态与规则生效，实际执法案例与罚款落地数量尚未出现。",
-            "next_validation": "下月是否出现首例依据新规的并购申报审查或AI应用禁令处罚案例。"
+            "uncertainty": "Extension AI加入Kakao、Toss漏洞赏金计划属企业自发安全动作，非监管强制。",
+            "next_validation": "下月是否出现DMA正式立案或首笔AI应用禁令罚款落地。"
           },
           "developer": {
-            "narrative": "开发者与平台生态事实量较基线降22.0；e27呼吁初创公司重估用户参与指标，新加坡整合创业扶持入口但无新增资金，比特币年内跌49.6%仍跑赢多家企业软件股，生态从扩张转向指标与资金效率。",
+            "narrative": "开发者与平台生态事实量较基线减少19条，e27呼吁初创公司重估用户参与指标，新加坡整合创业扶持入口但无新增资金，东南亚短租客流增速超游客增速，比特币年内跌49.6%仍跑赢多家企业软件股。",
             "drivers": [
               "e27呼吁初创公司重估用户参与指标",
               "新加坡整合创业扶持入口但无新增资金",
-              "比特币年内跌49.6%仍跑赢多家企业软件股"
+              "东南亚短租市场客流增速超游客增速"
             ],
-            "uncertainty": "新加坡整合入口未附新增资金，可能只是行政简化而非政策加码。",
-            "next_validation": "下月新加坡是否公布配套资金或扶持细则，东南亚初创融资事件是否回升。"
+            "uncertainty": "降温可能反映统计覆盖收窄，新加坡入口整合本身是政策动作而非生态萎缩。",
+            "next_validation": "下月是否出现新的开发者平台融资或新加坡扶持资金实际到位。"
           },
           "commerce": {
-            "narrative": "电商、商户与物流事实量较基线降14.3；微信支付合作阿布扎比、沙特设港口物流公司，商户支持伊利诺伊州信用卡法案，Shopify发布产品更新，梅西百货高端业态销售领涨，动作集中在中东基建与高端零售。",
+            "narrative": "电商、商户与物流事实量较基线减少14.3条，微信支付合作阿布扎比、沙特设港口物流公司，商户支持伊利诺伊州信用卡法案，Shopify发布产品更新，梅西百货高端业态销售领涨。",
             "drivers": [
               "微信支付合作阿布扎比，沙特设港口物流公司",
               "商户支持伊利诺伊州信用卡法案",
               "Shopify发布产品更新"
             ],
-            "uncertainty": "中东物流与支付合作多为框架性动作，伊利诺伊州法案走向仍取决于州议会。",
-            "next_validation": "下月阿布扎比微信支付合作是否上线具体商户，沙特港口物流公司是否公布运营计划。"
+            "uncertainty": "梅西百货高端业态领涨属美国零售个案，难以外推至全球电商与物流。",
+            "next_validation": "下月是否出现中东物流或支付合作的实际运营落地，而非仅签约。"
           }
         },
         "theme_titles": {
-          "ai_infra": "亚太机构设AX部门，AI基建投入延续",
-          "expansion": "腾讯云中东落子，VNPT联手乐天建电信设施",
-          "payments": "拉美支付降温，Nubank转向AI代理与回购",
-          "compliance": "美欧收紧AI监管，并购申报与禁令同步落地",
-          "developer": "东南亚创业生态降温，新加坡整合扶持入口",
+          "ai_infra": "亚太机构加码AI组织，模型与API工具密集发布",
+          "expansion": "腾讯云中东落子，VNPT与乐天共建电信设施",
+          "payments": "支付事实量腰斩，Nubank转向AI代理与回购",
+          "compliance": "欧盟推进DMA调查，AI脱衣应用禁令生效",
+          "developer": "东南亚创业扶持整合入口，用户指标被重估",
           "commerce": "微信支付落地阿布扎比，沙特设港口物流公司"
         }
       },
       "channel": "DeepSeek",
-      "generated_at": "2026-12-22 15:23"
+      "generated_at": "2026-12-23 07:01"
     },
     "weekly:2026-W52": {
-      "input_hash": "7d9f811bc74491d04df7096bf977ac443e853dfe7be1b1049c25c3d9f5606942",
+      "input_hash": "af4cfba7477737b99f8a25d2ad90a4891b99c3b5769bbbd38ab3a9bfe0985b6b",
       "editorial": {
-        "editorial_title": "金融AI组织战开打，支付牌照与稳定币并进",
-        "mainline": "韩国券商新设AX部门并直接挖角支付平台AI负责人，金融AI从采购工具转向组织能力建设；同期Raiffeisen试点跨境稳定币、BharatPe拿下印度支付聚合牌照，支付基础设施的合规与结算层正在重排。出海BD应把金融AI人才与支付牌照视为同一张合作地图。",
+        "editorial_title": "金融AI人才战与支付生态重构",
+        "mainline": "韩国券商新设AX部门并直接挖角支付平台AI负责人，金融业AI组织建设从试点转向建制；与此同时，直播电商与拉美超级应用把支付工具嵌入交易场景，支付正从通道变成营销与变现基础设施。两条线交汇处，是金融AI解决方案采购与嵌入式支付合作窗口的打开。",
         "themes": {
-          "ai_infra": "NH投资证券新设AX部门并从Kakao Pay挖走AI负责人，韩国金融机构把AI从项目制推向常设组织；Databricks与Cloudflare同期补齐多模型选型与SQL接口文档，印尼企业ICT支出预期抬升，采购窗口正在打开。",
-          "expansion": "Gojek把司机家庭纳入实习计划，用教育合作加固运力端忠诚度；新加坡AI初创拿到辉瑞、赢创客户，亚洲新游占据赚钱榜前列，超级应用与本地人才服务的合作接口正在变多。",
-          "operations": "MercadoLibre连续八个季度营收高于GameStop，拉美电商的规模效应被反复验证；Grab同期新增七个工程与平台岗位，区域平台把资源压向基础设施，配套支付与物流投资随之受益。",
-          "payments": "FIS与PayPal同步换将，支付巨头在重构决策链；Raiffeisen试水跨境稳定币结算，BharatPe获RBI支付聚合牌照，合规通道与结算层同时出现新入口，合作对象正在从银行扩展到持牌聚合商。",
-          "commerce": "AI工具开始帮商户追回欺诈损失，风控从拦截转向追损；Von Dutch两年营收从2500万增至3.5亿美元，高增长商户对反欺诈与支付配套的需求同步放大，服务商窗口随之打开。",
-          "developer": "Klarna投资者选择增持而非退出，先买后付模式的资本信心被重新定价；NC以1.26亿美元收购Scrambly，欧洲消费信贷与流量资产的整合同时推进，IPO与融资节奏预期随之调整。"
+          "ai_infra": "NH投资证券新设AX部门并从Kakao Pay挖角AI负责人，金融机构把AI从项目制转为常设组织；Databricks与Cloudflare同步补齐多模型选型与SQL API工具链，印尼企业ICT支出向2030年88亿美元扩张，采购需求正从人才端传导至解决方案端。",
+          "payments": "Whatnot推出礼品卡，把支付工具直接做成直播电商的拉新与复购手段；Corpay放弃加价收购Bill，显示支付并购估值分歧加大；MercadoLibre 9300万金融科技用户待变现，FIS与PayPal换帅，行业重心从规模扩张转向存量变现。",
+          "expansion": "Gojek推出司机子女实习计划，把超级应用的运力网络延伸为人力生态；沙特SPICE融资1000万美元拟进军约旦，中东本地生活服务开始跨境复制；新加坡AI初创以200万美元融资拿下辉瑞、赢创客户，亚洲手游新游榜继续领跑全球。",
+          "developer": "三消游戏市场2024至2026年快速增长，买量与变现工具链供应商迎来需求窗口；Klarna投资者增持股份，消费金融估值预期回暖；Earendil获2500万美元种子轮，阿里国际站招募巴基斯坦出口商入驻，跨境供给端继续向新兴市场下沉。",
+          "operations": "MercadoLibre连续八个季度营收跑赢GameStop，拉美电商龙头的增长曲线与美国零售标的形成反差；Grab一周新增7个工程与平台职位，东南亚超级应用仍在补技术底座；印度非营利组织要求监管阻止Muse独占WhatsApp，平台生态开放度成为新变量。",
+          "compliance": "欧盟对TikTok开出19.1亿欧元罚单并要求停止未成年人无限滚动，未成年人保护从合规条款变成产品硬约束；印度反垄断审查指向WhatsApp的AI对手接入规则，FTC起诉Roblox涉儿童安全欺骗，即时通讯与社交平台的第三方接入和年龄验证正被同步收紧。"
         },
         "theme_titles": {
-          "ai_infra": "韩国券商设AX部门，金融AI转向组织化采购",
-          "expansion": "Gojek以司机子女实习绑定本地人力生态",
-          "operations": "MercadoLibre营收连续跑赢美国零售标的",
-          "payments": "Raiffeisen试点稳定币，BharatPe拿下印度聚合牌照",
-          "commerce": "亚太商户用AI追回支付欺诈损失",
-          "developer": "Klarna股东增持，NC以1.26亿美元收购Scrambly"
+          "ai_infra": "韩国券商设AX部门，金融AI采购窗口打开",
+          "payments": "直播电商上线礼品卡，支付嵌入营销场景",
+          "expansion": "Gojek加码司机生态，沙特SPICE进军约旦",
+          "developer": "三消品类高增长，阿里国际站招募巴基斯坦出口商",
+          "operations": "MercadoLibre营收连超GameStop，Grab扩招工程岗",
+          "compliance": "欧盟罚TikTok 19.1亿欧元，印度审查WhatsApp AI接入"
         }
       },
       "channel": "DeepSeek",
-      "generated_at": "2026-12-22 15:23"
+      "generated_at": "2026-12-23 07:01"
     }
   }
 }
