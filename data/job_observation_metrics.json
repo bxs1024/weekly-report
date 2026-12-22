@@ -1,26 +1,27 @@
 {
-  "observed_at": "2026-12-21T14:50:08.402528+08:00",
+  "observed_at": "2026-12-22T08:21:41.692934+08:00",
   "source_count": 3,
-  "raw_count": 51,
+  "raw_count": 50,
   "source_stats": {
     "Grab Jobs": {
       "method": "jobs_snapshot",
       "region": "亚太",
       "status": "ok",
       "fetch_status": "success",
-      "count": 11,
-      "inventory_count": 19,
+      "count": 15,
+      "inventory_count": 18,
       "signal_count": 1,
-      "added_count": 6,
-      "removed_count": 5,
+      "added_count": 7,
+      "removed_count": 8,
       "clusters": {
-        "partnerships": 2,
-        "engineering": 1,
-        "sales": 1
+        "operations": 1,
+        "engineering": 3,
+        "partnerships": 1
       },
       "removed_clusters": {
-        "operations": 1,
-        "engineering": 1
+        "partnerships": 2,
+        "engineering": 2,
+        "operations": 1
       }
     },
     "Stripe Jobs": {
@@ -52,96 +53,121 @@
   },
   "candidate_signals": [
     {
-      "candidate_id": "jobs-9df5ba025587327e",
+      "candidate_id": "jobs-6e288b96f1c06637",
       "entity_id": "grab",
       "entity": "Grab",
       "region": "亚太",
       "sector": "mobility_payment",
       "source_type": "jobs_snapshot",
       "signal_type": "function_buildout",
-      "cluster": "partnerships",
+      "cluster": "engineering",
       "window": "2026-W52",
-      "window_start": "2026-12-21",
-      "window_end": "2026-12-21",
-      "detected_at": "2026-12-21T14:50:08.402528+08:00",
-      "baseline_count": 18,
-      "current_count": 19,
-      "added_count": 6,
-      "removed_count": 5,
+      "window_start": "2026-12-22",
+      "window_end": "2026-12-22",
+      "detected_at": "2026-12-22T08:21:41.692934+08:00",
+      "baseline_count": 19,
+      "current_count": 18,
+      "added_count": 7,
+      "removed_count": 8,
       "clusters": {
-        "partnerships": 2,
-        "engineering": 1,
-        "sales": 1
+        "operations": 1,
+        "engineering": 3,
+        "partnerships": 1
       },
       "removed_clusters": {
-        "operations": 1,
-        "engineering": 1
+        "partnerships": 2,
+        "engineering": 2,
+        "operations": 1
       },
       "evidence_refs": [
         {
-          "job_id": "744000168158915",
-          "title": "Associate Key Account Manager, Regional FMCG Partnerships",
-          "url": "https://www.grab.careers/en/jobs/744000168158915/associate-key-account-manager-regional-fmcg-partnerships/",
+          "job_id": "744000168293549",
+          "title": "Operations Analytics Assistant Manager",
+          "url": "https://www.grab.careers/en/jobs/744000168293549/operations-analytics-assistant-manager/",
           "change": "added"
         },
         {
-          "job_id": "744000168137832",
-          "title": "Intern [GIP] - Marketing & Partnership Execution (Balikpapan)",
-          "url": "https://www.grab.careers/en/jobs/744000168137832/intern-gip-marketing-partnership-execution-balikpapan/",
+          "job_id": "744000168291669",
+          "title": "Intern [GIP] - Software Engineer, Android",
+          "url": "https://www.grab.careers/en/jobs/744000168291669/intern-gip-software-engineer-android/",
           "change": "added"
         },
         {
-          "job_id": "744000168134922",
-          "title": "Senior Corporate Actuary, GrabInsure",
-          "url": "https://www.grab.careers/en/jobs/744000168134922/senior-corporate-actuary-grabinsure/",
+          "job_id": "744000168291109",
+          "title": "Intern [GIP] - Marketing (Batam)",
+          "url": "https://www.grab.careers/en/jobs/744000168291109/intern-gip-marketing-batam/",
           "change": "added"
         },
         {
-          "job_id": "744000168116878",
-          "title": "Lead Product Manager, Data Platform",
-          "url": "https://www.grab.careers/en/jobs/744000168116878/lead-product-manager-data-platform/",
+          "job_id": "744000168290879",
+          "title": "Intern [GIP]- Marketing & Partnership Execution (Manado)",
+          "url": "https://www.grab.careers/en/jobs/744000168290879/intern-gip-marketing-partnership-execution-manado/",
           "change": "added"
         },
         {
-          "job_id": "744000168039009",
-          "title": "Lead,Deliveries Project",
-          "url": "https://www.grab.careers/en/jobs/744000168039009/lead-deliveries-project/",
+          "job_id": "744000168212038",
+          "title": "Lead Software Engineer, Backend",
+          "url": "https://www.grab.careers/en/jobs/744000168212038/lead-software-engineer-backend/",
           "change": "added"
         },
         {
-          "job_id": "744000168036539",
-          "title": "Merchant Business Growth, Associate",
-          "url": "https://www.grab.careers/en/jobs/744000168036539/merchant-business-growth-associate/",
+          "job_id": "744000168179580",
+          "title": "Software Engineering Manager II",
+          "url": "https://www.grab.careers/en/jobs/744000168179580/software-engineering-manager-ii/",
           "change": "added"
         },
         {
-          "job_id": "744000167798149",
-          "title": "Head of People Experience, Operations and Transformation",
-          "url": "https://www.grab.careers/en/jobs/744000167798149/head-of-people-experience-operations-and-transformation/",
+          "job_id": "744000168168609",
+          "title": "Head, Regional Loyalty Strategy",
+          "url": "https://www.grab.careers/en/jobs/744000168168609/head-regional-loyalty-strategy/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000167847719",
+          "title": "Intern [GIP]- Marketing & Partnership Execution",
+          "url": "https://www.grab.careers/en/jobs/744000167847719/intern-gip-marketing-partnership-execution/",
           "change": "removed"
         },
         {
-          "job_id": "744000167640214",
-          "title": "Principal Technology Strategist",
-          "url": "https://www.grab.careers/en/jobs/744000167640214/principal-technology-strategist/",
+          "job_id": "744000167817909",
+          "title": "Executive Search Talent Partner",
+          "url": "https://www.grab.careers/en/jobs/744000167817909/executive-search-talent-partner/",
           "change": "removed"
         },
         {
-          "job_id": "744000167600669",
-          "title": "Senior Software Engineer, Backend",
-          "url": "https://www.grab.careers/en/jobs/744000167600669/senior-software-engineer-backend/",
+          "job_id": "744000167810409",
+          "title": "Promo & Campaign Operation Team Lead",
+          "url": "https://www.grab.careers/en/jobs/744000167810409/promo-campaign-operation-team-lead/",
           "change": "removed"
         },
         {
-          "job_id": "744000167595369",
-          "title": "Associate, Commercial Planning - Enterprise",
-          "url": "https://www.grab.careers/en/jobs/744000167595369/associate-commercial-planning-enterprise/",
+          "job_id": "744000167806159",
+          "title": "Software Engineer, Mobile (Android)",
+          "url": "https://www.grab.careers/en/jobs/744000167806159/software-engineer-mobile-android/",
           "change": "removed"
         },
         {
-          "job_id": "744000167593819",
-          "title": "Intern, Talent Acquisition",
-          "url": "https://www.grab.careers/en/jobs/744000167593819/intern-talent-acquisition/",
+          "job_id": "744000167805199",
+          "title": "Product Analyst, Grab Support",
+          "url": "https://www.grab.careers/en/jobs/744000167805199/product-analyst-grab-support/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000167804979",
+          "title": "Senior Data Scientist (Analytics), Mobility",
+          "url": "https://www.grab.careers/en/jobs/744000167804979/senior-data-scientist-analytics-mobility/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000167799665",
+          "title": "Intern [GIP] - Strategy & Planning (Solo)",
+          "url": "https://www.grab.careers/en/jobs/744000167799665/intern-gip-strategy-planning-solo/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000167800229",
+          "title": "Intern [GIP] - Offensive Security Engineer",
+          "url": "https://www.grab.careers/en/jobs/744000167800229/intern-gip-offensive-security-engineer/",
           "change": "removed"
         }
       ],
