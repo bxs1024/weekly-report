@@ -1,11 +1,61 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T15:16:37.918542+08:00",
+  "generated_at": "2026-12-23T06:55:16.091474+08:00",
   "entities": {
     "grab": {
       "entity": "Grab",
-      "observed_at": "2026-12-22T15:16:37.918542+08:00",
+      "observed_at": "2026-12-23T06:55:16.091474+08:00",
       "jobs": [
+        {
+          "id": "744000168499349",
+          "title": "Lead, Global Process Owner",
+          "url": "https://www.grab.careers/en/jobs/744000168499349/lead-global-process-owner/",
+          "function_tags": []
+        },
+        {
+          "id": "744000168476864",
+          "title": "Lead Software Engineer, Defence",
+          "url": "https://www.grab.careers/en/jobs/744000168476864/lead-software-engineer-defence/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
+        {
+          "id": "744000168476689",
+          "title": "Merchant Lending Specialist Associate (Contract)",
+          "url": "https://www.grab.careers/en/jobs/744000168476689/merchant-lending-specialist-associate-contract/",
+          "function_tags": []
+        },
+        {
+          "id": "744000168470594",
+          "title": "Assistant Manager, Merchant Sales (F&B)",
+          "url": "https://www.grab.careers/en/jobs/744000168470594/assistant-manager-merchant-sales-fb/",
+          "function_tags": [
+            "sales"
+          ]
+        },
+        {
+          "id": "744000168461139",
+          "title": "Lead Product Manager, Physical AI",
+          "url": "https://www.grab.careers/en/jobs/744000168461139/lead-product-manager-physical-ai/",
+          "function_tags": [
+            "ai"
+          ]
+        },
+        {
+          "id": "744000168459479",
+          "title": "Senior Data Scientist (Analytics)",
+          "url": "https://www.grab.careers/en/jobs/744000168459479/senior-data-scientist-analytics/",
+          "function_tags": []
+        },
+        {
+          "id": "744000168457709",
+          "title": "Senior Site Reliability Engineer",
+          "url": "https://www.grab.careers/en/jobs/744000168457709/senior-site-reliability-engineer/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
         {
           "id": "744000168454809",
           "title": "Lead Integration Specialist, People Systems",
@@ -68,14 +118,6 @@
           ]
         },
         {
-          "id": "744000168212038",
-          "title": "Lead Software Engineer, Backend",
-          "url": "https://www.grab.careers/en/jobs/744000168212038/lead-software-engineer-backend/",
-          "function_tags": [
-            "engineering"
-          ]
-        },
-        {
           "id": "744000168179580",
           "title": "Software Engineering Manager II",
           "url": "https://www.grab.careers/en/jobs/744000168179580/software-engineering-manager-ii/",
@@ -104,48 +146,12 @@
           "function_tags": [
             "partnerships"
           ]
-        },
-        {
-          "id": "744000168116878",
-          "title": "Lead Product Manager, Data Platform",
-          "url": "https://www.grab.careers/en/jobs/744000168116878/lead-product-manager-data-platform/",
-          "function_tags": [
-            "engineering"
-          ]
-        },
-        {
-          "id": "744000168039009",
-          "title": "Lead,Deliveries Project",
-          "url": "https://www.grab.careers/en/jobs/744000168039009/lead-deliveries-project/",
-          "function_tags": []
-        },
-        {
-          "id": "744000168036539",
-          "title": "Merchant Business Growth, Associate",
-          "url": "https://www.grab.careers/en/jobs/744000168036539/merchant-business-growth-associate/",
-          "function_tags": [
-            "sales"
-          ]
-        },
-        {
-          "id": "744000167851924",
-          "title": "Associate, Merchant Acquisition",
-          "url": "https://www.grab.careers/en/jobs/744000167851924/associate-merchant-acquisition/",
-          "function_tags": []
-        },
-        {
-          "id": "744000167836309",
-          "title": "Country Head of People Operations, Vietnam",
-          "url": "https://www.grab.careers/en/jobs/744000167836309/country-head-of-people-operations-vietnam/",
-          "function_tags": [
-            "operations"
-          ]
         }
       ]
     },
     "stripe": {
       "entity": "Stripe",
-      "observed_at": "2026-12-22T15:16:37.918542+08:00",
+      "observed_at": "2026-12-23T06:55:16.091474+08:00",
       "jobs": [
         {
           "id": "8144196",
@@ -208,7 +214,7 @@
     },
     "shopify": {
       "entity": "Shopify",
-      "observed_at": "2026-12-22T15:16:37.918542+08:00",
+      "observed_at": "2026-12-23T06:55:16.091474+08:00",
       "jobs": [
         {
           "id": "62d779d3-51c8-4b0a-ab2e-1a440276bb37",
