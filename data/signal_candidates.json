@@ -1,7 +1,87 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T08:21:41.692934+08:00",
+  "generated_at": "2026-12-22T15:16:37.918542+08:00",
   "candidates": [
+    {
+      "candidate_id": "jobs-4444feba679f44dc",
+      "entity_id": "grab",
+      "entity": "Grab",
+      "region": "亚太",
+      "sector": "mobility_payment",
+      "source_type": "jobs_snapshot",
+      "signal_type": "function_buildout",
+      "cluster": "operations",
+      "window": "2026-W52",
+      "window_start": "2026-12-22",
+      "window_end": "2026-12-22",
+      "detected_at": "2026-12-22T15:16:37.918542+08:00",
+      "baseline_count": 18,
+      "current_count": 18,
+      "added_count": 4,
+      "removed_count": 4,
+      "clusters": {
+        "operations": 2,
+        "ai": 1,
+        "sales": 1
+      },
+      "removed_clusters": {
+        "sales": 1,
+        "payments": 1
+      },
+      "evidence_refs": [
+        {
+          "job_id": "744000168454809",
+          "title": "Lead Integration Specialist, People Systems",
+          "url": "https://www.grab.careers/en/jobs/744000168454809/lead-integration-specialist-people-systems/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000168454029",
+          "title": "Head of People Experience, Operations and Transformation",
+          "url": "https://www.grab.careers/en/jobs/744000168454029/head-of-people-experience-operations-and-transformation/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000168453869",
+          "title": "Senior Corporate Actuary, GrabInsure",
+          "url": "https://www.grab.careers/en/jobs/744000168453869/senior-corporate-actuary-grabinsure/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000168451919",
+          "title": "Regional Sales Enablement Manager, AI",
+          "url": "https://www.grab.careers/en/jobs/744000168451919/regional-sales-enablement-manager-ai/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000168134922",
+          "title": "Senior Corporate Actuary, GrabInsure",
+          "url": "https://www.grab.careers/en/jobs/744000168134922/senior-corporate-actuary-grabinsure/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000167825109",
+          "title": "Business Excellence Assistant Manager",
+          "url": "https://www.grab.careers/en/jobs/744000167825109/business-excellence-assistant-manager/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000167822939",
+          "title": "Merchant Growth Manager, Scaled",
+          "url": "https://www.grab.careers/en/jobs/744000167822939/merchant-growth-manager-scaled/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000167822079",
+          "title": "Data Scientist (Analytics), Financial Services",
+          "url": "https://www.grab.careers/en/jobs/744000167822079/data-scientist-analytics-financial-services/",
+          "change": "removed"
+        }
+      ],
+      "status": "promoted",
+      "rejection_reason": "",
+      "promoted_event_id": "event-jobs-4444feba679f44dc"
+    },
     {
       "candidate_id": "jobs-6e288b96f1c06637",
       "entity_id": "grab",

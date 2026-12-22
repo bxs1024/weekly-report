@@ -1,11 +1,42 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T08:21:41.692934+08:00",
+  "generated_at": "2026-12-22T15:16:37.918542+08:00",
   "entities": {
     "grab": {
       "entity": "Grab",
-      "observed_at": "2026-12-22T08:21:41.692934+08:00",
+      "observed_at": "2026-12-22T15:16:37.918542+08:00",
       "jobs": [
+        {
+          "id": "744000168454809",
+          "title": "Lead Integration Specialist, People Systems",
+          "url": "https://www.grab.careers/en/jobs/744000168454809/lead-integration-specialist-people-systems/",
+          "function_tags": [
+            "operations"
+          ]
+        },
+        {
+          "id": "744000168454029",
+          "title": "Head of People Experience, Operations and Transformation",
+          "url": "https://www.grab.careers/en/jobs/744000168454029/head-of-people-experience-operations-and-transformation/",
+          "function_tags": [
+            "operations"
+          ]
+        },
+        {
+          "id": "744000168453869",
+          "title": "Senior Corporate Actuary, GrabInsure",
+          "url": "https://www.grab.careers/en/jobs/744000168453869/senior-corporate-actuary-grabinsure/",
+          "function_tags": []
+        },
+        {
+          "id": "744000168451919",
+          "title": "Regional Sales Enablement Manager, AI",
+          "url": "https://www.grab.careers/en/jobs/744000168451919/regional-sales-enablement-manager-ai/",
+          "function_tags": [
+            "ai",
+            "sales"
+          ]
+        },
         {
           "id": "744000168293549",
           "title": "Operations Analytics Assistant Manager",
@@ -75,12 +106,6 @@
           ]
         },
         {
-          "id": "744000168134922",
-          "title": "Senior Corporate Actuary, GrabInsure",
-          "url": "https://www.grab.careers/en/jobs/744000168134922/senior-corporate-actuary-grabinsure/",
-          "function_tags": []
-        },
-        {
           "id": "744000168116878",
           "title": "Lead Product Manager, Data Platform",
           "url": "https://www.grab.careers/en/jobs/744000168116878/lead-product-manager-data-platform/",
@@ -115,34 +140,12 @@
           "function_tags": [
             "operations"
           ]
-        },
-        {
-          "id": "744000167825109",
-          "title": "Business Excellence Assistant Manager",
-          "url": "https://www.grab.careers/en/jobs/744000167825109/business-excellence-assistant-manager/",
-          "function_tags": []
-        },
-        {
-          "id": "744000167822939",
-          "title": "Merchant Growth Manager, Scaled",
-          "url": "https://www.grab.careers/en/jobs/744000167822939/merchant-growth-manager-scaled/",
-          "function_tags": [
-            "sales"
-          ]
-        },
-        {
-          "id": "744000167822079",
-          "title": "Data Scientist (Analytics), Financial Services",
-          "url": "https://www.grab.careers/en/jobs/744000167822079/data-scientist-analytics-financial-services/",
-          "function_tags": [
-            "payments"
-          ]
         }
       ]
     },
     "stripe": {
       "entity": "Stripe",
-      "observed_at": "2026-12-22T08:21:41.692934+08:00",
+      "observed_at": "2026-12-22T15:16:37.918542+08:00",
       "jobs": [
         {
           "id": "8144196",
@@ -205,7 +208,7 @@
     },
     "shopify": {
       "entity": "Shopify",
-      "observed_at": "2026-12-22T08:21:41.692934+08:00",
+      "observed_at": "2026-12-22T15:16:37.918542+08:00",
       "jobs": [
         {
           "id": "62d779d3-51c8-4b0a-ab2e-1a440276bb37",
