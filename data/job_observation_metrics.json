@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-23T14:52:17.345622+08:00",
+  "observed_at": "2026-12-24T06:47:12.556970+08:00",
   "source_count": 3,
   "raw_count": 51,
   "source_stats": {
@@ -14,13 +14,12 @@
       "added_count": 4,
       "removed_count": 4,
       "clusters": {
-        "operations": 1,
         "engineering": 2,
-        "partnerships": 1
+        "ai": 1
       },
       "removed_clusters": {
-        "operations": 1,
-        "partnerships": 2
+        "engineering": 2,
+        "partnerships": 1
       }
     },
     "Stripe Jobs": {
@@ -41,18 +40,13 @@
       "region": "全球",
       "status": "ok",
       "fetch_status": "success",
-      "count": 2,
+      "count": 0,
       "inventory_count": 25,
       "signal_count": 0,
-      "added_count": 1,
-      "removed_count": 1,
-      "clusters": {
-        "engineering": 1
-      },
-      "removed_clusters": {
-        "engineering": 1,
-        "compliance": 1
-      }
+      "added_count": 0,
+      "removed_count": 0,
+      "clusters": {},
+      "removed_clusters": {}
     }
   },
   "candidate_signals": [
@@ -66,69 +60,68 @@
       "signal_type": "function_buildout",
       "cluster": "engineering",
       "window": "2026-W52",
-      "window_start": "2026-12-23",
-      "window_end": "2026-12-23",
-      "detected_at": "2026-12-23T14:52:17.345622+08:00",
+      "window_start": "2026-12-24",
+      "window_end": "2026-12-24",
+      "detected_at": "2026-12-24T06:47:12.556970+08:00",
       "baseline_count": 19,
       "current_count": 19,
       "added_count": 4,
       "removed_count": 4,
       "clusters": {
-        "operations": 1,
+        "engineering": 2,
+        "ai": 1
+      },
+      "removed_clusters": {
         "engineering": 2,
         "partnerships": 1
       },
-      "removed_clusters": {
-        "operations": 1,
-        "partnerships": 2
-      },
       "evidence_refs": [
         {
-          "job_id": "744000168682069",
-          "title": "Lead Integration Specialist, People Systems",
-          "url": "https://www.grab.careers/en/jobs/744000168682069/lead-integration-specialist-people-systems/",
+          "job_id": "744000168705989",
+          "title": "Intern, Talent Acquisition",
+          "url": "https://www.grab.careers/en/jobs/744000168705989/intern-talent-acquisition/",
           "change": "added"
         },
         {
-          "job_id": "744000168679526",
-          "title": "Lead Software Reliability Engineer (Business Ecosystem)",
-          "url": "https://www.grab.careers/en/jobs/744000168679526/lead-software-reliability-engineer-business-ecosystem/",
+          "job_id": "744000168702172",
+          "title": "Lead Software Engineer, Streaming Data",
+          "url": "https://www.grab.careers/en/jobs/744000168702172/lead-software-engineer-streaming-data/",
           "change": "added"
         },
         {
-          "job_id": "744000168676249",
-          "title": "Lead Software Engineer, Perception (Robotics)",
-          "url": "https://www.grab.careers/en/jobs/744000168676249/lead-software-engineer-perception-robotics/",
+          "job_id": "744000168700864",
+          "title": "Manager, Strategic Projects",
+          "url": "https://www.grab.careers/en/jobs/744000168700864/manager-strategic-projects/",
           "change": "added"
         },
         {
-          "job_id": "744000168675879",
-          "title": "Intern, Special Projects & Strategy",
-          "url": "https://www.grab.careers/en/jobs/744000168675879/intern-special-projects-strategy/",
+          "job_id": "744000168687819",
+          "title": "Lead AI Analytics Engineer, Trust & Safety",
+          "url": "https://www.grab.careers/en/jobs/744000168687819/lead-ai-analytics-engineer-trust-safety/",
           "change": "added"
         },
         {
-          "job_id": "744000168454809",
-          "title": "Lead Integration Specialist, People Systems",
-          "url": "https://www.grab.careers/en/jobs/744000168454809/lead-integration-specialist-people-systems/",
+          "job_id": "744000168291669",
+          "title": "Intern [GIP] - Software Engineer, Android",
+          "url": "https://www.grab.careers/en/jobs/744000168291669/intern-gip-software-engineer-android/",
           "change": "removed"
         },
         {
-          "job_id": "744000168168609",
-          "title": "Head, Regional Loyalty Strategy",
-          "url": "https://www.grab.careers/en/jobs/744000168168609/head-regional-loyalty-strategy/",
+          "job_id": "744000168291109",
+          "title": "Intern [GIP] - Marketing (Batam)",
+          "url": "https://www.grab.careers/en/jobs/744000168291109/intern-gip-marketing-batam/",
           "change": "removed"
         },
         {
-          "job_id": "744000168158915",
-          "title": "Associate Key Account Manager, Regional FMCG Partnerships",
-          "url": "https://www.grab.careers/en/jobs/744000168158915/associate-key-account-manager-regional-fmcg-partnerships/",
+          "job_id": "744000168290879",
+          "title": "Intern [GIP]- Marketing & Partnership Execution (Manado)",
+          "url": "https://www.grab.careers/en/jobs/744000168290879/intern-gip-marketing-partnership-execution-manado/",
           "change": "removed"
         },
         {
-          "job_id": "744000168137832",
-          "title": "Intern [GIP] - Marketing & Partnership Execution (Balikpapan)",
-          "url": "https://www.grab.careers/en/jobs/744000168137832/intern-gip-marketing-partnership-execution-balikpapan/",
+          "job_id": "744000168179580",
+          "title": "Software Engineering Manager II",
+          "url": "https://www.grab.careers/en/jobs/744000168179580/software-engineering-manager-ii/",
           "change": "removed"
         }
       ],
