@@ -1,11 +1,42 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T06:55:16.091474+08:00",
+  "generated_at": "2026-12-23T14:52:17.345622+08:00",
   "entities": {
     "grab": {
       "entity": "Grab",
-      "observed_at": "2026-12-23T06:55:16.091474+08:00",
+      "observed_at": "2026-12-23T14:52:17.345622+08:00",
       "jobs": [
+        {
+          "id": "744000168682069",
+          "title": "Lead Integration Specialist, People Systems",
+          "url": "https://www.grab.careers/en/jobs/744000168682069/lead-integration-specialist-people-systems/",
+          "function_tags": [
+            "operations"
+          ]
+        },
+        {
+          "id": "744000168679526",
+          "title": "Lead Software Reliability Engineer (Business Ecosystem)",
+          "url": "https://www.grab.careers/en/jobs/744000168679526/lead-software-reliability-engineer-business-ecosystem/",
+          "function_tags": [
+            "engineering",
+            "partnerships"
+          ]
+        },
+        {
+          "id": "744000168676249",
+          "title": "Lead Software Engineer, Perception (Robotics)",
+          "url": "https://www.grab.careers/en/jobs/744000168676249/lead-software-engineer-perception-robotics/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
+        {
+          "id": "744000168675879",
+          "title": "Intern, Special Projects & Strategy",
+          "url": "https://www.grab.careers/en/jobs/744000168675879/intern-special-projects-strategy/",
+          "function_tags": []
+        },
         {
           "id": "744000168499349",
           "title": "Lead, Global Process Owner",
@@ -54,14 +85,6 @@
           "url": "https://www.grab.careers/en/jobs/744000168457709/senior-site-reliability-engineer/",
           "function_tags": [
             "engineering"
-          ]
-        },
-        {
-          "id": "744000168454809",
-          "title": "Lead Integration Specialist, People Systems",
-          "url": "https://www.grab.careers/en/jobs/744000168454809/lead-integration-specialist-people-systems/",
-          "function_tags": [
-            "operations"
           ]
         },
         {
@@ -124,34 +147,12 @@
           "function_tags": [
             "engineering"
           ]
-        },
-        {
-          "id": "744000168168609",
-          "title": "Head, Regional Loyalty Strategy",
-          "url": "https://www.grab.careers/en/jobs/744000168168609/head-regional-loyalty-strategy/",
-          "function_tags": []
-        },
-        {
-          "id": "744000168158915",
-          "title": "Associate Key Account Manager, Regional FMCG Partnerships",
-          "url": "https://www.grab.careers/en/jobs/744000168158915/associate-key-account-manager-regional-fmcg-partnerships/",
-          "function_tags": [
-            "partnerships"
-          ]
-        },
-        {
-          "id": "744000168137832",
-          "title": "Intern [GIP] - Marketing & Partnership Execution (Balikpapan)",
-          "url": "https://www.grab.careers/en/jobs/744000168137832/intern-gip-marketing-partnership-execution-balikpapan/",
-          "function_tags": [
-            "partnerships"
-          ]
         }
       ]
     },
     "stripe": {
       "entity": "Stripe",
-      "observed_at": "2026-12-23T06:55:16.091474+08:00",
+      "observed_at": "2026-12-23T14:52:17.345622+08:00",
       "jobs": [
         {
           "id": "8144196",
@@ -214,7 +215,7 @@
     },
     "shopify": {
       "entity": "Shopify",
-      "observed_at": "2026-12-23T06:55:16.091474+08:00",
+      "observed_at": "2026-12-23T14:52:17.345622+08:00",
       "jobs": [
         {
           "id": "62d779d3-51c8-4b0a-ab2e-1a440276bb37",
@@ -253,6 +254,14 @@
           "id": "227e8512-a274-4253-a0a1-825df6bbc0b9",
           "title": "Engineering Manager Remote - Americas",
           "url": "https://www.shopify.com/careers/engineering-manager_227e8512-a274-4253-a0a1-825df6bbc0b9",
+          "function_tags": [
+            "engineering"
+          ]
+        },
+        {
+          "id": "5d7a3394-b973-4737-81fe-fab3473bbd7e",
+          "title": "Engineering Manager - Analytics Platform Remote - Americas",
+          "url": "https://www.shopify.com/careers/engineering-manager-analytics-platform_5d7a3394-b973-4737-81fe-fab3473bbd7e",
           "function_tags": [
             "engineering"
           ]
@@ -409,15 +418,6 @@
           "id": "f84cfe1e-3f98-4394-be55-24f042a660c7",
           "title": "Senior Privacy Compliance Engineer Remote - Americas",
           "url": "https://www.shopify.com/careers/senior-privacy-compliance-engineer_f84cfe1e-3f98-4394-be55-24f042a660c7",
-          "function_tags": [
-            "engineering",
-            "compliance"
-          ]
-        },
-        {
-          "id": "a788d60e-512e-433d-b4f5-3acc7de45177",
-          "title": "Senior Security Compliance Engineer (PCI) Remote - Americas",
-          "url": "https://www.shopify.com/careers/senior-security-compliance-engineer-pci_a788d60e-512e-433d-b4f5-3acc7de45177",
           "function_tags": [
             "engineering",
             "compliance"

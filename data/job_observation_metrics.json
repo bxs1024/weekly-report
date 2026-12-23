@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-23T06:55:16.091474+08:00",
+  "observed_at": "2026-12-23T14:52:17.345622+08:00",
   "source_count": 3,
   "raw_count": 51,
   "source_stats": {
@@ -8,20 +8,19 @@
       "region": "亚太",
       "status": "ok",
       "fetch_status": "success",
-      "count": 13,
+      "count": 8,
       "inventory_count": 19,
       "signal_count": 1,
-      "added_count": 7,
-      "removed_count": 6,
+      "added_count": 4,
+      "removed_count": 4,
       "clusters": {
+        "operations": 1,
         "engineering": 2,
-        "sales": 1,
-        "ai": 1
+        "partnerships": 1
       },
       "removed_clusters": {
-        "engineering": 2,
-        "sales": 1,
-        "operations": 1
+        "operations": 1,
+        "partnerships": 2
       }
     },
     "Stripe Jobs": {
@@ -42,13 +41,18 @@
       "region": "全球",
       "status": "ok",
       "fetch_status": "success",
-      "count": 0,
+      "count": 2,
       "inventory_count": 25,
       "signal_count": 0,
-      "added_count": 0,
-      "removed_count": 0,
-      "clusters": {},
-      "removed_clusters": {}
+      "added_count": 1,
+      "removed_count": 1,
+      "clusters": {
+        "engineering": 1
+      },
+      "removed_clusters": {
+        "engineering": 1,
+        "compliance": 1
+      }
     }
   },
   "candidate_signals": [
@@ -64,98 +68,67 @@
       "window": "2026-W52",
       "window_start": "2026-12-23",
       "window_end": "2026-12-23",
-      "detected_at": "2026-12-23T06:55:16.091474+08:00",
-      "baseline_count": 18,
+      "detected_at": "2026-12-23T14:52:17.345622+08:00",
+      "baseline_count": 19,
       "current_count": 19,
-      "added_count": 7,
-      "removed_count": 6,
+      "added_count": 4,
+      "removed_count": 4,
       "clusters": {
+        "operations": 1,
         "engineering": 2,
-        "sales": 1,
-        "ai": 1
+        "partnerships": 1
       },
       "removed_clusters": {
-        "engineering": 2,
-        "sales": 1,
-        "operations": 1
+        "operations": 1,
+        "partnerships": 2
       },
       "evidence_refs": [
         {
-          "job_id": "744000168499349",
-          "title": "Lead, Global Process Owner",
-          "url": "https://www.grab.careers/en/jobs/744000168499349/lead-global-process-owner/",
+          "job_id": "744000168682069",
+          "title": "Lead Integration Specialist, People Systems",
+          "url": "https://www.grab.careers/en/jobs/744000168682069/lead-integration-specialist-people-systems/",
           "change": "added"
         },
         {
-          "job_id": "744000168476864",
-          "title": "Lead Software Engineer, Defence",
-          "url": "https://www.grab.careers/en/jobs/744000168476864/lead-software-engineer-defence/",
+          "job_id": "744000168679526",
+          "title": "Lead Software Reliability Engineer (Business Ecosystem)",
+          "url": "https://www.grab.careers/en/jobs/744000168679526/lead-software-reliability-engineer-business-ecosystem/",
           "change": "added"
         },
         {
-          "job_id": "744000168476689",
-          "title": "Merchant Lending Specialist Associate (Contract)",
-          "url": "https://www.grab.careers/en/jobs/744000168476689/merchant-lending-specialist-associate-contract/",
+          "job_id": "744000168676249",
+          "title": "Lead Software Engineer, Perception (Robotics)",
+          "url": "https://www.grab.careers/en/jobs/744000168676249/lead-software-engineer-perception-robotics/",
           "change": "added"
         },
         {
-          "job_id": "744000168470594",
-          "title": "Assistant Manager, Merchant Sales (F&B)",
-          "url": "https://www.grab.careers/en/jobs/744000168470594/assistant-manager-merchant-sales-fb/",
+          "job_id": "744000168675879",
+          "title": "Intern, Special Projects & Strategy",
+          "url": "https://www.grab.careers/en/jobs/744000168675879/intern-special-projects-strategy/",
           "change": "added"
         },
         {
-          "job_id": "744000168461139",
-          "title": "Lead Product Manager, Physical AI",
-          "url": "https://www.grab.careers/en/jobs/744000168461139/lead-product-manager-physical-ai/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000168459479",
-          "title": "Senior Data Scientist (Analytics)",
-          "url": "https://www.grab.careers/en/jobs/744000168459479/senior-data-scientist-analytics/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000168457709",
-          "title": "Senior Site Reliability Engineer",
-          "url": "https://www.grab.careers/en/jobs/744000168457709/senior-site-reliability-engineer/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000168212038",
-          "title": "Lead Software Engineer, Backend",
-          "url": "https://www.grab.careers/en/jobs/744000168212038/lead-software-engineer-backend/",
+          "job_id": "744000168454809",
+          "title": "Lead Integration Specialist, People Systems",
+          "url": "https://www.grab.careers/en/jobs/744000168454809/lead-integration-specialist-people-systems/",
           "change": "removed"
         },
         {
-          "job_id": "744000168116878",
-          "title": "Lead Product Manager, Data Platform",
-          "url": "https://www.grab.careers/en/jobs/744000168116878/lead-product-manager-data-platform/",
+          "job_id": "744000168168609",
+          "title": "Head, Regional Loyalty Strategy",
+          "url": "https://www.grab.careers/en/jobs/744000168168609/head-regional-loyalty-strategy/",
           "change": "removed"
         },
         {
-          "job_id": "744000168039009",
-          "title": "Lead,Deliveries Project",
-          "url": "https://www.grab.careers/en/jobs/744000168039009/lead-deliveries-project/",
+          "job_id": "744000168158915",
+          "title": "Associate Key Account Manager, Regional FMCG Partnerships",
+          "url": "https://www.grab.careers/en/jobs/744000168158915/associate-key-account-manager-regional-fmcg-partnerships/",
           "change": "removed"
         },
         {
-          "job_id": "744000168036539",
-          "title": "Merchant Business Growth, Associate",
-          "url": "https://www.grab.careers/en/jobs/744000168036539/merchant-business-growth-associate/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000167851924",
-          "title": "Associate, Merchant Acquisition",
-          "url": "https://www.grab.careers/en/jobs/744000167851924/associate-merchant-acquisition/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000167836309",
-          "title": "Country Head of People Operations, Vietnam",
-          "url": "https://www.grab.careers/en/jobs/744000167836309/country-head-of-people-operations-vietnam/",
+          "job_id": "744000168137832",
+          "title": "Intern [GIP] - Marketing & Partnership Execution (Balikpapan)",
+          "url": "https://www.grab.careers/en/jobs/744000168137832/intern-gip-marketing-partnership-execution-balikpapan/",
           "change": "removed"
         }
       ],
