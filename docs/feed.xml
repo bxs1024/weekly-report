@@ -1,69 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>全球互联网百晓生 · 事件流</title>
-  <subtitle>高价值事件推送，日报日期：2026-12-24</subtitle>
+  <subtitle>高价值事件推送，日报日期：2026-12-25</subtitle>
   <id>tag:weekly-report,2026:main</id>
-  <updated>2026-12-24T22:49:22Z</updated>
+  <updated>2026-12-25T07:29:23Z</updated>
   <link href="https://bxs1024.github.io/weekly-report/" rel="alternate"/>
   <link href="feed.xml" rel="self" type="application/atom+xml"/>
   <author><name>Global Internet Intelligence Station</name></author>
   <rights>CC BY-NC 4.0</rights>
 
   <entry>
-    <title>Block Blast Lite登陆iOS</title>
-    <link href="https://www.pocketgamer.biz/block-blast-lite-arrives-on-ios-after-google-play-debut/"/>
-    <id>tag:weekly-report,2026:event-751af629</id>
-    <published>2026-12-24T00:00:00Z</published>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Block Blast Lite arrives on iOS after Google Play debut&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;休闲游戏Block Blast Lite在Google Play首发后正式上线iOS平台&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;休闲游戏轻量版跨平台上架，移动游戏跨平台发行与买量渠道价值提升&lt;/p&gt;&lt;p&gt;标签：背景补充 | 类型：strategy | 地区：全球 | 来源：PocketGamer.biz&lt;/p&gt;</summary>
+    <title>Big Tech对印度AI投入达$81B</title>
+    <link href="https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/"/>
+    <id>tag:weekly-report,2026:event-8673028a</id>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;Inc42分析指出大型科技公司对印度AI领域累计投入达810亿美元，策略为先建算力容量、后降单位计算成本&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;印度AI算力基建获810亿美元级投入，数据中心、GPU供应链与云服务采购预算将集中释放&lt;/p&gt;&lt;p&gt;标签：资金流向 | 类型：industry_report | 地区：亚太 | 来源：Inc42&lt;/p&gt;</summary>
   </entry>
   <entry>
-    <title>越南AI应用支出翻倍至$36M</title>
-    <link href="https://e.vnexpress.net/news/tech/vietnam-innovation/vietnamese-spending-on-ai-apps-doubles-to-36m-in-2026-5159790.html"/>
-    <id>tag:weekly-report,2026:event-d27f0314</id>
-    <published>2026-12-24T00:00:00Z</published>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Vietnamese spending on AI apps doubles to $36M in 2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;越南市场2026年AI应用消费支出翻倍至3600万美元，反映当地用户对AI工具付费意愿快速提升&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;东南亚AI应用付费市场快速起量，越南开发者与AI工具分销渠道迎来变现窗口&lt;/p&gt;&lt;p&gt;标签：资金流向 | 类型：industry_report | 地区：亚太 | 来源：VnExpress Tech&lt;/p&gt;</summary>
+    <title>e27称东南亚制造商数据充足但决策转化不足</title>
+    <link href="https://e27.co/manufacturers-already-have-the-data-they-need-what-they-lack-is-the-time-to-turn-it-into-decisions-20261217/"/>
+    <id>tag:weekly-report,2026:event-50b603c8</id>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Manufacturers already have the data they need, what they lack is the time to turn it into decisions&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;e27刊文指出东南亚制造业者已积累充足生产数据，但缺乏将数据转化为决策的时间与工具&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;东南亚制造业数据决策缺口，为工业AI分析与低代码决策工具厂商创造切入机会&lt;/p&gt;&lt;p&gt;标签：合作机会 | 类型：industry_report | 地区：东南亚 | 来源：e27 东南亚科技产业分析&lt;/p&gt;</summary>
   </entry>
   <entry>
-    <title>Factory收购浏览器智能体公司Composite</title>
-    <link href="https://thenextweb.com/news/factory-acquires-composite-browser-agent-droids"/>
-    <id>tag:weekly-report,2026:event-3e3ccf72</id>
-    <published>2026-12-24T00:00:00Z</published>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;AI coding startup Factory acquires browser-agent maker Composite&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;AI编程初创公司Factory收购浏览器智能体开发商Composite，后者以Droids产品著称&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;AI编程工具厂商通过并购补齐浏览器智能体能力，Agent赛道整合加速&lt;/p&gt;&lt;p&gt;标签：合作机会 | 类型：ma | 地区：欧洲 | 来源：The Next Web&lt;/p&gt;</summary>
+    <title>新加坡上调网络安全威胁警戒级别</title>
+    <link href="https://e.vnexpress.net/news/tech/tech-news/singapore-raises-cyber-threat-alert-level-to-heightened-state-5159587.html"/>
+    <id>tag:weekly-report,2026:event-2fb7dcf7</id>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Singapore raises cyber threat alert level to &amp;#x27;heightened state&amp;#x27;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;新加坡将网络安全威胁警戒级别上调至&amp;#x27; heightened state&amp;#x27;（提高状态）&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;新加坡提升网安警戒级别，将推动政府与企业网安预算增加及安全服务采购&lt;/p&gt;&lt;p&gt;标签：警示信号 | 类型：strategy | 地区：亚太 | 来源：VnExpress Tech&lt;/p&gt;</summary>
   </entry>
   <entry>
-    <title>中国物理AI企业累计订单超120亿日元</title>
-    <link href="https://36kr.jp/505626/"/>
-    <id>tag:weekly-report,2026:event-d4f756ee</id>
-    <published>2026-12-24T00:00:00Z</published>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;異なるロボットに「共通の頭脳」、工場からホテルまで　中国フィジカルAI新興、累計受注120億円超&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;中国物理AI新兴企业为不同机器人提供通用大脑方案，覆盖工厂到酒店场景，累计订单超120亿日元&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;中国具身智能通用大脑方案商订单放量，机器人中间件与场景集成合作机会显现&lt;/p&gt;&lt;p&gt;标签：合作机会 | 类型：strategy | 地区：亚太 | 来源：36Kr Japan&lt;/p&gt;</summary>
-  </entry>
-  <entry>
-    <title>Gangstar Mirage City将于2027年2月停运</title>
-    <link href="https://www.pocketgamer.biz/gangstar-mirage-city-to-shut-down-in-february-2027/"/>
-    <id>tag:weekly-report,2026:event-614b4f95</id>
-    <published>2026-12-24T00:00:00Z</published>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Gangstar Mirage City to shut down in February 2027&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;手游Gangstar Mirage City宣布将于2027年2月停止运营&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;手游产品生命周期终止，运营方服务器与云资源预算将重新分配&lt;/p&gt;&lt;p&gt;标签：警示信号 | 类型：strategy | 地区：全球 | 来源：PocketGamer.biz&lt;/p&gt;</summary>
-  </entry>
-  <entry>
-    <title>Lowe's重启企业风投布局</title>
-    <link href="https://www.modernretail.co/retailers/lowes-breaks-into-venture-capital-investing-again/?utm_campaign=modernretaildis&amp;utm_medium=rss&amp;utm_source=general-rss"/>
-    <id>tag:weekly-report,2026:event-13ae9c6c</id>
-    <published>2026-12-24T00:00:00Z</published>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;Lowe’s breaks into venture capital investing (again)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;美国家居建材零售商Lowe&amp;#x27;s宣布重启企业风险投资业务，设立专项基金投资零售科技与供应链创新企业&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;北美零售巨头重启CVC，零售科技与供应链SaaS创业者迎来新LP和战略投资方&lt;/p&gt;&lt;p&gt;标签：资金流向 | 类型：strategy | 地区：全球 | 来源：Modern Retail&lt;/p&gt;</summary>
-  </entry>
-  <entry>
-    <title>印度MeitY拟出台AI智能体支付与数据规则</title>
-    <link href="https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"/>
-    <id>tag:weekly-report,2026:event-f9a33c0f</id>
-    <published>2026-12-24T00:00:00Z</published>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;MeitY Proposes Rules For AI Agents Making Payments, Sharing Data&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;印度电子与信息技术部（MeitY）提出针对AI智能体执行支付与数据共享的监管规则草案&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;印度AI Agent支付监管框架落地预期，金融科技与Agent开发者合规成本与合作机会并存&lt;/p&gt;&lt;p&gt;标签：警示信号 | 类型：strategy | 地区：亚太 | 来源：Inc42&lt;/p&gt;</summary>
+    <title>e27建议新加坡试点钢铁认证跨境互认</title>
+    <link href="https://e27.co/one-steel-certificate-for-two-markets-singapore-should-test-it-20261217/"/>
+    <id>tag:weekly-report,2026:event-bd2a5408</id>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary type="html">&lt;p&gt;&lt;strong&gt;原题：&lt;/strong&gt;One steel certificate for two markets? Singapore should test it&lt;/p&gt;&lt;p&gt;&lt;strong&gt;内容概要：&lt;/strong&gt;新加坡媒体e27发文建议新加坡试点&amp;#x27;一份钢铁认证通行两国市场&amp;#x27;的跨境互认机制，以降低区域钢铁贸易合规成本&lt;/p&gt;&lt;p&gt;&lt;strong&gt;点评：&lt;/strong&gt;东南亚钢铁贸易合规互认若落地，将带动跨境认证数字化平台与供应链SaaS需求&lt;/p&gt;&lt;p&gt;标签：合作机会 | 类型：industry_report | 地区：亚太 | 来源：e27 东南亚科技产业分析&lt;/p&gt;</summary>
   </entry>
   <entry>
     <title>全球AI视野 Top5 · 2026-12-25</title>
