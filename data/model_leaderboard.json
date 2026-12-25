@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T02:20:44+08:00",
-  "fetched_date": "2026-12-25",
+  "generated_at": "2026-12-26T02:22:33+08:00",
+  "fetched_date": "2026-12-26",
   "source": {
     "name": "AIHOT 大模型排行榜",
     "leaderboard_url": "https://aihot.virxact.com/leaderboard",
@@ -14,11 +14,11 @@
       "name": "Claude Opus 5.6",
       "provider": "Anthropic",
       "release_date": "2026-12-21",
-      "completeness": "32 项评测 覆盖 85%",
+      "completeness": "33 项评测 覆盖 89%",
       "cache_price": "¥1.34",
       "input_price": "¥26.72",
       "output_price": "¥133.58",
-      "consensus_score": 79.0,
+      "consensus_score": 78.6,
       "detail_url": "https://aihot.virxact.com/leaderboard/claude-opus-5-6"
     },
     {
@@ -42,23 +42,11 @@
       "cache_price": "¥1.34",
       "input_price": "¥53.43",
       "output_price": "¥267.16",
-      "consensus_score": 77.4,
+      "consensus_score": 77.3,
       "detail_url": "https://aihot.virxact.com/leaderboard/claude-fable-5-2"
     },
     {
       "rank": 4,
-      "name": "Claude Sonnet 5.6",
-      "provider": "Anthropic",
-      "release_date": "2026-12-21",
-      "completeness": "31 项评测 覆盖 82%",
-      "cache_price": "¥0.67",
-      "input_price": "¥13.36",
-      "output_price": "¥66.79",
-      "consensus_score": 75.8,
-      "detail_url": "https://aihot.virxact.com/leaderboard/claude-sonnet-5-6"
-    },
-    {
-      "rank": 5,
       "name": "Gemini 4 Neon",
       "provider": "Google",
       "release_date": "2026-11-18",
@@ -68,6 +56,18 @@
       "output_price": "¥100.19",
       "consensus_score": 75.4,
       "detail_url": "https://aihot.virxact.com/leaderboard/gemini-4-neon"
+    },
+    {
+      "rank": 5,
+      "name": "Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "release_date": "2026-12-21",
+      "completeness": "32 项评测 覆盖 85%",
+      "cache_price": "¥0.67",
+      "input_price": "¥13.36",
+      "output_price": "¥66.79",
+      "consensus_score": 75.4,
+      "detail_url": "https://aihot.virxact.com/leaderboard/claude-sonnet-5-6"
     },
     {
       "rank": 6,
@@ -102,7 +102,7 @@
       "cache_price": "¥0.5",
       "input_price": "¥10.02",
       "output_price": "¥50.09",
-      "consensus_score": 73.7,
+      "consensus_score": 73.6,
       "detail_url": "https://aihot.virxact.com/leaderboard/gemini-helium"
     },
     {
@@ -114,7 +114,7 @@
       "cache_price": "¥2.67",
       "input_price": "¥53.43",
       "output_price": "¥267.16",
-      "consensus_score": 73.0,
+      "consensus_score": 72.9,
       "detail_url": "https://aihot.virxact.com/leaderboard/gpt-6-2-astra"
     },
     {
@@ -174,7 +174,7 @@
       "cache_price": "¥0.5",
       "input_price": "¥10.02",
       "output_price": "¥50.09",
-      "consensus_score": 71.8,
+      "consensus_score": 71.7,
       "detail_url": "https://aihot.virxact.com/leaderboard/gemini-4-hydrogen"
     },
     {
@@ -222,7 +222,7 @@
       "cache_price": "¥0.04",
       "input_price": "¥2",
       "output_price": "¥8",
-      "consensus_score": 69.3,
+      "consensus_score": 69.4,
       "detail_url": "https://aihot.virxact.com/leaderboard/kimi-k-3-2-flash"
     },
     {
@@ -246,7 +246,7 @@
       "cache_price": "¥0.02",
       "input_price": "¥1",
       "output_price": "¥4",
-      "consensus_score": 69.3,
+      "consensus_score": 69.2,
       "detail_url": "https://aihot.virxact.com/leaderboard/deepseek-v-4-1-flash-1214"
     },
     {
@@ -294,7 +294,7 @@
       "cache_price": "¥0.3",
       "input_price": "¥5",
       "output_price": "¥20",
-      "consensus_score": 67.6,
+      "consensus_score": 67.5,
       "detail_url": "https://aihot.virxact.com/leaderboard/minimax-m-4"
     },
     {
@@ -335,6 +335,18 @@
     },
     {
       "rank": 28,
+      "name": "Mistral 5 Flash",
+      "provider": "Mistral AI",
+      "release_date": "2026-12-17",
+      "completeness": "22 项评测 覆盖 74%",
+      "cache_price": "¥0.17",
+      "input_price": "¥1.4",
+      "output_price": "¥4.01",
+      "consensus_score": 66.6,
+      "detail_url": "https://aihot.virxact.com/leaderboard/mistral-5-flash"
+    },
+    {
+      "rank": 29,
       "name": "GPT-6 Sol",
       "provider": "OpenAI",
       "release_date": "2026-09-22",
@@ -344,18 +356,6 @@
       "output_price": "¥66.79",
       "consensus_score": 66.5,
       "detail_url": "https://aihot.virxact.com/leaderboard/gpt-6-sol"
-    },
-    {
-      "rank": 29,
-      "name": "Mistral 5 Flash",
-      "provider": "Mistral AI",
-      "release_date": "2026-12-17",
-      "completeness": "21 项评测 覆盖 70%",
-      "cache_price": "¥0.17",
-      "input_price": "¥1.4",
-      "output_price": "¥4.01",
-      "consensus_score": 66.4,
-      "detail_url": "https://aihot.virxact.com/leaderboard/mistral-5-flash"
     },
     {
       "rank": 30,
@@ -378,7 +378,7 @@
       "cache_price": "¥0.7",
       "input_price": "¥7",
       "output_price": "¥20",
-      "consensus_score": 66.2,
+      "consensus_score": 66.1,
       "detail_url": "https://aihot.virxact.com/leaderboard/step-5"
     },
     {
@@ -462,7 +462,7 @@
       "cache_price": "¥2",
       "input_price": "¥8",
       "output_price": "¥28",
-      "consensus_score": 64.5,
+      "consensus_score": 64.4,
       "detail_url": "https://aihot.virxact.com/leaderboard/glm-5-3"
     },
     {
@@ -470,7 +470,7 @@
       "name": "Muse Ember",
       "provider": "Meta",
       "release_date": "2026-11-09",
-      "completeness": "24 项评测 覆盖 74%",
+      "completeness": "23 项评测 覆盖 70%",
       "cache_price": "¥0.0267",
       "input_price": "¥0.67",
       "output_price": "¥3.34",
@@ -486,7 +486,7 @@
       "cache_price": "¥1.5",
       "input_price": "¥12",
       "output_price": "¥36",
-      "consensus_score": 64.1,
+      "consensus_score": 64.0,
       "detail_url": "https://aihot.virxact.com/leaderboard/qwen-3-8-max-0902"
     },
     {
@@ -510,7 +510,7 @@
       "cache_price": "¥2",
       "input_price": "¥20",
       "output_price": "¥100",
-      "consensus_score": 63.8,
+      "consensus_score": 63.7,
       "detail_url": "https://aihot.virxact.com/leaderboard/kimi-k-3"
     },
     {
@@ -563,18 +563,6 @@
     },
     {
       "rank": 47,
-      "name": "Inkling 2 Small",
-      "provider": "Thinking Machines Lab",
-      "release_date": "2026-11-05",
-      "completeness": "28 项评测 覆盖 78%",
-      "cache_price": "¥0.2",
-      "input_price": "¥2",
-      "output_price": "¥6.68",
-      "consensus_score": 63.3,
-      "detail_url": "https://aihot.virxact.com/leaderboard/inkling-2-small"
-    },
-    {
-      "rank": 48,
       "name": "GPT-5.6 Terra",
       "provider": "OpenAI",
       "release_date": "2026-07-09",
@@ -584,6 +572,18 @@
       "output_price": "¥80.15",
       "consensus_score": 63.3,
       "detail_url": "https://aihot.virxact.com/leaderboard/gpt-5-6-terra"
+    },
+    {
+      "rank": 48,
+      "name": "Inkling 2 Small",
+      "provider": "Thinking Machines Lab",
+      "release_date": "2026-11-05",
+      "completeness": "28 项评测 覆盖 78%",
+      "cache_price": "¥0.2",
+      "input_price": "¥2",
+      "output_price": "¥6.68",
+      "consensus_score": 63.3,
+      "detail_url": "https://aihot.virxact.com/leaderboard/inkling-2-small"
     },
     {
       "rank": 49,
@@ -606,7 +606,7 @@
       "cache_price": "¥0.3",
       "input_price": "¥6",
       "output_price": "¥18",
-      "consensus_score": 62.6,
+      "consensus_score": 62.5,
       "detail_url": "https://aihot.virxact.com/leaderboard/hy-4-preview"
     }
   ],
