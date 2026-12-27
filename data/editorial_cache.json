@@ -1360,108 +1360,108 @@
       "generated_at": "2026-12-21 05:30"
     },
     "monthly:2026-12": {
-      "input_hash": "fc97aceb5f1e4d43b196710fdf05a63b3bd6343bddeceb75cc8990c4b7ea47d2",
+      "input_hash": "35dfc73577d259203771dc2f9a7e3384d70f92b71868053da0a0cf0d2bff704f",
       "editorial": {
         "editorial_title": "AI基建独撑，扩张与支付同步收缩",
-        "mainline": "上月区域扩张与支付金融科技仍是亚太出海的两条主线，本月两者事实数分别较基线回落30和70，降温最明显；同期AI与云基础设施虽较基线少25条，但仍在4个周次持续出现，且出现阿里打通1688与Alibaba.com、Accio扩至10万工厂等落地动作。资金与注意力正从跨境支付和区域铺点，转向能直接嵌入制造与供应链的AI基础设施，判断是出海BD的议价筹码正从牌照与本地合作转向AI能力与数据转化效率。",
+        "mainline": "上月支付与商户物流仍是出海叙事重心，本月两者事实量分别较基线减少70和21条，而AI与云基础设施以271条维持唯一高位，区域扩张也从151条降至122条。降温并非需求消失，而是资金与注意力向AI基建集中：东南亚融资额达142亿美元但交易数降35%，阿里将1688与Alibaba.com打通并把Accio扩至10万工厂。判断是出海BD的议价对象正从支付牌照与物流节点转向AI算力与工厂数据接口。",
         "themes": {
           "ai_infra": {
-            "narrative": "本月AI基建从模型层转向制造与供应链落地：阿里把1688与Alibaba.com打通，Accio扩至10万工厂；Naver Bird登顶韩国生产力榜，Cloudflare发布TEPD解耦方案扩展多模态LLM。e27同时指出东南亚制造商数据充足但决策转化不足，说明瓶颈已从算力转向应用转化。",
+            "narrative": "AI基建本月仍是唯一高位趋势，但事实量较基线少24条。变化在于竞争从模型层下沉到工厂与数据接口：阿里把1688与Alibaba.com打通，Accio扩至10万工厂；Naver Bird登顶韩国生产力榜。",
             "drivers": [
-              "阿里打通1688与Alibaba.com并将Accio扩至10万工厂",
+              "阿里打通1688与Alibaba.com，Accio扩至10万工厂",
               "Naver Bird登顶韩国生产力榜",
-              "Cloudflare发布TEPD解耦扩展多模态LLM方案"
+              "东南亚2026融资142亿美元但交易数降35%"
             ],
-            "uncertainty": "e27指出东南亚制造商数据充足但决策转化不足，落地效果可能低于工厂覆盖数所暗示的规模。",
-            "next_validation": "验证Accio在10万工厂中的实际使用与成交转化，以及Naver Bird榜单排名能否维持。"
+            "uncertainty": "e27指出东南亚制造商数据充足但决策转化不足，工厂侧AI落地可能慢于平台侧扩张。",
+            "next_validation": "下月验证Accio工厂接入后是否出现可量化的询盘或成交转化数据。"
           },
           "expansion": {
-            "narrative": "区域扩张本月从铺点转向单点重注：Go-Jek进军河内并推进5亿美元海外扩张，Rakuten TV与Polsat Box Go合作进入波兰，两家网安公司谈新加坡跨境扩张。但整体事实数较基线少30，扩张节奏在放缓，合作与内容授权成为主要进入方式。",
+            "narrative": "区域扩张事实量从151条降至122条，但动作更集中：Go-Jek进军河内并推进5亿美元海外扩张，两家网安公司谈新加坡跨境扩张，Rakuten TV与Polsat Box Go合作进入波兰。",
             "drivers": [
-              "Go-Jek进军河内并推进5亿美元海外扩张",
-              "Rakuten TV与Polsat Box Go合作拓展波兰",
-              "两家网安公司谈新加坡跨境扩张"
+              "Go-Jek进军河内，推进5亿美元海外扩张",
+              "两家网安公司谈新加坡跨境扩张",
+              "Rakuten TV与Polsat Box Go合作拓展波兰"
             ],
-            "uncertainty": "Go-Jek河内落地尚处早期，5亿美元扩张能否转化为份额未见验证。",
-            "next_validation": "跟踪Go-Jek河内上线后的订单与司机规模，以及网安公司新加坡扩张是否落地。"
+            "uncertainty": "扩张事件集中在少数头部玩家，整体事实量下滑说明中小出海主体的区域动作在减少。",
+            "next_validation": "下月验证Go-Jek河内业务是否公布订单或骑手规模，以及新加坡网安扩张是否落地实体。"
           },
           "payments": {
-            "narrative": "支付金融科技本月明显降温，事实数较基线少70。动作从规模扩张转向产品与资本运作：Nubank上线AI Agents并预计2031年前ROE超40%、启动回购，Kakao Bank联手KODIT供应200亿韩元担保贷款，Whatnot推礼品卡加码直播电商。",
+            "narrative": "支付与金融科技事实量从134条降至64条，降幅最大。剩余动作转向存量效率：Nubank上线AI Agents并预计2031年前ROE超40%、启动回购；Kakao Bank联手KODIT供应200亿韩元担保贷款。",
             "drivers": [
               "Nubank上线AI Agents功能",
               "Nubank预计2031年前ROE超40%并启动回购",
               "Kakao Bank联手KODIT供应200亿韩元担保贷款"
             ],
-            "uncertainty": "Nubank的ROE目标与回购属前瞻指引，AI Agents对收入的贡献尚未披露。",
-            "next_validation": "验证Nubank AI Agents的用户渗透与回购执行进度，以及Kakao Bank担保贷款的放款规模。"
+            "uncertainty": "Nubank的ROE目标与回购是前瞻指引，AI Agents尚未披露用户或收入贡献。",
+            "next_validation": "下月验证Nubank AI Agents是否披露使用量，以及拉美新支付牌照或融资事件是否继续缺席。"
           },
           "compliance": {
-            "narrative": "合规与安全本月是唯一未降温的方向，事实数较基线略增。欧盟AI脱衣应用禁令生效并设最高€35M罚款，欧盟竞争负责人承诺更多DMA与反垄断调查，FTC与DOJ要求AI反向收购雇佣须提交并购申报，Extension AI加入Kakao、Toss漏洞赏金计划。",
+            "narrative": "合规与安全是唯一较基线微增的趋势。变化在于监管从平台竞争转向AI内容与并购口径：欧盟AI脱衣应用禁令生效并设最高3500万欧元罚款，FTC与DOJ要求AI反向收购雇佣须提交并购申报。",
             "drivers": [
               "欧盟AI脱衣应用禁令生效，最高罚€35M",
-              "欧盟竞争负责人承诺更多DMA与反垄断调查",
-              "FTC与DOJ要求AI反向收购雇佣须提交并购申报"
+              "FTC与DOJ要求AI反向收购雇佣须提交并购申报",
+              "欧盟竞争负责人承诺更多DMA与反垄断调查"
             ],
-            "uncertainty": "禁令与DMA调查多为规则宣示，实际执法案例与罚款落地节奏尚不明确。",
-            "next_validation": "观察欧盟是否出现首例AI脱衣应用罚款，以及DMA新调查是否正式立案。"
+            "uncertainty": "禁令刚生效，执法案例与罚款尺度尚未出现，实际约束力待观察。",
+            "next_validation": "下月验证是否出现首例依据该禁令的处罚或下架，以及AI反向收购申报是否被实际触发。"
           },
           "developer": {
-            "narrative": "开发者与平台生态本月降温，事实数较基线少27。KakaoMap将推首尔公交秒级实时追踪，e27呼吁初创公司重估用户参与指标，东南亚短租市场客流增速超游客增速，比特币年内跌49.6%仍跑赢多家企业软件股，反映平台侧从增长指标转向留存与资产效率。",
+            "narrative": "开发者与平台生态事实量从67条降至40条。变化是平台侧转向实时数据与留存指标：KakaoMap将推首尔公交秒级实时追踪，e27呼吁初创公司重估用户参与指标，东南亚短租客流增速超游客增速。",
             "drivers": [
               "KakaoMap将推首尔公交秒级实时追踪",
               "e27呼吁初创公司重估用户参与指标",
               "东南亚短租市场客流增速超游客增速"
             ],
-            "uncertainty": "e27的指标重估属观点呼吁，尚无平台方实际调整指标的证据。",
-            "next_validation": "验证KakaoMap秒级追踪是否上线，以及是否有平台公开调整参与指标口径。"
+            "uncertainty": "比特币年内跌49.6%仍跑赢多家企业软件股，说明该聚类混入资产价格信号，生态降温判断需剔除。",
+            "next_validation": "下月验证KakaoMap实时追踪是否上线，以及东南亚初创是否公布参与指标口径调整。"
           },
           "commerce": {
-            "narrative": "电商、商户与物流本月降温最明显，事实数较基线少21。微信支付合作阿布扎比并在沙特设港口物流公司，Shopify发布产品更新，商户支持伊利诺伊州信用卡法案，梅西百货高端业态Bloomingdale's和Bluemercury销售领涨，显示中东物流与高端零售成为少数增量。",
+            "narrative": "电商、商户与物流事实量从49条降至28条。剩余动作集中在中东节点与商户政策：微信支付合作阿布扎比并在沙特设港口物流公司，商户支持伊利诺伊州信用卡法案，Shopify发布产品更新。",
             "drivers": [
               "微信支付合作阿布扎比，沙特设港口物流公司",
-              "Shopify发布产品更新",
-              "梅西百货高端业态Bloomingdale's和Bluemercury销售领涨"
+              "商户支持伊利诺伊州信用卡法案",
+              "Shopify发布产品更新"
             ],
-            "uncertainty": "中东物流布局尚处设立阶段，伊利诺伊州信用卡法案对商户成本的影响未定。",
-            "next_validation": "跟踪沙特港口物流公司是否投入运营，以及伊利诺伊州信用卡法案是否通过。"
+            "uncertainty": "中东物流与支付合作尚处设立阶段，伊利诺伊州法案走向未定，商户侧影响无法量化。",
+            "next_validation": "下月验证沙特港口物流公司是否公布运营时间表，以及伊利诺伊州信用卡法案是否进入表决。"
           }
         },
         "theme_titles": {
           "ai_infra": "阿里打通1688与Alibaba.com，Accio覆盖10万工厂",
           "expansion": "Go-Jek进军河内，推进5亿美元海外扩张",
-          "payments": "Nubank上线AI Agents，Kakao Bank转向担保贷款",
-          "compliance": "欧盟AI脱衣应用禁令生效，最高罚€35M",
-          "developer": "KakaoMap推首尔公交秒级追踪，e27呼吁重估参与指标",
+          "payments": "Nubank上线AI Agents并启动回购，拉美支付转向效率",
+          "compliance": "欧盟AI脱衣应用禁令生效，最高罚3500万欧元",
+          "developer": "KakaoMap推首尔公交秒级追踪，开发者生态转向留存",
           "commerce": "微信支付合作阿布扎比，沙特设港口物流公司"
         }
       },
       "channel": "DeepSeek",
-      "generated_at": "2026-12-27 22:21"
+      "generated_at": "2026-12-28 06:08"
     },
     "weekly:2026-W52": {
-      "input_hash": "aebfd878fbb2ead413f101238622344e950dba823da1160a8d4c98b60f88c89d",
+      "input_hash": "ef0fc89e53f7091c0279e8ee4e15ddae5d84e9b91c0b73bc3c77fceb1f5685b3",
       "editorial": {
         "editorial_title": "亚太AI分发与本地化合作窗口打开",
-        "mainline": "韩国本土AI应用登顶生产力榜，阿里把Accio铺到十万工厂，亚太AI工具的分发渠道与本地化产品合作正在成形；同时Go-Jek以5亿美元进军河内、Rakuten TV借合作进入波兰，区域扩张从单点试水转向排期锁定。",
+        "mainline": "韩国本土AI应用登顶生产力榜，阿里把1688与Alibaba.com打通并扩至十万工厂，亚太AI工具的分发渠道与本地化产品合作窗口正在打开；同时Gojek、Rakuten等区域玩家以并购与内容合作加速跨境扩张，出海BD应优先锁定本地渠道与运营排期。",
         "themes": {
-          "ai_infra": "Naver Bird在韩国生产力榜登顶，说明本土AI工具已能靠本地渠道起量；阿里把1688与Alibaba.com打通、Accio覆盖十万工厂，把AI采购工具推向跨境供给端。东南亚制造商数据充足却难转化决策，工具层与数据层的合作缺口正在暴露。",
-          "expansion": "Go-Jek以5亿美元海外扩张计划进入河内，把印尼打法复制到越南；Square Enix提前公布FFXIV 2027年活动排期，为云游戏与直播合作留出锁定窗口。Rakuten TV借Polsat Box Go进入波兰，网安公司则把新加坡当作跨境跳板。",
-          "payments": "Kakao Bank与KODIT联手投放200亿韩元担保贷款，数字银行与公共信用机构的合作模式为金融科技信贷提供参照；Whatnot推礼品卡把支付工具嵌入直播电商。Corpay放弃加价收购Bill，支付并购的定价纪律正在收紧。",
-          "developer": "KakaoMap把首尔公交数据做到秒级实时，交通数据供应商与城市出行API的合作窗口随之打开；e27建议新加坡试点钢铁认证跨境互认，指向区域标准互认的落地路径。消除类游戏竞争规则生变，买量与变现节奏需重估。",
-          "compliance": "印度对WhatsApp生态竞争启动反垄断审查，即时通讯的AI集成与第三方接入规则面临调整；德国部长敦促TikTok启动欧洲所有权谈判，中资平台本地化结构压力上升。Palo Alto以5.5亿美元收购Terra Security，安全并购仍在加码。",
-          "operations": "MercadoLibre连续八个季度营收超过GameStop，拉美电商的规模效应被反复验证，基建与支付配套的投资价值随之凸显；Grab新增工程与平台岗位，组织重心向技术侧倾斜。印度非营利组织请求阻止Muse独家上线WhatsApp，平台排他合作正被监管盯上。"
+          "ai_infra": "Naver Bird登顶韩国生产力榜，显示本土AI工具已能抢占分发入口；阿里打通1688与Alibaba.com并把Accio扩至十万工厂，把工厂直连做成AI采购入口。东南亚融资额仍高但交易数降35%，数据充足却难转化决策，渠道与本地化合作比单纯融资更关键。",
+          "expansion": "Go-Jek以5亿美元海外扩张推进河内落地，网安公司借新加坡做跨境跳板，Rakuten TV联手Polsat Box Go进入波兰；Square Enix提前公布FFXIV 2027年活动排期，把MMO资料片运营周期拉长，云游戏与直播合作窗口被提前锁定。",
+          "payments": "Kakao Bank联手KODIT投放200亿韩元担保贷款，数字银行与公共信用机构的合作模式为金融科技信贷提供参照；Whatnot推礼品卡加码直播电商，Corpay放弃加价收购Bill，支付并购估值分歧与直播电商支付配套同时显现。",
+          "developer": "KakaoMap将首尔公交数据升级到秒级实时追踪，交通数据供应商与城市出行API合作窗口打开；e27建议新加坡试点钢铁认证跨境互认，BionIT Labs获670万欧元融资，消除类游戏竞争规则生变，平台生态的合规与数据能力成为合作门槛。",
+          "compliance": "印度对WhatsApp生态竞争展开反垄断审查，即时通讯AI集成与第三方接入规则面临调整；德国部长敦促TikTok启动欧洲所有权谈判，Punjab & Sind Bank披露未遂网安事件，Palo Alto以5.5亿美元收购Terra Security，合规与安全投入同步抬升。",
+          "operations": "MercadoLibre连续八个季度营收超过GameStop，拉美电商基建与支付配套的投资价值被重新定价；Grab新增七个工程与平台岗位，印度非营利组织请求监管阻止Muse独家上线WhatsApp，平台独家合作与组织扩张同时成为经营变量。"
         },
         "theme_titles": {
-          "ai_infra": "韩国AI应用登顶，阿里工厂工具扩至十万",
-          "expansion": "Go-Jek进军河内，日本游戏厂商锁定长周期排期",
+          "ai_infra": "韩国AI应用登顶，阿里打通工厂直连",
+          "expansion": "Gojek进军河内，日韩内容商锁定长周期合作",
           "payments": "Kakao Bank借政策性担保扩普惠信贷",
           "developer": "KakaoMap推首尔公交秒级实时追踪",
           "compliance": "印度审查WhatsApp生态，德国施压TikTok所有权",
-          "operations": "MercadoLibre营收连续跑赢美国零售标的"
+          "operations": "MercadoLibre营收连续八季跑赢美国零售标的"
         }
       },
       "channel": "DeepSeek",
-      "generated_at": "2026-12-27 22:21"
+      "generated_at": "2026-12-28 06:08"
     }
   }
 }
