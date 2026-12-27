@@ -433,7 +433,7 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
       <div class="m-issue">
         <div class="m-vol" id="volLabel">VOL.2026-12-27</div>
         <div class="m-line" id="cnDate">2026年12月27日 星期日</div>
-        <div class="m-line"><span class="m-live"></span>最新采集 2026-12-26｜展示 2026-12-26 成熟批次</div>
+        <div class="m-line"><span class="m-live"></span>最新采集 2026-12-27｜展示 2026-12-26 成熟批次</div>
       </div>
     </div>
   </header>
@@ -650,7 +650,7 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
         <aside class="f-rail">
           <section class="f-glass">
             <h3>今日摘要</h3>
-
+            <div class="f-notice">最新批次仅 3 条，当前展示最近一个信息量更完整的批次</div>
             <div class="f-scoreboard">
               <div class="f-score"><strong>6</strong><span>合格事件</span></div>
               <div class="f-score"><strong>2</strong><span>覆盖地区</span></div>
@@ -660,11 +660,13 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
           </section>
           <section class="f-glass">
             <h3>报告入口</h3>
-            <a class="f-report" href="#tab-weekly" data-goto="weekly"><strong>本周报告</strong><span>155 条事件，13 家重点公司</span></a>
-            <a class="f-report" href="#tab-monthly" data-goto="monthly"><strong>本月报告</strong><span>901 条事件，23 家重点公司</span></a>
+            <a class="f-report" href="#tab-weekly" data-goto="weekly"><strong>本周报告</strong><span>158 条事件，13 家重点公司</span></a>
+            <a class="f-report" href="#tab-monthly" data-goto="monthly"><strong>本月报告</strong><span>904 条事件，23 家重点公司</span></a>
           </section>
           <section class="f-glass">
             <h3>历史导航</h3>
+
+            <button class="f-date hisdate" data-date="2026-12-27" type="button"><span>2026-12-27</span><span>1 条</span></button>
 
             <button class="f-date hisdate" data-date="2026-12-25" type="button"><span>2026-12-25</span><span>12 条</span></button>
 
@@ -674,9 +676,7 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
 
             <button class="f-date hisdate" data-date="2026-12-22" type="button"><span>2026-12-22</span><span>37 条</span></button>
 
-            <button class="f-date hisdate" data-date="2026-12-21" type="button"><span>2026-12-21</span><span>39 条</span></button>
-
-            <button class="f-date" id="goAll" type="button"><span>全部历史</span><span>231 天</span></button>
+            <button class="f-date" id="goAll" type="button"><span>全部历史</span><span>232 天</span></button>
           </section>
         </aside>
       </div>
@@ -698,7 +698,7 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
             <article class="pcover">
               <div class="p-tags">
                 <span class="p-ptag">周报</span>
-                <span class="p-ptag">2026-12-21 至 2026-12-26</span>
+                <span class="p-ptag">2026-12-21 至 2026-12-27</span>
                 <span class="p-ptag p-ptag-green">更新中</span>
               </div>
               <p class="p-editorial">东南亚制造数据变现与平台合规双线收紧</p>
@@ -707,7 +707,7 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
               <div class="pcover-stats">
                 <div class="pcover-stat"><strong>6</strong><span>本周主题</span></div>
                 <div class="pcover-stat"><strong>123</strong><span>重要事件</span></div>
-                <div class="pcover-stat"><strong>155</strong><span>合格事实</span></div>
+                <div class="pcover-stat"><strong>158</strong><span>合格事实</span></div>
               </div>
             </article>
 
@@ -722,7 +722,7 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
 
               <a href="#wt-2026-W52-developer"><span class="toc-num">04</span>KakaoMap推首尔公交秒级实时追踪<em>9 条</em></a>
 
-              <a href="#wt-2026-W52-compliance"><span class="toc-num">05</span>印度审查WhatsApp生态，德国敦促TikTok谈判<em>6 条</em></a>
+              <a href="#wt-2026-W52-compliance"><span class="toc-num">05</span>印度审查WhatsApp生态，德国敦促TikTok谈判<em>7 条</em></a>
 
               <a href="#wt-2026-W52-operations"><span class="toc-num">06</span>MercadoLibre营收连续八季跑赢GameStop<em>4 条</em></a>
 
@@ -846,7 +846,7 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
                   <div class="pwin-meta">
                     <span class="p-lbl p-lbl-green">高</span>
                     <span class="p-lbl">亚太</span>
-                    <span class="p-lbl p-lbl-copper">6 条证据</span>
+                    <span class="p-lbl p-lbl-copper">7 条证据</span>
                   </div>
                   <p>对象：ByteDance/TikTok｜主要区域：亚太</p>
                   <h4 class="p-evidence-title">证据事件</h4>
@@ -10165,7 +10165,7 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
 
             <button class="pbtn active" data-period-target="wp-2026-W52" type="button">
               <strong>2026年第52周（更新中）</strong>
-              <span>2026-12-21 至 2026-12-26</span>
+              <span>2026-12-21 至 2026-12-27</span>
               <em>更新中</em>
             </button>
 
@@ -10388,15 +10388,15 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
             <article class="pcover">
               <div class="p-tags">
                 <span class="p-ptag">月报</span>
-                <span class="p-ptag">2026-12-01 至 2026-12-26</span>
+                <span class="p-ptag">2026-12-01 至 2026-12-27</span>
                 <span class="p-ptag p-ptag-green">更新中</span>
               </div>
-              <p class="p-editorial">AI基建独撑，扩张与支付同步收缩</p>
+              <p class="p-editorial">AI基建加码，支付与平台生态退潮</p>
               <h2>2026-12 月度趋势更新趋势与结构月报</h2>
-              <div class="p-mainline"><strong>本月主线</strong><p>上月扩张与支付仍在放量，本月两者同时降温：区域扩张事实数较基线减少25.7，支付与金融科技减少67.0，而AI与云基础设施虽较基线回落18.7，仍以269条事实居首。变化集中在两条线：阿里把1688与Alibaba.com打通、Accio扩至10万工厂，Cloudflare发布TEPD解耦多模态LLM方案，说明AI投入正从模型层转向供应链与推理基础设施；同时Go-Jek以5亿美元进军河内、Rakuten TV借Polsat Box Go进入波兰，扩张仍在发生但更依赖合作而非自建。判断：资源正从支付与开发者生态向AI基建和跨境合作集中。</p></div>
+              <div class="p-mainline"><strong>本月主线</strong><p>上月支付金融科技与开发者生态尚在扩张，本月两者事实量分别回落约五成和四成，而AI与云基础设施逆势增加逾四成，合规安全同步升温。变化源于AI落地从模型层转向工厂、数据与多模态基础设施，同时监管对AI并购、DMA与内容安全密集出手。判断：出海资源正从支付与平台补贴转向AI基建与合规能力，拉美支付与全球开发者生态的收缩需下月确认是否持续。</p></div>
               <div class="pcover-stats">
                 <div class="pcover-stat"><strong>6</strong><span>结构趋势</span></div>
-                <div class="pcover-stat"><strong>901</strong><span>合格事实</span></div>
+                <div class="pcover-stat"><strong>904</strong><span>合格事实</span></div>
                 <div class="pcover-stat"><strong>23</strong><span>涉及对象</span></div>
               </div>
             </article>
@@ -10404,17 +10404,17 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
             <nav class="ptoc" aria-label="本月看点">
               <strong>本月看点</strong>
 
-              <a href="#mt-2026-12-ai_infra"><span class="toc-num">01</span>阿里打通1688与Alibaba.com，Accio覆盖10万工厂<em>延续 · 269 个独立事实</em></a>
+              <a href="#mt-2026-12-ai_infra"><span class="toc-num">01</span>阿里Accio扩至10万工厂，AI基建向制造与金融中台渗透<em>延续 · 269 个独立事实</em></a>
 
-              <a href="#mt-2026-12-expansion"><span class="toc-num">02</span>Go-Jek以5亿美元进军河内，Rakuten TV借合作入波兰<em>延续 · 121 个独立事实</em></a>
+              <a href="#mt-2026-12-expansion"><span class="toc-num">02</span>Go-Jek进军河内，亚太平台以5亿美元推进海外扩张<em>延续 · 121 个独立事实</em></a>
 
-              <a href="#mt-2026-12-payments"><span class="toc-num">03</span>Nubank上线AI Agents，Kakao Bank转做担保贷款<em>降温 · 64 个独立事实</em></a>
+              <a href="#mt-2026-12-payments"><span class="toc-num">03</span>拉美支付降温，Nubank转向AI Agents与回购<em>降温 · 64 个独立事实</em></a>
 
-              <a href="#mt-2026-12-compliance"><span class="toc-num">04</span>欧盟AI脱衣应用禁令生效，FTC要求AI雇佣申报并购<em>延续 · 50 个独立事实</em></a>
+              <a href="#mt-2026-12-compliance"><span class="toc-num">04</span>欧盟AI脱衣应用禁令生效，FTC与DOJ收紧AI雇佣并购申报<em>升温 · 51 个独立事实</em></a>
 
-              <a href="#mt-2026-12-developer"><span class="toc-num">05</span>KakaoMap推首尔公交秒级追踪，e27呼吁重估参与指标<em>降温 · 40 个独立事实</em></a>
+              <a href="#mt-2026-12-developer"><span class="toc-num">05</span>开发者生态降温，KakaoMap推首尔公交秒级追踪<em>降温 · 40 个独立事实</em></a>
 
-              <a href="#mt-2026-12-commerce"><span class="toc-num">06</span>微信支付合作阿布扎比，沙特设港口物流公司<em>降温 · 28 个独立事实</em></a>
+              <a href="#mt-2026-12-commerce"><span class="toc-num">06</span>电商物流降温，微信支付合作阿布扎比并设沙特港口物流公司<em>降温 · 28 个独立事实</em></a>
 
             </nav>
             <section class="pblock">
@@ -10425,15 +10425,15 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
                   <span class="p-lbl p-lbl-green">延续</span>
                   <span class="p-lbl">全球</span>
                 </div>
-                <h3>阿里打通1688与Alibaba.com，Accio覆盖10万工厂</h3>
-                <p class="p-narrative">AI基建本月从模型层转向交易与推理层：阿里把1688与Alibaba.com打通并将Accio扩至10万工厂，Cloudflare发布TEPD解耦多模态LLM扩展方案，NH投资证券新设AX部门并挖角Kakao Pay AI负责人。</p>
-                <p class="p-narrative">本月在 4 个周次持续出现，共 269 个独立事实；较基线 -18.7 个事实。</p>
+                <h3>阿里Accio扩至10万工厂，AI基建向制造与金融中台渗透</h3>
+                <p class="p-narrative">阿里打通1688与Alibaba.com并将Accio扩至10万工厂，Cloudflare发布TEPD解耦多模态LLM扩展方案，NH投资证券新设AX部门并挖角Kakao Pay AI负责人。AI投入从模型层转向工厂数据、推理基础设施与金融机构中台。</p>
+                <p class="p-narrative">本月在 4 个周次持续出现，共 269 个独立事实；较基线 +41.6 个事实。</p>
                 <details class="pwin-details">
                   <summary>变化详情</summary>
-                  <p>跨周：4 周 · 269 个独立事实（基线均值 287.7 个）</p>
-                  <p>驱动因素：阿里打通1688与Alibaba.com，Accio扩至10万工厂；Cloudflare发布TEPD解耦扩展多模态LLM方案；NH投资证券新设AX部门并挖角Kakao Pay AI负责人</p>
-                  <p>不确定性：e27指出东南亚制造商数据充足但决策转化不足，AI落地效果尚未验证。</p>
-                  <p>下月验证：下月验证Accio工厂数是否继续增长，以及TEPD是否被第三方采用。</p>
+                  <p>跨周：4 周 · 269 个独立事实（基线均值 295.0 个）</p>
+                  <p>驱动因素：阿里打通1688与Alibaba.com，Accio覆盖10万工厂；Cloudflare发布TEPD解耦扩展多模态LLM方案；NH投资证券新设AX部门并挖角Kakao Pay AI负责人</p>
+                  <p>不确定性：e27指出东南亚制造商数据充足但决策转化不足，工厂端AI落地效果尚未验证。</p>
+                  <p>下月验证：下月验证Accio工厂侧实际交易或使用数据，以及NH投资证券AX部门是否公布具体产品。</p>
                   <h4 class="p-evidence-title">代表证据</h4>
                   <ul class="pwin-evidence">
 
@@ -10454,15 +10454,15 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
                   <span class="p-lbl p-lbl-green">延续</span>
                   <span class="p-lbl">亚太</span>
                 </div>
-                <h3>Go-Jek以5亿美元进军河内，Rakuten TV借合作入波兰</h3>
-                <p class="p-narrative">区域扩张本月转向合作与单点突破：Go-Jek进军河内推进5亿美元海外扩张，Rakuten TV与Polsat Box Go合作拓展波兰，两家网安公司谈新加坡跨境扩张，SE公布FFXIV 2027年首批活动。</p>
-                <p class="p-narrative">本月在 4 个周次持续出现，共 121 个独立事实；较基线 -25.7 个事实。</p>
+                <h3>Go-Jek进军河内，亚太平台以5亿美元推进海外扩张</h3>
+                <p class="p-narrative">Go-Jek进军河内并推进5亿美元海外扩张，两家网安公司谈新加坡跨境扩张，Rakuten TV与Polsat Box Go合作拓展波兰。亚太平台从本地运营转向跨境复制与区域合作。</p>
+                <p class="p-narrative">本月在 4 个周次持续出现，共 121 个独立事实；较基线 +0.4 个事实。</p>
                 <details class="pwin-details">
                   <summary>变化详情</summary>
-                  <p>跨周：4 周 · 121 个独立事实（基线均值 146.7 个）</p>
-                  <p>驱动因素：Go-Jek进军河内，推进5亿美元海外扩张；Rakuten TV与Polsat Box Go合作拓展波兰；两家网安公司谈新加坡跨境扩张</p>
-                  <p>不确定性：扩张事实数较基线减少25.7，合作模式能否替代自建尚不明确。</p>
-                  <p>下月验证：下月验证Go-Jek河内业务是否落地运营，及波兰合作是否上线。</p>
+                  <p>跨周：4 周 · 121 个独立事实（基线均值 151.0 个）</p>
+                  <p>驱动因素：Go-Jek进军河内，推进5亿美元海外扩张；两家网安公司谈新加坡跨境扩张；Rakuten TV与Polsat Box Go合作拓展波兰</p>
+                  <p>不确定性：扩张事实量较基线仅微增，河内落地进度与网安公司跨境是否成行仍不明。</p>
+                  <p>下月验证：下月验证Go-Jek河内业务上线或投入披露，以及网安公司新加坡扩张是否落地。</p>
                   <h4 class="p-evidence-title">代表证据</h4>
                   <ul class="pwin-evidence">
 
@@ -10483,15 +10483,15 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
                   <span class="p-lbl p-lbl-green">降温</span>
                   <span class="p-lbl">拉美</span>
                 </div>
-                <h3>Nubank上线AI Agents，Kakao Bank转做担保贷款</h3>
-                <p class="p-narrative">支付与金融科技本月明显降温，事实数较基线减少67.0：Nubank上线AI Agents并预计2031年前ROE超40%启动回购，Kakao Bank联手KODIT供应200亿韩元担保贷款，Whatnot推礼品卡加码直播电商。</p>
-                <p class="p-narrative">本月在 4 个周次持续出现，共 64 个独立事实；较基线 -67.0 个事实。</p>
+                <h3>拉美支付降温，Nubank转向AI Agents与回购</h3>
+                <p class="p-narrative">支付金融科技事实量较基线回落逾五成。Nubank上线AI Agents功能并预计2031年前ROE超40%、启动回购，Kakao Bank联手KODIT供应200亿韩元担保贷款。增长叙事从放量转向效率与股东回报。</p>
+                <p class="p-narrative">本月在 4 个周次持续出现，共 64 个独立事实；较基线 -53.9 个事实。</p>
                 <details class="pwin-details">
                   <summary>变化详情</summary>
-                  <p>跨周：4 周 · 64 个独立事实（基线均值 131.0 个）</p>
+                  <p>跨周：4 周 · 64 个独立事实（基线均值 134.0 个）</p>
                   <p>驱动因素：Nubank上线AI Agents功能；Nubank预计2031年前ROE超40%并启动回购；Kakao Bank联手KODIT供应200亿韩元担保贷款</p>
-                  <p>不确定性：降温可能反映融资与新品节奏放缓，而非需求收缩。</p>
-                  <p>下月验证：下月验证Nubank AI Agents是否扩至更多市场，及拉美支付融资是否回升。</p>
+                  <p>不确定性：Whatnot推出礼品卡加码直播电商，支付与电商边界模糊，降温幅度可能被低估。</p>
+                  <p>下月验证：下月验证Nubank AI Agents用户采用数据及回购执行，以及拉美支付融资与产品发布是否继续减少。</p>
                   <h4 class="p-evidence-title">代表证据</h4>
                   <ul class="pwin-evidence">
 
@@ -10509,18 +10509,18 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
 
               <article class="pwin" id="mt-2026-12-compliance">
                 <div class="pwin-meta">
-                  <span class="p-lbl p-lbl-green">延续</span>
+                  <span class="p-lbl p-lbl-green">升温</span>
                   <span class="p-lbl">欧洲</span>
                 </div>
-                <h3>欧盟AI脱衣应用禁令生效，FTC要求AI雇佣申报并购</h3>
-                <p class="p-narrative">合规与安全本月从审查转向执法落地：欧盟AI脱衣应用禁令生效最高罚€35M，FTC与DOJ要求AI反向收购雇佣须提交并购申报，欧盟竞争负责人承诺更多DMA与反垄断调查，Extension AI加入Kakao、Toss漏洞赏金计划。</p>
-                <p class="p-narrative">本月在 4 个周次持续出现，共 50 个独立事实；较基线 +2.0 个事实。</p>
+                <h3>欧盟AI脱衣应用禁令生效，FTC与DOJ收紧AI雇佣并购申报</h3>
+                <p class="p-narrative">欧盟AI脱衣应用禁令生效并设最高€35M罚款，欧盟竞争负责人承诺更多DMA与反垄断调查，FTC与DOJ要求AI反向收购雇佣须提交并购申报。监管从内容安全扩展到AI交易结构与平台竞争。</p>
+                <p class="p-narrative">本月在 4 个周次持续出现，共 51 个独立事实；较基线 +14.5 个事实。</p>
                 <details class="pwin-details">
                   <summary>变化详情</summary>
-                  <p>跨周：4 周 · 50 个独立事实（基线均值 48.0 个）</p>
-                  <p>驱动因素：欧盟AI脱衣应用禁令生效，最高罚€35M；FTC与DOJ要求AI反向收购雇佣须提交并购申报；欧盟竞争负责人承诺更多DMA与反垄断调查</p>
-                  <p>不确定性：罚款与申报要求能否实际执行，取决于成员国与机构资源。</p>
-                  <p>下月验证：下月验证是否出现首例€35M罚单，及AI雇佣申报是否被正式受理。</p>
+                  <p>跨周：4 周 · 51 个独立事实（基线均值 49.3 个）</p>
+                  <p>驱动因素：欧盟AI脱衣应用禁令生效，最高罚€35M；欧盟竞争负责人承诺更多DMA与反垄断调查；FTC与DOJ要求AI反向收购雇佣须提交并购申报</p>
+                  <p>不确定性：Extension AI加入Kakao、Toss漏洞赏金计划属企业自律，监管实际执法力度待观察。</p>
+                  <p>下月验证：下月验证欧盟是否开出首张AI脱衣应用罚单，以及DMA新调查是否正式立案。</p>
                   <h4 class="p-evidence-title">代表证据</h4>
                   <ul class="pwin-evidence">
 
@@ -10541,15 +10541,15 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
                   <span class="p-lbl p-lbl-green">降温</span>
                   <span class="p-lbl">全球</span>
                 </div>
-                <h3>KakaoMap推首尔公交秒级追踪，e27呼吁重估参与指标</h3>
-                <p class="p-narrative">开发者与平台生态本月降温，事实数较基线减少26.0：KakaoMap将推首尔公交秒级实时追踪，e27呼吁初创公司重估用户参与指标，比特币年内跌49.6%仍跑赢多家企业软件股，东南亚短租客流增速超游客增速。</p>
-                <p class="p-narrative">本月在 4 个周次持续出现，共 40 个独立事实；较基线 -26.0 个事实。</p>
+                <h3>开发者生态降温，KakaoMap推首尔公交秒级追踪</h3>
+                <p class="p-narrative">开发者与平台生态事实量较基线回落约四分之一。KakaoMap将推首尔公交秒级实时追踪，e27呼吁初创公司重估用户参与指标，比特币年内跌49.6%仍跑赢多家企业软件股。平台侧转向实时数据服务与指标重估。</p>
+                <p class="p-narrative">本月在 4 个周次持续出现，共 40 个独立事实；较基线 -16.9 个事实。</p>
                 <details class="pwin-details">
                   <summary>变化详情</summary>
-                  <p>跨周：4 周 · 40 个独立事实（基线均值 66.0 个）</p>
+                  <p>跨周：4 周 · 40 个独立事实（基线均值 67.0 个）</p>
                   <p>驱动因素：KakaoMap将推首尔公交秒级实时追踪；e27呼吁初创公司重估用户参与指标；比特币年内跌49.6%仍跑赢多家企业软件股</p>
-                  <p>不确定性：降温可能源于平台更新节奏，而非开发者投入减少。</p>
-                  <p>下月验证：下月验证KakaoMap公交追踪是否上线，及开发者工具发布是否回升。</p>
+                  <p>不确定性：东南亚短租市场客流增速超游客增速，平台生态降温是否波及本地服务尚不明确。</p>
+                  <p>下月验证：下月验证KakaoMap公交追踪上线范围，以及开发者工具类发布是否继续减少。</p>
                   <h4 class="p-evidence-title">代表证据</h4>
                   <ul class="pwin-evidence">
 
@@ -10570,15 +10570,15 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
                   <span class="p-lbl p-lbl-green">降温</span>
                   <span class="p-lbl">全球</span>
                 </div>
-                <h3>微信支付合作阿布扎比，沙特设港口物流公司</h3>
-                <p class="p-narrative">电商、商户与物流本月降温，事实数较基线减少20.0：微信支付合作阿布扎比并在沙特设港口物流公司，商户支持伊利诺伊州信用卡法案，Shopify发布产品更新，梅西百货高端业态Bloomingdale&#39;s和Bluemercury销售领涨。</p>
-                <p class="p-narrative">本月在 4 个周次持续出现，共 28 个独立事实；较基线 -20.0 个事实。</p>
+                <h3>电商物流降温，微信支付合作阿布扎比并设沙特港口物流公司</h3>
+                <p class="p-narrative">电商、商户与物流事实量较基线回落约三成。微信支付合作阿布扎比并在沙特设港口物流公司，Shopify发布产品更新，梅西百货高端业态Bloomingdale&#39;s和Bluemercury销售领涨。中东物流布局与高端零售成为少数增量。</p>
+                <p class="p-narrative">本月在 4 个周次持续出现，共 28 个独立事实；较基线 -14.0 个事实。</p>
                 <details class="pwin-details">
                   <summary>变化详情</summary>
-                  <p>跨周：4 周 · 28 个独立事实（基线均值 48.0 个）</p>
-                  <p>驱动因素：微信支付合作阿布扎比，沙特设港口物流公司；商户支持伊利诺伊州信用卡法案；Shopify发布产品更新</p>
-                  <p>不确定性：中东物流布局与信用卡法案走向均未定，降温是否持续待观察。</p>
-                  <p>下月验证：下月验证沙特港口物流公司是否注册运营，及伊利诺伊州法案是否推进。</p>
+                  <p>跨周：4 周 · 28 个独立事实（基线均值 49.0 个）</p>
+                  <p>驱动因素：微信支付合作阿布扎比，沙特设港口物流公司；Shopify发布产品更新；梅西百货高端业态Bloomingdale&#39;s和Bluemercury销售领涨</p>
+                  <p>不确定性：商户支持伊利诺伊州信用卡法案，支付监管可能改变商户侧成本结构，影响尚未显现。</p>
+                  <p>下月验证：下月验证微信支付阿布扎比合作与沙特港口物流公司是否落地运营，以及Shopify更新是否带动商户增长。</p>
                   <h4 class="p-evidence-title">代表证据</h4>
                   <ul class="pwin-evidence">
 
@@ -10602,15 +10602,15 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
 
             <article class="pwin">
               <div class="pwin-meta">
-                <span class="p-lbl p-lbl-green">延续</span>
+                <span class="p-lbl p-lbl-green">升温</span>
                 <span class="p-lbl">亚太</span>
               </div>
-              <h3>Kakao公司延续</h3>
+              <h3>Kakao公司升温</h3>
 
-              <p class="p-narrative">本月在 4 个周次持续出现，共 13 个独立事实；较基线 +1.7 个事实。</p>
+              <p class="p-narrative">本月在 4 个周次持续出现，共 13 个独立事实；较基线 +4.6 个事实。</p>
               <details class="pwin-details">
                 <summary>变化详情</summary>
-                <p>跨周：4 周 · 13 个独立事实（基线均值 11.3 个）</p>
+                <p>跨周：4 周 · 13 个独立事实（基线均值 11.7 个）</p>
                 <h4 class="p-evidence-title">代表证据</h4>
                 <ul class="pwin-evidence">
 
@@ -10633,10 +10633,10 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
               </div>
               <h3>Naver公司延续</h3>
 
-              <p class="p-narrative">本月在 4 个周次持续出现，共 11 个独立事实；较基线 -2.3 个事实。</p>
+              <p class="p-narrative">本月在 4 个周次持续出现，共 11 个独立事实；较基线 -0.6 个事实。</p>
               <details class="pwin-details">
                 <summary>变化详情</summary>
-                <p>跨周：4 周 · 11 个独立事实（基线均值 13.3 个）</p>
+                <p>跨周：4 周 · 11 个独立事实（基线均值 14.3 个）</p>
                 <h4 class="p-evidence-title">代表证据</h4>
                 <ul class="pwin-evidence">
 
@@ -10659,7 +10659,7 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
               </div>
               <h3>MercadoLibre公司延续</h3>
 
-              <p class="p-narrative">本月在 4 个周次持续出现，共 9 个独立事实；较基线 -0.3 个事实。</p>
+              <p class="p-narrative">本月在 4 个周次持续出现，共 9 个独立事实；较基线 +1.9 个事实。</p>
               <details class="pwin-details">
                 <summary>变化详情</summary>
                 <p>跨周：4 周 · 9 个独立事实（基线均值 9.3 个）</p>
@@ -10685,10 +10685,10 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
               </div>
               <h3>Tencent公司升温</h3>
 
-              <p class="p-narrative">本月在 4 个周次持续出现，共 7 个独立事实；较基线 +3.0 个事实。</p>
+              <p class="p-narrative">本月在 4 个周次持续出现，共 7 个独立事实；较基线 +4.1 个事实。</p>
               <details class="pwin-details">
                 <summary>变化详情</summary>
-                <p>跨周：4 周 · 7 个独立事实（基线均值 4.0 个）</p>
+                <p>跨周：4 周 · 7 个独立事实（基线均值 4.7 个）</p>
                 <h4 class="p-evidence-title">代表证据</h4>
                 <ul class="pwin-evidence">
 
@@ -10706,25 +10706,25 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
 
             <article class="pwin">
               <div class="pwin-meta">
-                <span class="p-lbl p-lbl-green">延续</span>
-                <span class="p-lbl">亚太</span>
+                <span class="p-lbl p-lbl-green">升温</span>
+                <span class="p-lbl">中资</span>
               </div>
-              <h3>Rakuten公司延续</h3>
+              <h3>ByteDance/TikTok公司升温</h3>
 
-              <p class="p-narrative">本月在 4 个周次持续出现，共 7 个独立事实；较基线 -1.7 个事实。</p>
+              <p class="p-narrative">本月在 4 个周次持续出现，共 7 个独立事实；较基线 +2.1 个事实。</p>
               <details class="pwin-details">
                 <summary>变化详情</summary>
-                <p>跨周：4 周 · 7 个独立事实（基线均值 8.7 个）</p>
+                <p>跨周：4 周 · 7 个独立事实（基线均值 6.7 个）</p>
                 <h4 class="p-evidence-title">代表证据</h4>
                 <ul class="pwin-evidence">
 
-                  <li><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNZmp3dGdYMEViN0pDQi10RGdBMWxUMzMyY01vTWZoQVJNRE5zWVlvWGs4MFhIOWdCNnR5TDdZUGlaR25VbVk3bGVHaUdMMTRWZnB6TEtkcmRmcWx0d3N5YXBoXzZkc2VxWk91cHJldUZKVWdjWVpwaWpSTjRJb2Z5bXp3TzM4RmZlZGxxSEJGeVVYQlFtczNCRFJ6YXRmd1dMOV9fNVBXakN6VVVObkE?oc=5" target="_blank">Rakuten TV与Polsat Box Go合作拓展波兰</a><span>2026-12-22 · Advanced Television · 合作机会</span></li>
+                  <li><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQRUVMMDBwUWlYT1dJcFVwSG5zZF8zb0dhYTdHNE5FN3dtNW4zT2dTS0lQZlJiRHVkNEZ0Ny1WQ2VJSTZxcXI0WlNRd1c1Rl9jZXQ2SlpGU0s5bjlPVzZkZVJObGI4LU1fTkNKV2RsZ19rVXdFelBldHV6VXdDNllUWEZwZkVwbWN3aXg0ckZ2VHZFMkkwdnEwM2NkV1UzR0k3cl9YeER4VXc5UUgyZHdN?oc=5" target="_blank">即梦发布Seedance 2.6视频AI模型</a><span>2026-12-20 · KuCoin · 中资出海</span></li>
 
-                  <li><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxObnBMODFLS0VJbUVKMUNWa1hqNldyazNJLVdEQlpYaG96LUlZNFN0VTVEMUFuR1hjZEIxNTZuZG1DNFVmZXhTTGJ0V29Td0tQVFRFTnhKVVRjVi1HVXAxLXdfN0hWZ0JPaHJ6OUV3QnNwY092bE14WXBudzlZS21kTUVzLTR6MUVzUkhpcjdFaDB6eDVVNUk3ejcxMWJNYnBTNHhkdE0tOHo?oc=5" target="_blank">VNPT与乐天Symphony合作建设下一代电信基础设施</a><span>2026-12-18 · Vietnam.vn · 合作机会</span></li>
+                  <li><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQZjQ3YVlmSVNxNzZ1Y0d2a1dwcjFmNGNUQ1puUFAyUG5uT1dtVF85dUpCTGVkTjJfaDNfS2d0cy1aT3U2UjFMUTljYnB1c0J4SXltVXZFcThRMFhpUDd3YVI2RkJfRVZVNmUtYk9sMmwtbm1yYzFvVUJUc3BJR3F2NXJjdmxkbkVsNDI3Wkxwbm0xb0djZG5JUF81Ri1wV3Voc1BqMDR0aFZQWm41bDRVTXdTOXc5MWM?oc=5" target="_blank">字节跳动发布Seedance 2.6，AI视频价格战升温</a><span>2026-12-16 · Caixin Global · 中资出海</span></li>
 
-                  <li><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1lZU5vZjJtRDU5N0g3QVh1dWRGWHF4dDVISmxzZDFmVjhvcDRBc2VoekxPWWhfRWptV0Jrc3J4MkRIa3VFZzJlS0VXSFB2TnhCSHdfRG1BcGJ5UGRjSGRXUXAxWkxvVDFPZVpJVDN1aWxNa1prblE?oc=5" target="_blank">DRESSX与乐天合作优化LLM广告投放</a><span>2026-12-06 · Trend Hunter · 合作机会</span></li>
+                  <li><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1OUmpDc21EU0tjUkNralBqNl9xcjdqbWtLOXFGTTFLZlBOU1U1SzBGOTQwTHBfVjF5RDl6bTNRWC1VSHIwdE4yd3l5VVo5NExIVC1Nb2hCdmEtcjBXVXNnZGVVUUsxZlBucDFSS1U3Mzc?oc=5" target="_blank">德国部长敦促TikTok启动欧洲所有权谈判</a><span>2026-12-23 · Miami Herald · 中资出海</span></li>
 
-                  <li><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1YZnY3RDJYemRWdDFabFhkWWN5ODdRS1l5UUNPd0tCd2wwX01zYWRnZ1pxMW4zRmo2WTBUYlNuV1dLb2Q1MTNhOWFqREo4V1RnU2FLTl9BeW51YzZ5Q1ZYNmc2SEV1TzBwbldvQlN1cklZV2dwT2c?oc=5" target="_blank">乐天移动海外数据免费升至10GB</a><span>2026-12-01 · BigGo Finance · 合作机会</span></li>
+                  <li><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxOLTRVTldYYmk2ODlSSkV4WllNelFXM2RGSG9rYW9nT21HdXRmOWxCZ3dPNG9WbW42NlFsMFJvVy1pbnBXWjU2Zko4dm00bjJEdDFBN3JHWXRDNmFNdzI0NXBBZnNOOHkwQzJBSzF3UVJaRl9sNWVyWWxDbjEwMkUxT1Z4U3lfQXVTNHpwOGRlNnJCWEd1enNPRldYTW9OU0RtOWdXUFVXZDJHYmlNN0Zfd3BhN0tfUEU?oc=5" target="_blank">中金研报：字节、阿里大模型ARR突破</a><span>2026-12-21 · Moomoo · 中资出海</span></li>
 
                 </ul>
               </details>
@@ -10743,10 +10743,10 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
               </div>
               <h3>AI延续</h3>
 
-              <p class="p-narrative">本月在 4 个周次持续出现，共 378 个独立事实；较基线 -15.3 个事实。</p>
+              <p class="p-narrative">本月在 4 个周次持续出现，共 379 个独立事实；较基线 +69.3 个事实。</p>
               <details class="pwin-details">
                 <summary>变化详情</summary>
-                <p>跨周：4 周 · 378 个独立事实（基线均值 393.3 个）</p>
+                <p>跨周：4 周 · 379 个独立事实（基线均值 405.0 个）</p>
                 <h4 class="p-evidence-title">代表证据</h4>
                 <ul class="pwin-evidence">
 
@@ -10769,10 +10769,10 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
               </div>
               <h3>支付降温</h3>
 
-              <p class="p-narrative">本月在 4 个周次持续出现，共 97 个独立事实；较基线 -98.0 个事实。</p>
+              <p class="p-narrative">本月在 4 个周次持续出现，共 97 个独立事实；较基线 -78.3 个事实。</p>
               <details class="pwin-details">
                 <summary>变化详情</summary>
-                <p>跨周：4 周 · 97 个独立事实（基线均值 195.0 个）</p>
+                <p>跨周：4 周 · 97 个独立事实（基线均值 199.7 个）</p>
                 <h4 class="p-evidence-title">代表证据</h4>
                 <ul class="pwin-evidence">
 
@@ -10790,15 +10790,15 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
 
             <article class="pwin">
               <div class="pwin-meta">
-                <span class="p-lbl p-lbl-green">延续</span>
+                <span class="p-lbl p-lbl-green">升温</span>
                 <span class="p-lbl">亚太</span>
               </div>
-              <h3>综合科技延续</h3>
+              <h3>综合科技升温</h3>
 
-              <p class="p-narrative">本月在 4 个周次持续出现，共 76 个独立事实；较基线 +2.7 个事实。</p>
+              <p class="p-narrative">本月在 4 个周次持续出现，共 76 个独立事实；较基线 +20.8 个事实。</p>
               <details class="pwin-details">
                 <summary>变化详情</summary>
-                <p>跨周：4 周 · 76 个独立事实（基线均值 73.3 个）</p>
+                <p>跨周：4 周 · 76 个独立事实（基线均值 74.3 个）</p>
                 <h4 class="p-evidence-title">代表证据</h4>
                 <ul class="pwin-evidence">
 
@@ -10821,10 +10821,10 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
               </div>
               <h3>云与SaaS延续</h3>
 
-              <p class="p-narrative">本月在 4 个周次持续出现，共 40 个独立事实；较基线 -11.7 个事实。</p>
+              <p class="p-narrative">本月在 4 个周次持续出现，共 40 个独立事实；较基线 -3.3 个事实。</p>
               <details class="pwin-details">
                 <summary>变化详情</summary>
-                <p>跨周：4 周 · 40 个独立事实（基线均值 51.7 个）</p>
+                <p>跨周：4 周 · 40 个独立事实（基线均值 53.3 个）</p>
                 <h4 class="p-evidence-title">代表证据</h4>
                 <ul class="pwin-evidence">
 
@@ -10847,10 +10847,10 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
               </div>
               <h3>电商降温</h3>
 
-              <p class="p-narrative">本月在 4 个周次持续出现，共 17 个独立事实；较基线 -13.7 个事实。</p>
+              <p class="p-narrative">本月在 4 个周次持续出现，共 17 个独立事实；较基线 -9.7 个事实。</p>
               <details class="pwin-details">
                 <summary>变化详情</summary>
-                <p>跨周：4 周 · 17 个独立事实（基线均值 30.7 个）</p>
+                <p>跨周：4 周 · 17 个独立事实（基线均值 31.0 个）</p>
                 <h4 class="p-evidence-title">代表证据</h4>
                 <ul class="pwin-evidence">
 
@@ -14917,7 +14917,7 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
 
             <button class="pbtn active" data-period-target="mp-2026-12" type="button">
               <strong>2026-12 月度趋势更新</strong>
-              <span>2026-12-01 至 2026-12-26</span>
+              <span>2026-12-01 至 2026-12-27</span>
               <em>更新中</em>
             </button>
 
@@ -15853,13 +15853,31 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
         <div class="m-overline">全部事件</div>
         <div class="m-headline-row">
           <h2 class="m-title-sec">事件库</h2>
-          <span class="m-head-meta">按日期折叠，共 232 天</span>
+          <span class="m-head-meta">按日期折叠，共 233 天</span>
         </div>
       </div>
 
       <section class="h-list">
 
-        <div class="h-card open" data-date="2026-12-26">
+        <div class="h-card open" data-date="2026-12-27">
+          <button class="h-head" type="button">
+            <span class="h-date">2026-12-27</span>
+            <span class="h-meta">1 条<span class="h-caret">›</span></span>
+          </button>
+          <div class="h-body">
+
+            <a class="h-event" href="https://www.techinasia.com/news/singapore-identifies-ai-tools-data-breaches" target="_blank" data-filterable data-region="亚太" data-company="" data-text="Singapore identifies AI tools behind recent data breaches 新加坡监管机构将AI工具纳入数据泄露溯源，企业AI使用合规审查与数据防泄漏采购将升温 新加坡当局确认近期数据泄露事件涉及特定AI工具的使用 亚太 Tech in Asia ">
+              <span>
+                <span class="h-title">新加坡查明数据泄露涉及AI工具</span>
+                <span class="h-sub">点评：新加坡监管机构将AI工具纳入数据泄露溯源，企业AI使用合规审查与数据防泄漏采购将升温</span>
+              </span>
+              <span class="h-side">Tech in Asia</span>
+            </a>
+
+          </div>
+        </div>
+
+        <div class="h-card" data-date="2026-12-26">
           <button class="h-head" type="button">
             <span class="h-date">2026-12-26</span>
             <span class="h-meta">6 条<span class="h-caret">›</span></span>
