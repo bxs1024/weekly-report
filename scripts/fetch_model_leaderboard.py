@@ -28,14 +28,18 @@ import json
 import os
 import re
 import sys
+import time
 from datetime import datetime
 
 import requests
 from bs4 import BeautifulSoup
 
-LB_URL = "https://aihot.virxact.com/leaderboard"
-METH_URL = "https://aihot.virxact.com/leaderboard/methodology"
-BASE_URL = "https://aihot.virxact.com"
+LB_URL = "https://aihot.news/leaderboard"
+METH_URL = "https://aihot.news/leaderboard/sources"
+BASE_URL = "https://aihot.news"
+
+# 仅对临时网络抖动/源站 5xx（含 EdgeOne/CF 522 回源超时）重试；4xx 立即失败
+_RETRYABLE_STATUS = {500, 502, 503, 504, 520, 521, 522, 523, 524}
 
 HEADERS = {
     "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -78,10 +82,26 @@ def _decode_response(resp):
     return resp.content.decode('utf-8', errors='replace')
 
 
-def _fetch(session, url):
-    resp = session.get(url, headers=HEADERS, timeout=30)
-    resp.raise_for_status()
-    return _decode_response(resp)
+def _fetch(session, url, retries=3, backoff=2.0):
+    last_exc = None
+    for attempt in range(retries):
+        try:
+            resp = session.get(url, headers=HEADERS, timeout=30)
+            if resp.status_code in _RETRYABLE_STATUS and attempt < retries - 1:
+                wait = backoff * (2 ** attempt)
+                print(f"  ⚠️ 请求返回 {resp.status_code}（第 {attempt + 1}/{retries} 次），{wait:.0f}s 后重试：{url}")
+                time.sleep(wait)
+                continue
+            resp.raise_for_status()
+            return _decode_response(resp)
+        except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as exc:
+            last_exc = exc
+            if attempt >= retries - 1:
+                raise
+            wait = backoff * (2 ** attempt)
+            print(f"  ⚠️ 请求异常 {type(exc).__name__}（第 {attempt + 1}/{retries} 次），{wait:.0f}s 后重试：{url}")
+            time.sleep(wait)
+    raise last_exc
 
 
 def _to_float(s):

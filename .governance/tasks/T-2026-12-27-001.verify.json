@@ -1,0 +1,49 @@
+{
+  "task_id": "T-2026-12-27-001",
+  "at": "2026-12-27T14:09:12+00:00",
+  "base": "",
+  "head": "c4f71ae",
+  "changed_files": [],
+  "results": [
+    {
+      "cmd": "C:/Users/16120/AppData/Local/Python/bin/python scripts/run_tests.py scripts/test_aihot_fetch.py",
+      "exit_code": 0,
+      "seconds": 0.7,
+      "output_hash": "341a181fb5750cc4",
+      "tail": [
+        "  PASS test_urls_use_canonical_aihot_news_domain",
+        "== scripts/test_aihot_fetch.py: 20 passed, 0 failed",
+        "TOTAL FAIL 0",
+        "ERROR | 未提取到任何热点（选择器与 AI 兜底均失败）。保留旧数据不覆盖，退出码 2。",
+        "ERROR | 未提取到任何热点（选择器与 AI 兜底均失败）。保留旧数据不覆盖，退出码 2。"
+      ]
+    },
+    {
+      "cmd": "C:/Users/16120/AppData/Local/Python/bin/python scripts/run_tests.py scripts/test_backlog_discipline.py",
+      "exit_code": 0,
+      "seconds": 0.2,
+      "output_hash": "f243d7f552612ed0",
+      "tail": [
+        "  PASS test_counterfactual_empty_list_is_allowed",
+        "  PASS test_counterfactual_missing_field_is_detected",
+        "  PASS test_counterfactual_unknown_id_is_detected",
+        "== scripts/test_backlog_discipline.py: 6 passed, 0 failed",
+        "TOTAL FAIL 0"
+      ]
+    },
+    {
+      "cmd": "C:/Users/16120/AppData/Local/Python/bin/python scripts/run_tests.py scripts/test_architecture.py",
+      "exit_code": 0,
+      "seconds": 0.3,
+      "output_hash": "97331a61462b8bb8",
+      "tail": [
+        "  PASS test_renderer_does_not_call_models",
+        "  PASS test_repo_paths_anchor_to_file",
+        "  PASS test_view_selectors_stay_pure",
+        "== scripts/test_architecture.py: 8 passed, 0 failed",
+        "TOTAL FAIL 0"
+      ]
+    }
+  ],
+  "verdict": "accepted"
+}

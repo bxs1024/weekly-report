@@ -105,7 +105,7 @@ def test_hot_title_excludes_status_tag():
 def test_hot_extracts_summary_and_story_url():
     items = _hot_items()
     assert items[0]['summary'] == '摘要一'
-    assert items[0]['story_url'] == 'https://aihot.virxact.com/story/aaa'
+    assert items[0]['story_url'] == 'https://aihot.news/story/aaa'
 
 
 def test_hot_rank_from_aria_label():
@@ -193,7 +193,7 @@ def test_lb_field_names_stay_display_compatible():
     assert row['output_price'] == '¥134.09'
     assert row['cache_price'] == '¥1.34'
     assert row['consensus_score'] == 73.9
-    assert row['detail_url'] == 'https://aihot.virxact.com/leaderboard/claude-opus-5-5'
+    assert row['detail_url'] == 'https://aihot.news/leaderboard/claude-opus-5-5'
 
 
 def test_lb_handles_pending_price():
@@ -240,3 +240,81 @@ def test_isolation_commits_only_own_data_files():
 def test_isolation_no_silent_error_swallow():
     """抓取步骤不得用 `|| echo` 吞掉失败。"""
     assert '|| echo' not in _aihot_workflow()
+
+
+# ─────────────────────────── 域名迁移与重试 ───────────────────────────
+
+def _mock_resp(status_code, text='ok'):
+    resp = mock.Mock()
+    resp.status_code = status_code
+    resp.headers = {'content-type': 'text/html; charset=utf-8'}
+    resp.text = text
+    resp.content = text.encode('utf-8')
+    if status_code >= 400:
+        import requests
+        err = requests.exceptions.HTTPError(f'{status_code} Server Error')
+        resp.raise_for_status.side_effect = err
+    else:
+        resp.raise_for_status.return_value = None
+    return resp
+
+
+def test_urls_use_canonical_aihot_news_domain():
+    """直接访问带缓存的 aihot.news 正式地址，绕开旧域名与 /moved/ 无缓存跳转。"""
+    import fetch_model_leaderboard
+    for url in (
+        fetch_aihot_hot.HOT_URL,
+        fetch_aihot_hot.STORY_URL,
+        fetch_model_leaderboard.LB_URL,
+        fetch_model_leaderboard.METH_URL,
+        fetch_model_leaderboard.BASE_URL,
+    ):
+        assert url.startswith('https://aihot.news'), url
+        assert 'virxact' not in url, url
+        assert '/moved/' not in url, url
+
+
+def test_fetch_retries_on_522_then_succeeds():
+    """522 回源超时属临时故障，重试后成功应正常返回正文。"""
+    import fetch_model_leaderboard
+    for mod in (fetch_aihot_hot, fetch_model_leaderboard):
+        session = mock.Mock()
+        session.get.side_effect = [_mock_resp(522), _mock_resp(200, '<html>ok</html>')]
+        with mock.patch.object(mod.time, 'sleep') as sleep_mock:
+            out = mod._fetch(session, 'https://aihot.news/hot', retries=3, backoff=1.0)
+        assert out == '<html>ok</html>'
+        assert session.get.call_count == 2
+        sleep_mock.assert_called_once()
+
+
+def test_fetch_raises_after_exhausting_522_retries():
+    """连续 522 耗尽重试后必须抛错，不得静默吞掉失败。"""
+    import requests
+    import fetch_model_leaderboard
+    for mod in (fetch_aihot_hot, fetch_model_leaderboard):
+        session = mock.Mock()
+        session.get.side_effect = [_mock_resp(522), _mock_resp(522), _mock_resp(522)]
+        with mock.patch.object(mod.time, 'sleep'):
+            try:
+                mod._fetch(session, 'https://aihot.news/hot', retries=3, backoff=1.0)
+                assert False, f'{mod.__name__} 应在耗尽重试后抛 HTTPError'
+            except requests.exceptions.HTTPError:
+                pass
+        assert session.get.call_count == 3
+
+
+def test_fetch_does_not_retry_on_404():
+    """4xx 属确定性错误，不应浪费重试次数。"""
+    import requests
+    import fetch_model_leaderboard
+    for mod in (fetch_aihot_hot, fetch_model_leaderboard):
+        session = mock.Mock()
+        session.get.side_effect = [_mock_resp(404)]
+        with mock.patch.object(mod.time, 'sleep') as sleep_mock:
+            try:
+                mod._fetch(session, 'https://aihot.news/hot', retries=3, backoff=1.0)
+                assert False, f'{mod.__name__} 应对 404 立即抛 HTTPError'
+            except requests.exceptions.HTTPError:
+                pass
+        assert session.get.call_count == 1
+        sleep_mock.assert_not_called()
