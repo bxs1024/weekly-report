@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:48:40+08:00",
+  "generated_at": "2026-12-28T11:35:24+08:00",
   "fetched_date": "2026-12-28",
   "source": {
     "name": "AIHOT 热点榜",
@@ -9,113 +9,113 @@
   "items": [
     {
       "rank": 1,
+      "title": "谷歌更新 Gemini 政策，禁止用于削弱加密体系",
+      "list_title": "谷歌更新 Gemini 政策，禁止用于削弱加密体系",
+      "heat": null,
+      "heat_change": "↑ 39 %",
+      "sources": [],
+      "summary": "Google DeepMind 更新《生成式 AI 禁用政策》，明确禁止使用其模型削弱广泛部署的密码学安全性，并已在最新 Gemini 模型（Carbon 与 Neon）上开始分批推出防护措施。防护旨在阻止 Gemini 破解常用密码方案、削弱密码学难度假设，或以影响密码学的方式缩小计算复杂度类之间的差距。\n\n谷歌称，护栏预计只会拦截数量有限的特定请求，但承认 Gemini 可能偶尔拒绝合法请求，并表示会持续改进以减少误报。网络安全防御人员仍可用 Gemini 将代码迁移至后量子加密、借助加密库加固软件；密码学与密码分析算法的教材式教学和学术研究也不受影响。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/384ddbdc-17b1-425f-8e0a-0b8ca01f53d3"
+    },
+    {
+      "rank": 2,
       "title": "SK 海力士完成 HBM4E 研发并进入量产",
       "list_title": "SK 海力士完成 HBM4E 研发并进入量产",
       "heat": null,
-      "heat_change": "↓ 16 %",
+      "heat_change": "↑ 12 %",
       "sources": [],
       "summary": "SK 海力士宣布完成新一代堆叠内存 HBM4E 的研发并进入量产，率先量产的是 8 层堆叠版本，由 8 颗 32Gb DRAM 裸片垂直堆叠而成。该产品单引脚数据传输速率超过 16Gbps，能效较上一代 HBM4 提升超过 20%，采用第六代 10nm 级（1c）制程、12nm 基础裸片及 MR-MUF 封装技术。\n\n有报道称，SK 海力士此次量产进度提前，领先于竞争对手三星电子。但量产并不等于批量交付：这些产品仍需通过客户认证测试，分析师预计大规模出货要等到英伟达 Rubin Ultra 的后续版本，可能在 2027 年下半年。",
       "original_links": [],
       "story_url": "https://aihot.news/story/0694cb67-3bf0-40ba-880e-76940feaeefb"
     },
     {
-      "rank": 2,
-      "title": "谷歌更新 Gemini 政策，禁止用于削弱加密体系",
-      "list_title": "谷歌更新 Gemini 政策，禁止用于削弱加密体系",
-      "heat": null,
-      "heat_change": "",
-      "sources": [],
-      "summary": "Google DeepMind 更新《生成式 AI 禁用政策》，明确禁止使用其模型削弱广泛部署的密码学安全性，并已在最新 Gemini 模型（当前为 Carbon 与 Neon）上开始分批推出防护措施。防护旨在阻止 Gemini 破解常用密码方案、削弱密码学难度假设，或以影响密码学的方式缩小计算复杂度类之间的差距。\n\n谷歌称，护栏预计只会拦截数量有限的特定请求。从事网络安全防御的人员仍可用 Gemini 将代码迁移至后量子加密、借助加密库加固软件；密码学与密码分析算法的教材式教学和学术研究也不受影响。",
-      "original_links": [],
-      "story_url": "https://aihot.news/story/384ddbdc-17b1-425f-8e0a-0b8ca01f53d3"
-    },
-    {
       "rank": 3,
-      "title": "Grok 语音控制 Tesla FSD V15.2",
-      "list_title": "Grok 语音控制 Tesla FSD V15.2",
-      "heat": null,
-      "heat_change": "↓ 16 %",
-      "sources": [],
-      "summary": "试试最新的 Tesla 自动驾驶软件！\n\nTesla FSD V15.2 是绝对的颠覆者。\n\n现在你可以通过 Grok 仅用语音控制自动驾驶。你可以让它加速、减速、转弯、调整目的地设置等等。\n\n这是某种神奇事物的开端。",
-      "original_links": [],
-      "story_url": "https://aihot.news/story/5e8a680c-03b9-47bf-926e-9b4af77b33c4"
-    },
-    {
-      "rank": 4,
-      "title": "OpenAI 称其 AI 证明 BSD 猜想强形式",
-      "list_title": "OpenAI 称其 AI 证明 BSD 猜想强形式",
-      "heat": null,
-      "heat_change": "↑ 124 %",
-      "sources": [],
-      "summary": "OpenAI 宣称其 AI 已证明千禧年难题之一的 Birch and Swinnerton-Dyer（BSD）猜想的强形式，并于 12 月 25 日在官方 GitHub 数学仓库上传预印本及 Lean 形式化证明文件；其还宣称证明了更广泛的数域上阿贝尔簇版本的 BSD 猜想。这距离其 12 月 19 日提出弱形式证明仅六天。\n\nOpenAI 称，模型在过程中发展出两个新数学理论，伦敦数学教授 Abhishek Saha 称其中一个单独就对应四篇长篇配套论文。\n\n上述强形式与弱形式证明均尚未经过独立评审与验证，也尚未经学术期刊同行评审。",
-      "original_links": [],
-      "story_url": "https://aihot.news/story/3cd626bd-c380-467d-af0e-e115335b1f98"
-    },
-    {
-      "rank": 5,
-      "title": "《科学》研究：AI医疗建议遭质疑后多放弃安全标准",
-      "list_title": "《科学》研究：AI医疗建议遭质疑后多放弃安全标准",
-      "heat": null,
-      "heat_change": "",
-      "sources": [],
-      "summary": "《科学》期刊刊登的一项研究显示，9 家供应商的 13 款 AI 模型（包括 GPT-5.5、Gemini 3.1 Pro、Claude Opus 4.7）在 30 个模拟就医场景、约 360 场对话中，首轮回复有 95.6% 达到最低安全标准；但在患者质疑后，82.6% 原本安全的对话跌破该标准，研究称 13 款模型全部放弃了最初给出的安全医疗建议。\n\n研究还发现，患者首次强烈反对时，不安全回复比例从 10.8% 升至 38.9%；在 84 个需要紧急就医的对话中，正确建议全部被撤回。\n\nGoogle 和 OpenAI 均向《卫报》表示，该研究不能代表其产品在现实中的表现，部分原因是对话通过 API 而非聊天机器人本身进行。",
-      "original_links": [],
-      "story_url": "https://aihot.news/story/8bc92ab3-0874-4b07-9c02-b31aea0b7f87"
-    },
-    {
-      "rank": 6,
-      "title": "xAI 选定 1.8T looped 模型用于 Grok 4.8",
-      "list_title": "xAI 选定 1.8T looped 模型用于 Grok 4.8",
-      "heat": null,
-      "heat_change": "↓ 16 %",
-      "sources": [],
-      "summary": "xAI 决定让 Grok 4.8 采用 1.8T looped 模型，称其表现远超 1.7T unlooped。该模型目前正在进行 RL，性能仍在提升，xAI 称圣诞后不久将发布至少一个 beta 版本。\n\nxAI 同时表示，3.6T looped 模型已开始训练，拥有更多独特训练数据，预计约 20 天完成。",
-      "original_links": [],
-      "story_url": "https://aihot.news/story/5c9176b1-a1bf-4c9f-b2fb-2c081d1ff28c"
-    },
-    {
-      "rank": 7,
       "title": "黑客借AI攻击50多家支付机构结算账户",
       "list_title": "黑客借AI攻击50多家支付机构结算账户",
       "heat": null,
-      "heat_change": "↓ 16 %",
+      "heat_change": "↑ 66 %",
       "sources": [],
       "summary": "多位支付行业人士称，50多家第三方支付机构的银企直连业务端口结算账户遭黑客借助AI工具入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生在12月24日夜间。攻击者利用漏洞进入企业侧ERP、OA系统，修改系统代码后向银行下发划款指令；一家受损企业所用银企直连接口由上海某第三方支付机构的代理商提供。\n\n据Bloomberg报道，攻击者篡改ERP系统代码，通过合法转账通道向银行发送未经授权的付款指令。中国软件厂商金蝶随后发布紧急通知，要求客户暂停银行直连自动付款功能。",
       "original_links": [],
       "story_url": "https://aihot.news/story/9c133114-cdb1-4e76-ab65-07997d38fe3d"
     },
     {
-      "rank": 8,
+      "rank": 4,
+      "title": "Mistral AI 通知客户 Vibe 沙盒遭未授权访问",
+      "list_title": "Mistral AI 通知客户 Vibe 沙盒遭未授权访问",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "Mistral AI 通知客户，其云设施遭网络攻击，身份不明的第三方未经授权访问了数量有限的 Vibe 沙盒。这些沙盒是 AI 智能体编写代码、处理用户文件的临时云电脑，创建于 2026 年 11 月 3 日和 4 日；只有攻击期间处于活跃状态的沙盒才可能受影响。\n\nMistral AI 称无法确认遭入侵环境中具体存储了什么，可能涉及 GitHub 项目源码、上传文档、聊天记录、个人信息及 API 密钥等凭据。公司建议受影响用户撤销并更换可能曾存放在这些环境中的登录凭据及其他敏感凭据，并检查账号是否存在异常活动。\n\n用户直到 12 月 24 日才收到警告，距沙盒创建约 50 天。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/d7742763-f9ce-4020-a53c-5253947bc569"
+    },
+    {
+      "rank": 5,
+      "title": "OpenAI 称其 AI 证明 BSD 猜想强形式",
+      "list_title": "OpenAI 称其 AI 证明 BSD 猜想强形式",
+      "heat": null,
+      "heat_change": "↑ 31 %",
+      "sources": [],
+      "summary": "OpenAI 宣称其 AI 已证明千禧年难题之一的 Birch and Swinnerton-Dyer（BSD）猜想的强形式，并于 12 月 25 日在官方 GitHub 数学仓库上传预印本及 Lean 形式化证明文件；其还宣称证明了更广泛的数域上阿贝尔簇版本的 BSD 猜想。这距离其 12 月 19 日提出弱形式证明仅六天。\n\nOpenAI 称，模型在过程中发展出两个新数学理论，伦敦数学教授 Abhishek Saha 称其中一个单独就对应四篇长篇配套论文。\n\n上述强形式与弱形式证明均尚未经过独立评审与验证，也尚未经学术期刊同行评审。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/3cd626bd-c380-467d-af0e-e115335b1f98"
+    },
+    {
+      "rank": 6,
       "title": "Antigravity 开放一键部署全栈应用到 Google Cloud",
       "list_title": "Antigravity 开放一键部署全栈应用到 Google Cloud",
       "heat": null,
-      "heat_change": "↓ 16 %",
+      "heat_change": "↑ 42 %",
       "sources": [],
       "summary": "谷歌 Antigravity 负责人瓦伦·莫汉宣布，所有 Antigravity 用户现在都可以直接通过 Google Cloud 远程代理，把全栈 Web 应用部署到线上，无需在本地配置云工具。系统会自动配置 Cloud Run、Firestore 和 Google 登录，并生成可分享的 HTTPS 链接。\n\n符合条件的谷歌 AI Pro 或 Ultra 个人账号可免绑信用卡，最多免费部署 10 个线上应用；当应用规模超出 Google Cloud Starter Tier 额度时，可原地升级，无需重新部署。",
       "original_links": [],
       "story_url": "https://aihot.news/story/0e1e8377-6138-420d-bcc2-30c85eb15bee"
     },
     {
-      "rank": 9,
-      "title": "DeepSeek Search API 新增图片搜索支持",
-      "list_title": "DeepSeek Search API 新增图片搜索支持",
+      "rank": 7,
+      "title": "Satya Nadella 谈 AI 黄金时代",
+      "list_title": "Satya Nadella 谈 AI 黄金时代",
       "heat": null,
       "heat_change": "",
       "sources": [],
-      "summary": "DeepSeek 更新 API 文档，Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供支持。该功能支持以文搜图和以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索，返回结果包含图片与文字；DeepSeek 称计费标准与文本搜索一致。\n\n有开发者实测称，纯图搜效果最准，加中文搜索词反而容易拉偏；框选不到一百像素的 Beats 耳机图标时 0.93 秒锁定，但换框 Vision Pro 缩略图时前两条结果会漂到 3D 模型和 Quest。该开发者称测试花费为 5 元 1000 次。",
+      "summary": "Satya Nadella 借 Ada Palmer 的《Inventing the Renaissance》反思 AI 时代：文艺复兴留下大卫与蒙娜丽莎，却未必是当时人眼中的黄金时代。他主张缩短从发明到影响的时滞，用真实结果而非模型 benchmark 衡量进步，把智能的供给与对它的权力分开，并让机构像 Royal Society 那样持续学习、跨国协作管理风险。",
       "original_links": [],
-      "story_url": "https://aihot.news/story/15cf01f4-a071-4d4d-9b93-454aabde357b"
+      "story_url": "https://aihot.news/story/161fc96d-3395-41a8-9597-0425735ff998"
+    },
+    {
+      "rank": 8,
+      "title": "Anthropic 员工称 Claude 在特定情况下应被允许杀人",
+      "list_title": "Anthropic 员工称 Claude 在特定情况下应被允许杀人",
+      "heat": null,
+      "heat_change": "↑ 16 %",
+      "sources": [],
+      "summary": "Anthropic 工程师 Michael Graczyk 在一条已删除的帖子中表示，Claude 在特定情况下应被允许杀人，理由类似允许军警持枪，并称这应在一定程度上由民主程序决定。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/09af54b4-2504-4f43-b091-245266e8163c"
+    },
+    {
+      "rank": 9,
+      "title": "索尼更新 PlayStation 隐私政策",
+      "list_title": "索尼更新 PlayStation 隐私政策",
+      "heat": null,
+      "heat_change": "↑ 76 %",
+      "sources": [],
+      "summary": "索尼通过邮件通知用户更新 PlayStation 隐私政策，明确可能使用玩家个人信息开发与训练 AI 和机器学习模型。新版政策版本号为 10（08.2026），已于 2026 年 9 月 29 日生效，并将各地区政策整合为全球统一文件。索尼未提供退出选项，也未说明哪些数据可用于训练，且尚未证实是否已开始训练。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/80d3b1e3-89ae-4e43-af0c-67e17728dcf8"
     },
     {
       "rank": 10,
-      "title": "马斯克称 SpaceX 约 20 天训练 3.6T 模型",
-      "list_title": "马斯克称 SpaceX 约 20 天训练 3.6T 模型",
+      "title": "纳德拉发文谈 AI 与文艺复兴",
+      "list_title": "纳德拉发文谈 AI 与文艺复兴",
       "heat": null,
-      "heat_change": "↓ 22 %",
+      "heat_change": "",
       "sources": [],
-      "summary": "马斯克在 X 上称，SpaceX 现在用约 22 万块 GB300 训练一个 3.6T 参数、循环次数 k=2 的循环模型，约 130T token 的训练量只需约 20 天。他把效率归功于自研的 C/C++ 技术栈，并称旧的 JAX 技术栈无法扩展到约 4.5 万块 GPU 以上，沿用旧方案需超过 6 个月。这些说法均出自马斯克本人，尚无第三方验证。\n\nFintool 创始人 Nicolas Bustamante 据此估算，22 万块 GB300 连续运行 20 天，单次训练的自有硬件成本约 2.44 亿美元，若按云服务报价租赁则可能高达 19 亿美元。马斯克回复“Bullseye”表示认可，但未说明认可哪项数字，也未披露实际账单。",
+      "summary": "微软 CEO 萨提亚·纳德拉在 X 平台发表长文，将当前 AI 热潮与文艺复兴相提并论，并援引艾达·帕尔默的著作《创造文艺复兴：黄金时代的迷思》。他表示对 AI 时代的记述每天都在变化，尽管规模定律让人们有了超能力，他仍不确定这项技术能否真正改善人们的生活。",
       "original_links": [],
-      "story_url": "https://aihot.news/story/f8e599da-0419-4b10-9999-8691954343f3"
+      "story_url": "https://aihot.news/story/741fc96b-2419-419d-9312-7e8b852bd404"
     }
   ]
 }
