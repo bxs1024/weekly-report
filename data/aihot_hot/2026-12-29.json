@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-29T05:59:54+08:00",
+  "fetched_date": "2026-12-29",
+  "source": {
+    "name": "AIHOT 热点榜",
+    "url": "https://aihot.news/hot",
+    "note": "过去 48 小时最热的 AI 事件，按精选报道与讨论热度实时排序。本页为全球 AI 视野补充，点击跳转原始来源。"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "title": "Anthropic 回应 Claude Desktop 隐藏检测模块并已关闭",
+      "list_title": "Anthropic 回应 Claude Desktop 隐藏检测模块并已关闭",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "Anthropic 工程师 Addy Osmani 证实，Claude Desktop 内置的隐藏设备检测模块“Umber Finch”是针对部分账号的反滥用测试，用于识别账号农场和违规转售访问权限，目前测试已关闭。\n\n研究人员发现，该模块会查询硬件标识、TPM、代理设置及 Frida 等调试工具，并统计 5 秒内按键与鼠标事件次数，但不记录具体内容；有用户测试称其运行了 153 条系统查询，生成含 136 个字段的报告。Osmani 称该模块未读取聊天记录，若未来正式纳入滥用防范机制，会进一步公布工作原理。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/66cbd83d-3929-4340-a0e4-9c3e5091a1f2"
+    },
+    {
+      "rank": 2,
+      "title": "谷歌更新 Gemini 政策，禁止用于削弱加密体系",
+      "list_title": "谷歌更新 Gemini 政策，禁止用于削弱加密体系",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "Google DeepMind 更新《生成式 AI 禁用政策》，明确禁止使用其模型削弱广泛部署的密码学安全性，并已在最新 Gemini 模型（Carbon 与 Neon）上开始分批推出防护措施。防护旨在阻止 Gemini 破解常用密码方案、削弱密码学难度假设，或以影响密码学的方式缩小计算复杂度类之间的差距。\n\n谷歌称，护栏预计只会拦截数量有限的特定请求，但承认 Gemini 可能偶尔拒绝合法请求，并表示会持续改进以减少误报。网络安全防御人员仍可用 Gemini 将代码迁移至后量子加密、借助加密库加固软件；密码学与密码分析算法的教材式教学和学术研究也不受影响。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/384ddbdc-17b1-425f-8e0a-0b8ca01f53d3"
+    },
+    {
+      "rank": 3,
+      "title": "SK 海力士完成 HBM4E 研发并进入量产",
+      "list_title": "SK 海力士完成 HBM4E 研发并进入量产",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "SK 海力士宣布完成新一代堆叠内存 HBM4E 的研发并进入量产，率先量产的是 8 层堆叠版本，由 8 颗 32Gb DRAM 裸片垂直堆叠而成。该产品单引脚数据传输速率超过 16Gbps，能效较上一代 HBM4 提升超过 20%，采用第六代 10nm 级（1c）制程、12nm 基础裸片及 MR-MUF 封装技术。\n\n有报道称，SK 海力士此次量产进度提前，领先于竞争对手三星电子。但量产并不等于批量交付：这些产品仍需通过客户认证测试，分析师预计大规模出货要等到英伟达 Rubin Ultra 的后续版本，可能在 2027 年下半年。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/0694cb67-3bf0-40ba-880e-76940feaeefb"
+    },
+    {
+      "rank": 4,
+      "title": "Satya Nadella 谈 AI 黄金时代",
+      "list_title": "Satya Nadella 谈 AI 黄金时代",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "Satya Nadella 借 Ada Palmer 的《Inventing the Renaissance》反思 AI 时代：文艺复兴留下大卫与蒙娜丽莎，却未必是当时人眼中的黄金时代。他主张缩短从发明到影响的时滞，用真实结果而非模型 benchmark 衡量进步，把智能的供给与对它的权力分开，并让机构像 Royal Society 那样持续学习、跨国协作管理风险。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/161fc96d-3395-41a8-9597-0425735ff998"
+    },
+    {
+      "rank": 5,
+      "title": "黑客借AI攻击50多家支付机构结算账户",
+      "list_title": "黑客借AI攻击50多家支付机构结算账户",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "多位支付行业人士称，50多家第三方支付机构的银企直连业务端口结算账户遭黑客借助AI工具入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生在12月24日夜间。攻击者利用漏洞进入企业侧ERP、OA系统，修改系统代码后向银行下发划款指令；一家受损企业所用银企直连接口由上海某第三方支付机构的代理商提供。\n\n据Bloomberg报道，攻击者篡改ERP系统代码，通过合法转账通道向银行发送未经授权的付款指令。中国软件厂商金蝶随后发布紧急通知，要求客户暂停银行直连自动付款功能。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/9c133114-cdb1-4e76-ab65-07997d38fe3d"
+    },
+    {
+      "rank": 6,
+      "title": "Codex 预览版支持 iPhone 和 iPad 应用开发",
+      "list_title": "Codex 预览版支持 iPhone 和 iPad 应用开发",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "OpenAI 宣布 Codex 预览版支持 iPhone 和 iPad 应用开发。用户在 ChatGPT Plus、Pro 或 Business 套餐中，选择 Codex 的云端环境即可开始构建；在桌面端或移动端描述想构建的 iOS 应用后，可在聊天旁实时预览并迭代。\n\nOpenAI 称，这一流程无需配置 Xcode，并可直接在 iPhone 上构建和预览 iPhone 应用。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/fb54a736-84a5-436a-a166-2e03ad162f40"
+    },
+    {
+      "rank": 7,
+      "title": "Mistral AI 通知客户 Vibe 沙盒遭未授权访问",
+      "list_title": "Mistral AI 通知客户 Vibe 沙盒遭未授权访问",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "Mistral AI 通知客户，其云设施遭网络攻击，身份不明的第三方未经授权访问了数量有限的 Vibe 沙盒。这些沙盒是 AI 智能体编写代码、处理用户文件的临时云电脑，创建于 2026 年 11 月 3 日和 4 日；只有攻击期间处于活跃状态的沙盒才可能受影响。\n\nMistral AI 称无法确认遭入侵环境中具体存储了什么，可能涉及 GitHub 项目源码、上传文档、聊天记录、个人信息及 API 密钥等凭据。公司建议受影响用户撤销并更换可能曾存放在这些环境中的登录凭据及其他敏感凭据，并检查账号是否存在异常活动。\n\n用户直到 12 月 24 日才收到警告，距沙盒创建约 50 天。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/d7742763-f9ce-4020-a53c-5253947bc569"
+    },
+    {
+      "rank": 8,
+      "title": "Anthropic 员工称特定情况下应允许 Claude 杀人",
+      "list_title": "Anthropic 员工称特定情况下应允许 Claude 杀人",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "Anthropic 工程师迈克尔·格拉奇克在 X 平台回应数学教授丹尼尔·利特对 Claude 宪法条款的担忧时称，某些情况下应允许 Claude 杀人，理由与允许军队和警察持枪相同，并认为这应由民主程序决定。\n\n格拉奇克注明这是个人言论、不代表雇主立场，随后删除了该帖文。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/09af54b4-2504-4f43-b091-245266e8163c"
+    },
+    {
+      "rank": 9,
+      "title": "陶哲轩警告：过度依赖 AI 或致“认知肥胖”",
+      "list_title": "陶哲轩警告：过度依赖 AI 或致“认知肥胖”",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "数学家陶哲轩警告，人类正从认知稀缺进入认知丰裕时代，许多问题向 AI 提问即可得到即时解答；但过多现成答案可能让人陷入“认知肥胖”，大脑缺乏锻炼、难以真正理解问题。他主张像适应食物丰裕一样推动文化转变，并称过渡期难免混乱。\n\n陶哲轩类比食物充裕时代靠运动保持健康，认为未来“数学健身房”这类专门锻炼大脑的方式会越来越受欢迎。报道还提到，宾夕法尼亚大学一项针对 839 名高中生的实验显示，撤掉聊天机器人后，从未使用过 AI 的学生笔试成绩反而更好。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/56fc37e0-ed66-4fc2-be8f-c435d8fde782"
+    },
+    {
+      "rank": 10,
+      "title": "OpenAI 称其 AI 证明 BSD 猜想强形式",
+      "list_title": "OpenAI 称其 AI 证明 BSD 猜想强形式",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "OpenAI 宣称其 AI 已证明千禧年难题之一的 Birch and Swinnerton-Dyer（BSD）猜想的强形式，并于 12 月 25 日在官方 GitHub 数学仓库上传预印本及 Lean 形式化证明文件；其还宣称证明了更广泛的数域上阿贝尔簇版本的 BSD 猜想。这距离其 12 月 19 日提出弱形式证明仅六天。\n\nOpenAI 称，模型在过程中发展出两个新数学理论，伦敦数学教授 Abhishek Saha 称其中一个单独就对应四篇长篇配套论文。\n\n上述强形式与弱形式证明均尚未经过独立评审与验证，也尚未经学术期刊同行评审。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/3cd626bd-c380-467d-af0e-e115335b1f98"
+    }
+  ]
+}
