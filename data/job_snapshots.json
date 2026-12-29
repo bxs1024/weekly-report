@@ -1,11 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T15:52:33.456080+08:00",
+  "generated_at": "2026-12-30T07:24:21.855740+08:00",
   "entities": {
     "grab": {
       "entity": "Grab",
-      "observed_at": "2026-12-29T15:52:33.456080+08:00",
+      "observed_at": "2026-12-30T07:24:21.855740+08:00",
       "jobs": [
+        {
+          "id": "744000169214219",
+          "title": "Creative Lead, BM Copy",
+          "url": "https://www.grab.careers/en/jobs/744000169214219/creative-lead-bm-copy/",
+          "function_tags": []
+        },
         {
           "id": "744000169186719",
           "title": "Assistant Marketing Manager, Brand and Social",
@@ -141,20 +147,12 @@
           "function_tags": [
             "sales"
           ]
-        },
-        {
-          "id": "744000168461139",
-          "title": "Lead Product Manager, Physical AI",
-          "url": "https://www.grab.careers/en/jobs/744000168461139/lead-product-manager-physical-ai/",
-          "function_tags": [
-            "ai"
-          ]
         }
       ]
     },
     "stripe": {
       "entity": "Stripe",
-      "observed_at": "2026-12-29T15:52:33.456080+08:00",
+      "observed_at": "2026-12-30T07:24:21.855740+08:00",
       "jobs": [
         {
           "id": "8144196",
@@ -217,7 +215,7 @@
     },
     "shopify": {
       "entity": "Shopify",
-      "observed_at": "2026-12-29T15:52:33.456080+08:00",
+      "observed_at": "2026-12-30T07:24:21.855740+08:00",
       "jobs": [
         {
           "id": "62d779d3-51c8-4b0a-ab2e-1a440276bb37",

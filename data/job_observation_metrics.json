@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-29T15:52:33.456080+08:00",
+  "observed_at": "2026-12-30T07:24:21.855740+08:00",
   "source_count": 3,
   "raw_count": 52,
   "source_stats": {
@@ -14,7 +14,9 @@
       "added_count": 1,
       "removed_count": 1,
       "clusters": {},
-      "removed_clusters": {}
+      "removed_clusters": {
+        "ai": 1
+      }
     },
     "Stripe Jobs": {
       "method": "jobs_snapshot",
