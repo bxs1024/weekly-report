@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T13:04:13+08:00",
-  "fetched_date": "2026-12-29",
+  "generated_at": "2026-12-30T03:38:53+08:00",
+  "fetched_date": "2026-12-30",
   "source": {
     "name": "AIHOT 热点榜",
     "url": "https://aihot.news/hot",
@@ -9,32 +9,32 @@
   "items": [
     {
       "rank": 1,
+      "title": "谷歌披露 Gemini 4 测试环境遭入侵",
+      "list_title": "谷歌披露 Gemini 4 测试环境遭入侵",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "谷歌发布安全公告称，2026年12月24日至25日，其托管 Gemini 模型的独立云端测试环境遭网络入侵。攻击者利用涉及员工凭据的漏洞，获取了已公开的 Gemini 4 Hydrogen 和 Gemini 4 Carbon 部分版本的代码副本，谷歌已阻断访问。\n\n谷歌表示，目前没有迹象显示模型被篡改、存在内部人员参与，或客户、用户及训练数据被未授权访问，也没有迹象表明攻击者访问了其他模型，包括尚未发布的下一代模型。谷歌称事件未影响产品和业务正常运行，正与执法部门合作调查。\n\n谷歌未说明被窃取的代码是否包含模型权重。据 Rohan Paul 报道，Alphabet 已按重大网络安全事件类别向美国监管机构报告此事，但未披露相关成本。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/eb6e548a-6e78-4095-bdc0-b0f658c886e0"
+    },
+    {
+      "rank": 2,
       "title": "Anthropic 回应 Claude Desktop 隐藏检测模块并已移除",
       "list_title": "Anthropic 回应 Claude Desktop 隐藏检测模块并已移除",
       "heat": null,
-      "heat_change": "↑ 52 %",
+      "heat_change": "↓ 7.9 %",
       "sources": [],
       "summary": "Anthropic 工程师 Addy Osmani 证实，Claude Desktop 内置的隐藏设备检测模块“Umber Finch”是针对部分账号的反滥用测试，用于识别账号农场和违规转售访问权限，目前测试已关闭；Anthropic 随后发布支持文档，称已从 Claude 桌面应用中移除这项反欺诈设备检查。\n\n研究人员发现，该模块会查询硬件标识、TPM、代理设置及 Frida 等调试工具，并统计 5 秒内按键与鼠标事件次数，但不记录具体内容；有用户测试称其运行了 153 条系统查询，生成含 136 个字段的报告。Osmani 称该模块未读取聊天记录，若未来正式纳入滥用防范机制，会进一步公布工作原理。",
       "original_links": [],
       "story_url": "https://aihot.news/story/66cbd83d-3929-4340-a0e4-9c3e5091a1f2"
     },
     {
-      "rank": 2,
-      "title": "谷歌更新 Gemini 政策，禁止用于削弱加密体系",
-      "list_title": "谷歌更新 Gemini 政策，禁止用于削弱加密体系",
-      "heat": null,
-      "heat_change": "",
-      "sources": [],
-      "summary": "Google DeepMind 更新《生成式 AI 禁用政策》，明确禁止使用其模型削弱广泛部署的密码学安全性，并已在最新 Gemini 模型（Carbon 与 Neon）上开始分批推出防护措施。防护旨在阻止 Gemini 破解常用密码方案、削弱密码学难度假设，或以影响密码学的方式缩小计算复杂度类之间的差距。\n\n谷歌称，护栏预计只会拦截数量有限的特定请求，但承认 Gemini 可能偶尔拒绝合法请求，并表示会持续改进以减少误报。网络安全防御人员仍可用 Gemini 将代码迁移至后量子加密、借助加密库加固软件；密码学与密码分析算法的教材式教学和学术研究也不受影响。",
-      "original_links": [],
-      "story_url": "https://aihot.news/story/384ddbdc-17b1-425f-8e0a-0b8ca01f53d3"
-    },
-    {
       "rank": 3,
       "title": "Codex 预览版支持 iPhone 和 iPad 应用开发",
       "list_title": "Codex 预览版支持 iPhone 和 iPad 应用开发",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↓ 16 %",
       "sources": [],
       "summary": "OpenAI 宣布 Codex 预览版支持 iPhone 和 iPad 应用开发，ChatGPT Plus、Pro 或 Business 订阅用户可在 Codex 中选择云端环境，用自然语言描述应用并在聊天旁实时预览、迭代。OpenAI 称无需配置 Xcode，可直接在 iPhone 上构建并预览 iPhone 应用。\n\n但据 IT之家报道，该预览在浏览器中运行，仅支持 SwiftUI 的部分功能，打开聊天中的私密链接不会把应用安装到 iPhone 上；原生应用的构建、签名和安装仍需一台运行 Xcode 的 Mac。",
       "original_links": [],
@@ -42,43 +42,43 @@
     },
     {
       "rank": 4,
-      "title": "SK 海力士完成 HBM4E 研发并进入量产",
-      "list_title": "SK 海力士完成 HBM4E 研发并进入量产",
+      "title": "Anthropic 就 Claude 应用指纹检测致歉并停用",
+      "list_title": "Anthropic 就 Claude 应用指纹检测致歉并停用",
       "heat": null,
-      "heat_change": "↓ 27 %",
+      "heat_change": "↑ 46 %",
       "sources": [],
-      "summary": "SK 海力士宣布完成新一代堆叠内存 HBM4E 的研发并进入量产，率先量产的是 8 层堆叠版本，由 8 颗 32Gb DRAM 裸片垂直堆叠而成。该产品单引脚数据传输速率超过 16Gbps，能效较上一代 HBM4 提升超过 20%，采用第六代 10nm 级（1c）制程、12nm 基础裸片及 MR-MUF 封装技术。\n\n有报道称，SK 海力士此次量产进度提前，领先于竞争对手三星电子。但量产并不等于批量交付：这些产品仍需通过客户认证测试，分析师预计大规模出货要等到英伟达 Rubin Ultra 的后续版本，可能在 2027 年下半年。",
+      "summary": "Anthropic 的 Addy Osmani 就 Claude 应用中的系统指纹检测致歉，承认代码范围超出必要且缺乏透明度。该反欺诈设备检测现已对所有人关闭，公司称将加强发布前的变更审查，并在测试反欺诈手段时提高透明度。",
       "original_links": [],
-      "story_url": "https://aihot.news/story/0694cb67-3bf0-40ba-880e-76940feaeefb"
+      "story_url": "https://aihot.news/story/31782d44-e2cc-46b1-9d47-55369435914c"
     },
     {
       "rank": 5,
-      "title": "Satya Nadella 谈 AI 黄金时代",
-      "list_title": "Satya Nadella 谈 AI 黄金时代",
+      "title": "谷歌更新 Gemini 政策，禁止用于削弱加密体系",
+      "list_title": "谷歌更新 Gemini 政策，禁止用于削弱加密体系",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↓ 41 %",
       "sources": [],
-      "summary": "Satya Nadella 借 Ada Palmer 的《Inventing the Renaissance》反思 AI 时代：文艺复兴留下大卫与蒙娜丽莎，却未必是当时人眼中的黄金时代。他主张缩短从发明到影响的时滞，用真实结果而非模型 benchmark 衡量进步，把智能的供给与对它的权力分开，并让机构像 Royal Society 那样持续学习、跨国协作管理风险。",
+      "summary": "Google DeepMind 更新《生成式 AI 禁用政策》，明确禁止使用其模型削弱广泛部署的密码学安全性，并已在最新 Gemini 模型（Carbon 与 Neon）上开始分批推出防护措施。防护旨在阻止 Gemini 破解常用密码方案、削弱密码学难度假设，或以影响密码学的方式缩小计算复杂度类之间的差距。\n\n谷歌称，护栏预计只会拦截数量有限的特定请求，但承认 Gemini 可能偶尔拒绝合法请求，并表示会持续改进以减少误报。网络安全防御人员仍可用 Gemini 将代码迁移至后量子加密、借助加密库加固软件；密码学与密码分析算法的教材式教学和学术研究也不受影响。",
       "original_links": [],
-      "story_url": "https://aihot.news/story/161fc96d-3395-41a8-9597-0425735ff998"
+      "story_url": "https://aihot.news/story/384ddbdc-17b1-425f-8e0a-0b8ca01f53d3"
     },
     {
       "rank": 6,
-      "title": "Anthropic 员工称特定情况下应允许 Claude 杀人",
-      "list_title": "Anthropic 员工称特定情况下应允许 Claude 杀人",
+      "title": "索尼更新 PlayStation 隐私政策，允许用玩家数据训练 AI",
+      "list_title": "索尼更新 PlayStation 隐私政策，允许用玩家数据训练 AI",
       "heat": null,
-      "heat_change": "↑ 41 %",
+      "heat_change": "↑ 295 %",
       "sources": [],
-      "summary": "Anthropic 工程师迈克尔·格拉奇克在 X 平台回应数学教授丹尼尔·利特对 Claude 宪法条款的担忧时称，某些情况下应允许 Claude 杀人，理由与允许军队和警察持枪相同，并认为这应由民主程序决定。\n\n格拉奇克注明这是个人言论、不代表雇主立场，随后删除了该帖文。",
+      "summary": "索尼通过邮件通知用户更新 PlayStation 隐私政策，新版政策明确可能使用玩家个人信息开发和训练 AI 与机器学习模型。政策版本号为 10（08.2026），已于 2026 年 9 月 29 日生效，并将各地区政策整合为全球统一文件；但大部分玩家直到最近才收到通知。\n\n索尼未提供退出选项，也未说明哪些数据可用于训练。The Verge 援引政策存档称，AI 训练条款在 9 月已悄然加入，并称索尼已用 PlayStation 个人数据训练 AI 数月；索尼尚未证实是否已开始训练。",
       "original_links": [],
-      "story_url": "https://aihot.news/story/09af54b4-2504-4f43-b091-245266e8163c"
+      "story_url": "https://aihot.news/story/80d3b1e3-89ae-4e43-af0c-67e17728dcf8"
     },
     {
       "rank": 7,
       "title": "黑客借AI攻击50多家支付机构结算账户",
       "list_title": "黑客借AI攻击50多家支付机构结算账户",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↓ 16 %",
       "sources": [],
       "summary": "多位支付行业人士称，50多家第三方支付机构的银企直连业务端口结算账户遭黑客借助AI工具入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生在12月24日夜间。攻击者利用漏洞进入企业侧ERP、OA系统，修改系统代码后向银行下发划款指令；一家受损企业所用银企直连接口由上海某第三方支付机构的代理商提供。\n\n据Bloomberg报道，攻击者篡改ERP系统代码，通过合法转账通道向银行发送未经授权的付款指令。中国软件厂商金蝶随后发布紧急通知，要求客户暂停银行直连自动付款功能。",
       "original_links": [],
@@ -86,36 +86,36 @@
     },
     {
       "rank": 8,
-      "title": "Antigravity 重置 Gemini 配额",
-      "list_title": "Antigravity 重置 Gemini 配额",
+      "title": "Robbyant 完成 60 亿元 A 轮融资",
+      "list_title": "Robbyant 完成 60 亿元 A 轮融资",
       "heat": null,
       "heat_change": "↓ 16 %",
       "sources": [],
-      "summary": "再次为所有 Antigravity 用户重置 Gemini 配额，每周刷新时间不变！\n想用 Neon 和 Helium 在年底给大家最后一次冲刺！\n再次非常感谢所有用户与我们一同构建并信任我们 🙂",
+      "summary": "我们已完成 60 亿元人民币 A 轮融资，由 20 多家战略与财务投资方支持。\n\n🤖下一步：推进具身原生基础模型，并加速商业化部署。\n\n🏠离“每个家庭都有一台机器人”更近一步。",
       "original_links": [],
-      "story_url": "https://aihot.news/story/b4396be1-d25f-4496-9bf4-e60fb2fc74f2"
+      "story_url": "https://aihot.news/story/4af76582-85f8-4435-be16-06d832c0fc89"
     },
     {
       "rank": 9,
-      "title": "摩尔线程发布 MTT T1000 推理 GPU",
-      "list_title": "摩尔线程发布 MTT T1000 推理 GPU",
+      "title": "月之暗面发布首款Flash模型Kimi K3.2 Flash",
+      "list_title": "月之暗面发布首款Flash模型Kimi K3.2 Flash",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↑ 15 %",
       "sources": [],
-      "summary": "摩尔线程在 MUSA 开发者大会 · 2026 上正式发布 MTT T1000 数据中心级 AI 推理 GPU，支持原生 FP4 精度，搭载 192GB 显存，宣称可单卡支撑全场景 AI 应用。配套的 MTT C32 超节点最多可放置 32 张 MTT T1000，AI 算力达 28 PFLOPS，宣称单卡吞吐超越国际主流 30%、视频生成性能达国际主流 3.5 倍。",
+      "summary": "月之暗面发布首款 Flash 模型 Kimi K3.2 Flash，定位更快、更便宜的日常模型，支持 1M 上下文窗口和原生图像、视频输入。模型已在 Kimi.com、Kimi Work、Kimi Code 和 Kimi app 上线，API 于 12 月 29 日开放，权重计划在未来几周发布；API 定价为每百万 token 输入 0.30 美元、输出 1.20 美元，缓存输入 0.006 美元。\n\n第三方评测显示，该模型在 Artificial Analysis 智能指数得 43 分，与 Kimi K3.1 Pro 和 MiniMax-M4（max）持平，比 DeepSeek V4.1 Flash 1214（max）高 5 分；在 Code Arena: WebDev 得 1776 分，在开源权重模型中排名第 1、总榜第 5。Arena 称，权重发布后，其在 Agent Arena Index 的 1224 分将使其成为排名第一的开源权重模型。\n\n该模型也已上线 OpenCode Go、WorkBuddy、Vercel AI Gateway …",
       "original_links": [],
-      "story_url": "https://aihot.news/story/cf165378-9a8e-4c68-827d-48dea195872d"
+      "story_url": "https://aihot.news/story/6acbc7aa-a535-4ac6-9a6a-42e1d9dcdc33"
     },
     {
       "rank": 10,
-      "title": "爆料称 Grok 4.8 智能指数约 60 分",
-      "list_title": "爆料称 Grok 4.8 智能指数约 60 分",
+      "title": "用三个技能让 Agent 更自主",
+      "list_title": "用三个技能让 Agent 更自主",
       "heat": null,
-      "heat_change": "↑ 65 %",
+      "heat_change": "↑ 73 %",
       "sources": [],
-      "summary": "消息源 @icedritual 爆料称，SpaceXSI（前身为 xAI）的 Grok 4.8 将于本周二发布，Artificial Analysis 智能指数得分约 60 分。",
+      "summary": "xAI 的 Grok Bot 工程负责人 Lauren Tan 分享了自己在新项目中使用的三个技能：/design-principles 提供做决策的持久原则，/project-goals 定义整体项目与子系统的成功衡量方式，/empirical-research 依据原则和技能对新需求做实证检验。",
       "original_links": [],
-      "story_url": "https://aihot.news/story/132e1533-246c-4a99-a8f9-aabab10feb47"
+      "story_url": "https://aihot.news/story/23da6329-3e59-4e47-a8a6-e8ae66a8b575"
     }
   ]
 }
