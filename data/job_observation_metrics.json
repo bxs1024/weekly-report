@@ -1,26 +1,21 @@
 {
-  "observed_at": "2026-12-28T15:41:57.524299+08:00",
+  "observed_at": "2026-12-29T09:43:45.818851+08:00",
   "source_count": 3,
-  "raw_count": 51,
+  "raw_count": 52,
   "source_stats": {
     "Grab Jobs": {
       "method": "jobs_snapshot",
       "region": "亚太",
       "status": "ok",
       "fetch_status": "success",
-      "count": 6,
-      "inventory_count": 19,
-      "signal_count": 1,
-      "added_count": 3,
-      "removed_count": 3,
-      "clusters": {
-        "partnerships": 1,
-        "sales": 2
-      },
+      "count": 3,
+      "inventory_count": 20,
+      "signal_count": 0,
+      "added_count": 2,
+      "removed_count": 1,
+      "clusters": {},
       "removed_clusters": {
-        "operations": 1,
-        "ai": 1,
-        "sales": 1
+        "engineering": 1
       }
     },
     "Stripe Jobs": {
@@ -50,75 +45,6 @@
       "removed_clusters": {}
     }
   },
-  "candidate_signals": [
-    {
-      "candidate_id": "jobs-107c36da4566a1d3",
-      "entity_id": "grab",
-      "entity": "Grab",
-      "region": "亚太",
-      "sector": "mobility_payment",
-      "source_type": "jobs_snapshot",
-      "signal_type": "function_buildout",
-      "cluster": "sales",
-      "window": "2026-W53",
-      "window_start": "2026-12-28",
-      "window_end": "2026-12-28",
-      "detected_at": "2026-12-28T15:41:57.524299+08:00",
-      "baseline_count": 19,
-      "current_count": 19,
-      "added_count": 3,
-      "removed_count": 3,
-      "clusters": {
-        "partnerships": 1,
-        "sales": 2
-      },
-      "removed_clusters": {
-        "operations": 1,
-        "ai": 1,
-        "sales": 1
-      },
-      "evidence_refs": [
-        {
-          "job_id": "744000169078709",
-          "title": "Intern [GIP] - Marketing Execution and Partnership",
-          "url": "https://www.grab.careers/en/jobs/744000169078709/intern-gip-marketing-execution-and-partnership/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000169075029",
-          "title": "Senior Manager, Regional Sales Compensation",
-          "url": "https://www.grab.careers/en/jobs/744000169075029/senior-manager-regional-sales-compensation/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000169071699",
-          "title": "Sales Projects Associate, Expansion",
-          "url": "https://www.grab.careers/en/jobs/744000169071699/sales-projects-associate-expansion/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000168454029",
-          "title": "Head of People Experience, Operations and Transformation",
-          "url": "https://www.grab.careers/en/jobs/744000168454029/head-of-people-experience-operations-and-transformation/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000168453869",
-          "title": "Senior Corporate Actuary, GrabInsure",
-          "url": "https://www.grab.careers/en/jobs/744000168453869/senior-corporate-actuary-grabinsure/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000168451919",
-          "title": "Regional Sales Enablement Manager, AI",
-          "url": "https://www.grab.careers/en/jobs/744000168451919/regional-sales-enablement-manager-ai/",
-          "change": "removed"
-        }
-      ],
-      "status": "qualified",
-      "rejection_reason": "",
-      "promoted_event_id": ""
-    }
-  ],
-  "promoted_count": 1
+  "candidate_signals": [],
+  "promoted_count": 0
 }
