@@ -1,21 +1,26 @@
 {
-  "observed_at": "2026-12-30T07:24:21.855740+08:00",
+  "observed_at": "2026-12-30T15:35:34.218623+08:00",
   "source_count": 3,
-  "raw_count": 52,
+  "raw_count": 51,
   "source_stats": {
     "Grab Jobs": {
       "method": "jobs_snapshot",
       "region": "亚太",
       "status": "ok",
       "fetch_status": "success",
-      "count": 2,
-      "inventory_count": 20,
-      "signal_count": 0,
-      "added_count": 1,
-      "removed_count": 1,
-      "clusters": {},
+      "count": 11,
+      "inventory_count": 19,
+      "signal_count": 1,
+      "added_count": 5,
+      "removed_count": 6,
+      "clusters": {
+        "operations": 1,
+        "sales": 2,
+        "engineering": 1
+      },
       "removed_clusters": {
-        "ai": 1
+        "sales": 2,
+        "engineering": 1
       }
     },
     "Stripe Jobs": {
@@ -45,6 +50,105 @@
       "removed_clusters": {}
     }
   },
-  "candidate_signals": [],
+  "candidate_signals": [
+    {
+      "candidate_id": "jobs-107c36da4566a1d3",
+      "entity_id": "grab",
+      "entity": "Grab",
+      "region": "亚太",
+      "sector": "mobility_payment",
+      "source_type": "jobs_snapshot",
+      "signal_type": "function_buildout",
+      "cluster": "sales",
+      "window": "2026-W53",
+      "window_start": "2026-12-30",
+      "window_end": "2026-12-30",
+      "detected_at": "2026-12-30T15:35:34.218623+08:00",
+      "baseline_count": 20,
+      "current_count": 19,
+      "added_count": 5,
+      "removed_count": 6,
+      "clusters": {
+        "operations": 1,
+        "sales": 2,
+        "engineering": 1
+      },
+      "removed_clusters": {
+        "sales": 2,
+        "engineering": 1
+      },
+      "evidence_refs": [
+        {
+          "job_id": "744000169360549",
+          "title": "Assistant Manager, Planning & Strategic Projects - Regional COE",
+          "url": "https://www.grab.careers/en/jobs/744000169360549/assistant-manager-planning-strategic-projects-regional-coe/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000169360209",
+          "title": "Operations Associate, Inventory",
+          "url": "https://www.grab.careers/en/jobs/744000169360209/operations-associate-inventory/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000169353009",
+          "title": "Merchant Growth Manager, Scaled",
+          "url": "https://www.grab.careers/en/jobs/744000169353009/merchant-growth-manager-scaled/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000169352929",
+          "title": "Senior Software Engineer, Backend - Transaction Platform",
+          "url": "https://www.grab.careers/en/jobs/744000169352929/senior-software-engineer-backend-transaction-platform/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000169352419",
+          "title": "Associate, Sales Projects - Expansion",
+          "url": "https://www.grab.careers/en/jobs/744000169352419/associate-sales-projects-expansion/",
+          "change": "added"
+        },
+        {
+          "job_id": "744000169071699",
+          "title": "Sales Projects Associate, Expansion",
+          "url": "https://www.grab.careers/en/jobs/744000169071699/sales-projects-associate-expansion/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000168675879",
+          "title": "Intern, Special Projects & Strategy",
+          "url": "https://www.grab.careers/en/jobs/744000168675879/intern-special-projects-strategy/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000168499349",
+          "title": "Lead, Global Process Owner",
+          "url": "https://www.grab.careers/en/jobs/744000168499349/lead-global-process-owner/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000168476864",
+          "title": "Lead Software Engineer, Defence",
+          "url": "https://www.grab.careers/en/jobs/744000168476864/lead-software-engineer-defence/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000168476689",
+          "title": "Merchant Lending Specialist Associate (Contract)",
+          "url": "https://www.grab.careers/en/jobs/744000168476689/merchant-lending-specialist-associate-contract/",
+          "change": "removed"
+        },
+        {
+          "job_id": "744000168470594",
+          "title": "Assistant Manager, Merchant Sales (F&B)",
+          "url": "https://www.grab.careers/en/jobs/744000168470594/assistant-manager-merchant-sales-fb/",
+          "change": "removed"
+        }
+      ],
+      "status": "qualified",
+      "rejection_reason": "",
+      "promoted_event_id": ""
+    }
+  ],
   "promoted_count": 0
 }

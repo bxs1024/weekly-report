@@ -1,11 +1,49 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T07:24:21.855740+08:00",
+  "generated_at": "2026-12-30T15:35:34.218623+08:00",
   "entities": {
     "grab": {
       "entity": "Grab",
-      "observed_at": "2026-12-30T07:24:21.855740+08:00",
+      "observed_at": "2026-12-30T15:35:34.218623+08:00",
       "jobs": [
+        {
+          "id": "744000169360549",
+          "title": "Assistant Manager, Planning & Strategic Projects - Regional COE",
+          "url": "https://www.grab.careers/en/jobs/744000169360549/assistant-manager-planning-strategic-projects-regional-coe/",
+          "function_tags": []
+        },
+        {
+          "id": "744000169360209",
+          "title": "Operations Associate, Inventory",
+          "url": "https://www.grab.careers/en/jobs/744000169360209/operations-associate-inventory/",
+          "function_tags": [
+            "operations"
+          ]
+        },
+        {
+          "id": "744000169353009",
+          "title": "Merchant Growth Manager, Scaled",
+          "url": "https://www.grab.careers/en/jobs/744000169353009/merchant-growth-manager-scaled/",
+          "function_tags": [
+            "sales"
+          ]
+        },
+        {
+          "id": "744000169352929",
+          "title": "Senior Software Engineer, Backend - Transaction Platform",
+          "url": "https://www.grab.careers/en/jobs/744000169352929/senior-software-engineer-backend-transaction-platform/",
+          "function_tags": [
+            "engineering"
+          ]
+        },
+        {
+          "id": "744000169352419",
+          "title": "Associate, Sales Projects - Expansion",
+          "url": "https://www.grab.careers/en/jobs/744000169352419/associate-sales-projects-expansion/",
+          "function_tags": [
+            "sales"
+          ]
+        },
         {
           "id": "744000169214219",
           "title": "Creative Lead, BM Copy",
@@ -42,14 +80,6 @@
           "id": "744000169075029",
           "title": "Senior Manager, Regional Sales Compensation",
           "url": "https://www.grab.careers/en/jobs/744000169075029/senior-manager-regional-sales-compensation/",
-          "function_tags": [
-            "sales"
-          ]
-        },
-        {
-          "id": "744000169071699",
-          "title": "Sales Projects Associate, Expansion",
-          "url": "https://www.grab.careers/en/jobs/744000169071699/sales-projects-associate-expansion/",
           "function_tags": [
             "sales"
           ]
@@ -113,46 +143,12 @@
           "function_tags": [
             "engineering"
           ]
-        },
-        {
-          "id": "744000168675879",
-          "title": "Intern, Special Projects & Strategy",
-          "url": "https://www.grab.careers/en/jobs/744000168675879/intern-special-projects-strategy/",
-          "function_tags": []
-        },
-        {
-          "id": "744000168499349",
-          "title": "Lead, Global Process Owner",
-          "url": "https://www.grab.careers/en/jobs/744000168499349/lead-global-process-owner/",
-          "function_tags": []
-        },
-        {
-          "id": "744000168476864",
-          "title": "Lead Software Engineer, Defence",
-          "url": "https://www.grab.careers/en/jobs/744000168476864/lead-software-engineer-defence/",
-          "function_tags": [
-            "engineering"
-          ]
-        },
-        {
-          "id": "744000168476689",
-          "title": "Merchant Lending Specialist Associate (Contract)",
-          "url": "https://www.grab.careers/en/jobs/744000168476689/merchant-lending-specialist-associate-contract/",
-          "function_tags": []
-        },
-        {
-          "id": "744000168470594",
-          "title": "Assistant Manager, Merchant Sales (F&B)",
-          "url": "https://www.grab.careers/en/jobs/744000168470594/assistant-manager-merchant-sales-fb/",
-          "function_tags": [
-            "sales"
-          ]
         }
       ]
     },
     "stripe": {
       "entity": "Stripe",
-      "observed_at": "2026-12-30T07:24:21.855740+08:00",
+      "observed_at": "2026-12-30T15:35:34.218623+08:00",
       "jobs": [
         {
           "id": "8144196",
@@ -215,7 +211,7 @@
     },
     "shopify": {
       "entity": "Shopify",
-      "observed_at": "2026-12-30T07:24:21.855740+08:00",
+      "observed_at": "2026-12-30T15:35:34.218623+08:00",
       "jobs": [
         {
           "id": "62d779d3-51c8-4b0a-ab2e-1a440276bb37",
