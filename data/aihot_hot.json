@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T11:53:34+08:00",
-  "fetched_date": "2026-12-30",
+  "generated_at": "2026-12-31T11:59:58+08:00",
+  "fetched_date": "2026-12-31",
   "source": {
     "name": "AIHOT 热点榜",
     "url": "https://aihot.news/hot",
@@ -12,110 +12,110 @@
       "title": "谷歌披露 Gemini 4 测试环境遭入侵，FBI 介入",
       "list_title": "谷歌披露 Gemini 4 测试环境遭入侵，FBI 介入",
       "heat": null,
-      "heat_change": "↑ 24 %",
+      "heat_change": "↓ 14 %",
       "sources": [],
-      "summary": "谷歌发布安全公告称，2026年12月24日至25日，其托管 Gemini 模型的独立云端测试环境遭网络入侵。攻击者利用涉及员工凭据的漏洞，获取了已公开的 Gemini 4 Hydrogen 和 Gemini 4 Carbon 部分版本的代码副本；谷歌已阻断访问，并称正配合执法部门调查，美国联邦调查局（FBI）也参与其中。\n\n谷歌表示，目前没有迹象显示模型被篡改、存在内部人员参与，或客户、用户及训练数据被未授权访问，也没有迹象表明攻击者访问了其他模型，包括尚未发布的下一代模型。谷歌称事件未影响产品和业务正常运行。\n\n谷歌未说明被窃取的代码是否包含模型权重。据 Rohan Paul 报道，Alphabet 已按重大网络安全事件类别向美国监管机构报告此事，但未披露相关成本。",
+      "summary": "谷歌官方披露，2026年12月24日至25日其托管 Gemini 模型的独立云端测试环境遭网络入侵，攻击者利用涉及员工凭据的漏洞获取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个已公开模型的代码副本。",
       "original_links": [],
       "story_url": "https://aihot.news/story/eb6e548a-6e78-4095-bdc0-b0f658c886e0"
     },
     {
       "rank": 2,
-      "title": "Anthropic 回应 Claude Desktop 隐藏检测模块并已移除",
-      "list_title": "Anthropic 回应 Claude Desktop 隐藏检测模块并已移除",
+      "title": "SpaceX 被曝用 Claude 训练 Grok，Anthropic 封禁相关员工",
+      "list_title": "SpaceX 被曝用 Claude 训练 Grok，Anthropic 封禁相关员工",
       "heat": null,
-      "heat_change": "↓ 17 %",
+      "heat_change": "↑ 40 %",
       "sources": [],
-      "summary": "Anthropic 工程师 Addy Osmani 证实，Claude Desktop 内置的隐藏设备检测模块“Umber Finch”是针对部分账号的反滥用测试，用于识别账号农场和违规转售访问权限，目前测试已关闭；Anthropic 随后发布支持文档，称已从 Claude 桌面应用中移除这项反欺诈设备检查。\n\n研究人员发现，该模块会查询硬件标识、TPM、代理设置及 Frida 等调试工具，并统计 5 秒内按键与鼠标事件次数，但不记录具体内容；有用户测试称其运行了 153 条系统查询，生成含 136 个字段的报告。Osmani 称该模块未读取聊天记录，若未来正式纳入滥用防范机制，会进一步公布工作原理。",
+      "summary": "据《纽约时报》报道，SpaceX 工程师一年多来利用 Anthropic 的 Claude 模型优化 Grok，有时直接把 Claude 的回复用作 Grok 的训练数据，违反 Anthropic 服务条款。Anthropic 发现后向 SpaceX 管理层交涉，SpaceX 随后切断参与 Grok 训练的数百名员工的模型访问权限，并叫停该项目；部分工程师曾改用个人账号和第三方提供商继续使用 Claude。最终，参与 Grok 训练的 SpaceX 员工被永久切断访问权限，特斯拉部分工程师则恢复了 Claude 使用权限，Anthropic 现在可以审计 SpaceX 使用其模型的方式。\n\n马斯克随后回应称，Grok 训练量约 130 万亿 tokens，少量 Anthropic 编程示例无关紧要；他承认是自己在 SpaceX 和 Tesla 因“数据污染”争议短暂停用了 Anthropic，而非对方断供，并称分歧已迅速解决、几天内恢复访问。他还称 Tesla 上周已与 Anthropic 签署长期使用协议。",
       "original_links": [],
-      "story_url": "https://aihot.news/story/66cbd83d-3929-4340-a0e4-9c3e5091a1f2"
+      "story_url": "https://aihot.news/story/fc5797af-c10a-40e4-be56-1d03b275c01c"
     },
     {
       "rank": 3,
-      "title": "Anthropic 就 Claude 应用指纹检测致歉并停用",
-      "list_title": "Anthropic 就 Claude 应用指纹检测致歉并停用",
-      "heat": null,
-      "heat_change": "↑ 26 %",
-      "sources": [],
-      "summary": "Anthropic 工程师艾迪·奥斯马尼就 Claude 应用中的系统指纹检测公开致歉，承认代码检测范围超出实际需要、公司沟通不透明，并宣布该测试已对所有用户关闭。\n\n据其说明，这项防欺诈测试于 12 月 15 日启动、27 日结束，涉及使用 Claude 桌面版的 Free、Pro、Max 和 Ultra 账户中不到 10% 的用户；公司称测试未读取聊天记录、文档或用户输入内容，并正在删除测试收集的数据。Anthropic 表示将加强发布前的变更审查，并在测试反欺诈手段时提高透明度。",
-      "original_links": [],
-      "story_url": "https://aihot.news/story/31782d44-e2cc-46b1-9d47-55369435914c"
-    },
-    {
-      "rank": 4,
-      "title": "Codex 预览版支持 iPhone 和 iPad 应用开发",
-      "list_title": "Codex 预览版支持 iPhone 和 iPad 应用开发",
+      "title": "阿里发布 Qwen-Image-3.5 图像生成与编辑模型",
+      "list_title": "阿里发布 Qwen-Image-3.5 图像生成与编辑模型",
       "heat": null,
       "heat_change": "↓ 16 %",
       "sources": [],
-      "summary": "OpenAI 宣布 Codex 预览版支持 iPhone 和 iPad 应用开发，ChatGPT Plus、Pro 或 Business 订阅用户可在 Codex 中选择云端环境，用自然语言描述应用并在聊天旁实时预览、迭代。OpenAI 称无需配置 Xcode，可直接在 iPhone 上构建并预览 iPhone 应用。\n\n但据 IT之家报道，该预览在浏览器中运行，仅支持 SwiftUI 的部分功能，打开聊天中的私密链接不会把应用安装到 iPhone 上；原生应用的构建、签名和安装仍需一台运行 Xcode 的 Mac。",
+      "summary": "阿里巴巴 Qwen 团队发布 Qwen-Image-3.5 图像生成与编辑一体模型，支持文生图、图生图和连续多轮编辑。官方称其可承受上百轮编辑仍保持像素级一致，演示中最高达 500 轮换装编辑；单次请求最多支持 10 张参考图，可原生生成带 alpha 通道的 RGBA 透明图像，并渲染数十种语言文字。\n\n榜单表现方面，Arena 显示该模型在 Image Edit Arena 得 1481 分，按模型并列第 3，使阿里成为总榜第 2 实验室；多图编辑以 1476 分列第 4，单次编辑中位成本 0.01 美元。Artificial Analysis 显示其图像编辑排名第 5，添加、移除或替换对象分项第 1，文生图第 8。\n\n该模型已上架千问 AI 平台，官方称单张图片生成价格低至 8 分钱；fal 也已上线。MarkTechPost 称其仅通过阿里云 QwenCloud 与 Model Studio 提供，无本地或量化版本，一致编辑开关默认关闭，结果链接 24 小时后失效。",
       "original_links": [],
-      "story_url": "https://aihot.news/story/fb54a736-84a5-436a-a166-2e03ad162f40"
+      "story_url": "https://aihot.news/story/809a71b4-3f7e-4c1c-a80f-10325b3848f4"
     },
     {
-      "rank": 5,
-      "title": "Meta AI负责人闭门言论曝光并回应",
-      "list_title": "Meta AI负责人闭门言论曝光并回应",
+      "rank": 4,
+      "title": "Meta首席AI官闭门言论曝光后道歉",
+      "list_title": "Meta首席AI官闭门言论曝光后道歉",
       "heat": null,
-      "heat_change": "",
+      "heat_change": "↓ 13 %",
       "sources": [],
-      "summary": "《纽约时报》曝光Meta首席AI官汪滔今夏在投资机构Greenoaks一场非公开活动上的录音，其中他称人类“愚蠢”，称AI在创办和经营企业上会胜过人类，并预测AI将取代人类工作、科技巨头可能掏空经济、政府将重新分配AI创造的巨额财富。录音中还称Llama 4是“糟糕的模型”。\n\n汪滔随后在X上为使用“stupid”“retards”等措辞道歉，但称报道断章取义，这些言论是本着辩论精神探讨有争议的未来情景，并强调AI风险可以被缓解。风险投资人尼尔·梅塔表示，录音出自Greenoaks的内部活动，他当时要求汪滔讨论可能令人不安的AI未来场景。",
+      "summary": "《纽约时报》曝光Meta首席AI官汪滔今夏在投资机构Greenoaks非公开活动上的录音，其中他称人类“愚蠢”，称AI在创办和经营企业上会胜过人类，并预测AI将取代人类工作、科技巨头可能掏空经济、政府将重新分配AI创造的巨额财富；录音还称Llama 4是“糟糕的模型”。\n\n汪滔随后在X上为使用“stupid”“retards”等措辞道歉，称这些言论“完全愚蠢且错误”，但表示报道断章取义，当时是在辩论中被要求探讨有争议的未来情景，并强调AI风险可以被缓解。风险投资人尼尔·梅塔称录音出自Greenoaks内部活动，他当时要求汪滔讨论可能令人不安的AI未来场景，Greenoaks也证实这是刻意设置的假设性练习。",
       "original_links": [],
       "story_url": "https://aihot.news/story/4463029a-72ae-495e-8b63-6b96c65e8cc4"
     },
     {
-      "rank": 6,
-      "title": "五大AI企业CEO将出席美国众议院AI安全听证会",
-      "list_title": "五大AI企业CEO将出席美国众议院AI安全听证会",
+      "rank": 5,
+      "title": "Dario Amodei：Anthropic 将安全列为新年首要任务",
+      "list_title": "Dario Amodei：Anthropic 将安全列为新年首要任务",
       "heat": null,
-      "heat_change": "↑ 23 %",
+      "heat_change": "",
       "sources": [],
-      "summary": "美国众议院能源与商务委员会宣布，OpenAI、Anthropic、Alphabet、Meta 和 SpaceX 五家企业的 CEO 将于 2027 年 2 月 9 日出席听证会，就 AI 技术安全问题作证。委员会主席帕隆表示，国会已准备好出台严格且具有法律约束力的安全标准，希望这些企业发挥建设性作用。五人均在未收到传票的情况下同意出席。",
+      "summary": "Dario Amodei 表示，Anthropic 已把部分顶尖能力团队员工调往安全岗位，并计划在 1 月进一步提高安全优先级。他称公司躲过了本周的攻击，但强调抵御攻击有运气成分，安全必须大幅加强。他主张全行业同步加大安全投入，即使拖慢模型开发，并支持将 AI 研发算力与安全里程碑挂钩的立法。",
       "original_links": [],
-      "story_url": "https://aihot.news/story/f777d5de-7400-4781-8e4f-b702242faa8f"
+      "story_url": "https://aihot.news/story/ff7ae6c4-5e57-4f9b-98c2-e589df0b21c9"
+    },
+    {
+      "rank": 6,
+      "title": "甲骨文拟向博通借款157亿美元采购OpenAI定制芯片",
+      "list_title": "甲骨文拟向博通借款157亿美元采购OpenAI定制芯片",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "甲骨文已安排向博通借款至多157亿美元，用于采购OpenAI定制数据中心芯片Jalapeño。Jalapeño由OpenAI与博通联合设计，主要用于AI推理；博通既是芯片供应商，也为这笔采购提供资金。\n\n甲骨文或将直接拥有这批芯片并出租给OpenAI，总采购金额可能超过贷款规模。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/2d2917f6-4bad-4c53-ae7d-178479d82970"
     },
     {
       "rank": 7,
-      "title": "黑客借AI攻击50多家支付机构结算账户",
-      "list_title": "黑客借AI攻击50多家支付机构结算账户",
+      "title": "Mustafa Suleyman 的 2027 年 AI 十五项预测",
+      "list_title": "Mustafa Suleyman 的 2027 年 AI 十五项预测",
       "heat": null,
-      "heat_change": "↑ 32 %",
+      "heat_change": "↑ 9.1 %",
       "sources": [],
-      "summary": "多位支付行业人士称，50多家第三方支付机构的银企直连业务端口结算账户遭黑客借助AI工具入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生在12月24日夜间。攻击者利用漏洞进入企业侧ERP、OA系统，修改系统代码后向银行下发划款指令；一家受损企业所用银企直连接口由上海某第三方支付机构的代理商提供。\n\n据Bloomberg报道，攻击者篡改ERP系统代码，通过合法转账通道向银行发送未经授权的付款指令。中国软件厂商金蝶随后发布紧急通知，要求客户暂停银行直连自动付款功能。",
+      "summary": "Microsoft AI CEO Mustafa Suleyman 发布对 2027 年的 15 项预测，认为前沿实验室将凭 100 倍算力拉开差距，开放权重模型会落后，前沿 API 访问将受基于风险的 KYC 限制。他还预测 AI 诊断将超过顶尖医生、10 万台以上人形机器人出货、关键基础设施遭网络攻击，并呼吁各国就 AI 安全合作、对自主 RSI 进行监管与协调减速。",
       "original_links": [],
-      "story_url": "https://aihot.news/story/9c133114-cdb1-4e76-ab65-07997d38fe3d"
+      "story_url": "https://aihot.news/story/fa78065c-3231-43f5-bdc0-c00144a9f99a"
     },
     {
       "rank": 8,
-      "title": "索尼更新 PlayStation 隐私政策，允许用玩家数据训练 AI",
-      "list_title": "索尼更新 PlayStation 隐私政策，允许用玩家数据训练 AI",
+      "title": "xAI 向部分用户开放 Grok 5 beta",
+      "list_title": "xAI 向部分用户开放 Grok 5 beta",
       "heat": null,
-      "heat_change": "↓ 23 %",
+      "heat_change": "",
       "sources": [],
-      "summary": "索尼通过邮件通知用户更新 PlayStation 隐私政策，新版政策明确可能使用玩家个人信息开发和训练 AI 与机器学习模型。政策版本号为 10（08.2026），已于 2026 年 9 月 29 日生效，并将各地区政策整合为全球统一文件；但大部分玩家直到最近才收到通知。\n\n索尼未提供退出选项，也未说明哪些数据可用于训练。The Verge 援引政策存档称，AI 训练条款在 9 月已悄然加入，并称索尼已用 PlayStation 个人数据训练 AI 数月；索尼尚未证实是否已开始训练。",
+      "summary": "xAI 已向部分用户开放 Grok 5 beta 的使用，目的是收集反馈、找出仍需改进的粗糙之处。\n\nElon Musk 称，新 Grok 模型在一些真实的 Tesla/SpaceX 工程基准上超过了所有已公开发布的前沿模型，并且仍在持续变好，因此将其命名为 Grok 5 是合理的。上述基准表现是 Musk 的说法，报道未给出具体基准或对比数据。",
       "original_links": [],
-      "story_url": "https://aihot.news/story/80d3b1e3-89ae-4e43-af0c-67e17728dcf8"
+      "story_url": "https://aihot.news/story/d2ca495f-dd7a-4744-86ac-44dc8a7c7e51"
     },
     {
       "rank": 9,
-      "title": "谷歌更新 Gemini 政策，禁止用于削弱加密体系",
-      "list_title": "谷歌更新 Gemini 政策，禁止用于削弱加密体系",
+      "title": "OpenAI 硬件副总裁：模型正推动算力基础设施进化，不排除自建晶圆厂",
+      "list_title": "OpenAI 硬件副总裁：模型正推动算力基础设施进化，不排除自建晶圆厂",
       "heat": null,
-      "heat_change": "↓ 26 %",
+      "heat_change": "↑ 296 %",
       "sources": [],
-      "summary": "Google DeepMind 更新《生成式 AI 禁用政策》，明确禁止使用其模型削弱广泛部署的密码学安全性，并已在最新 Gemini 模型（Carbon 与 Neon）上开始分批推出防护措施。防护旨在阻止 Gemini 破解常用密码方案、削弱密码学难度假设，或以影响密码学的方式缩小计算复杂度类之间的差距。\n\n谷歌称，护栏预计只会拦截数量有限的特定请求，但承认 Gemini 可能偶尔拒绝合法请求，并表示会持续改进以减少误报。网络安全防御人员仍可用 Gemini 将代码迁移至后量子加密、借助加密库加固软件；密码学与密码分析算法的教材式教学和学术研究也不受影响。",
+      "summary": "OpenAI 硬件副总裁 Richard Ho 接受 Semafor 采访时表示，AI 模型正推动 OpenAI 算力物理基础设施的进化，AI 优化芯片设计的时代刚刚开始。他称 OpenAI 模型已在自有 ASIC 和 AMD 处理器的改进上展现实力，不排除与英伟达、谷歌达成类似合作，也未排除自建晶圆厂实现完全垂直整合的可能。",
       "original_links": [],
-      "story_url": "https://aihot.news/story/384ddbdc-17b1-425f-8e0a-0b8ca01f53d3"
+      "story_url": "https://aihot.news/story/f79e4447-9d09-4ca6-addf-9fe21d0e589e"
     },
     {
       "rank": 10,
-      "title": "小鹏CEO称人形机器人利润将超汽车",
-      "list_title": "小鹏CEO称人形机器人利润将超汽车",
+      "title": "Anthropic 就 Claude 应用指纹检测致歉并停用",
+      "list_title": "Anthropic 就 Claude 应用指纹检测致歉并停用",
       "heat": null,
-      "heat_change": "↑ 272 %",
+      "heat_change": "↓ 4.8 %",
       "sources": [],
-      "summary": "小鹏汽车CEO何小鹏在TechCrunch专访中预测，公司人形机器人业务将在三到四年内产生比汽车业务更多的利润。小鹏计划于2027年1月量产IRON人形机器人，先面向企业客户，并计划在2027年第一季度前支持30至40种语言。何小鹏称汽车技术中75%可用于人形机器人，但硬件难度比汽车更复杂。",
+      "summary": "Anthropic 工程师艾迪·奥斯马尼就 Claude 应用中的系统指纹检测公开致歉，承认代码检测范围超出实际需要、公司沟通不透明，并宣布该测试已对所有用户关闭。\n\n据其说明，这项防欺诈测试于 12 月 15 日启动、27 日结束，涉及使用 Claude 桌面版的 Free、Pro、Max 和 Ultra 账户中不到 10% 的用户；公司称测试未读取聊天记录、文档或用户输入内容，并正在删除测试收集的数据。Anthropic 表示将加强发布前的变更审查，并在测试反欺诈手段时提高透明度。",
       "original_links": [],
-      "story_url": "https://aihot.news/story/46f120b8-1ab2-4f86-92bc-e88358ab0488"
+      "story_url": "https://aihot.news/story/31782d44-e2cc-46b1-9d47-55369435914c"
     }
   ]
 }
