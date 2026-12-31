@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-31T07:29:00.471706+08:00",
+  "observed_at": "2026-12-31T15:39:56.091877+08:00",
   "source_count": 3,
   "raw_count": 51,
   "source_stats": {
@@ -8,22 +8,15 @@
       "region": "亚太",
       "status": "ok",
       "fetch_status": "success",
-      "count": 14,
+      "count": 2,
       "inventory_count": 19,
-      "signal_count": 1,
-      "added_count": 7,
-      "removed_count": 7,
+      "signal_count": 0,
+      "added_count": 1,
+      "removed_count": 1,
       "clusters": {
-        "engineering": 2,
-        "operations": 2,
-        "payments": 1
+        "operations": 1
       },
-      "removed_clusters": {
-        "engineering": 4,
-        "ai": 1,
-        "operations": 1,
-        "partnerships": 1
-      }
+      "removed_clusters": {}
     },
     "Stripe Jobs": {
       "method": "jobs_snapshot",
@@ -52,125 +45,6 @@
       "removed_clusters": {}
     }
   },
-  "candidate_signals": [
-    {
-      "candidate_id": "jobs-27494b502e5c73d2",
-      "entity_id": "grab",
-      "entity": "Grab",
-      "region": "亚太",
-      "sector": "mobility_payment",
-      "source_type": "jobs_snapshot",
-      "signal_type": "function_buildout",
-      "cluster": "engineering",
-      "window": "2026-W53",
-      "window_start": "2026-12-31",
-      "window_end": "2026-12-31",
-      "detected_at": "2026-12-31T07:29:00.471706+08:00",
-      "baseline_count": 19,
-      "current_count": 19,
-      "added_count": 7,
-      "removed_count": 7,
-      "clusters": {
-        "engineering": 2,
-        "operations": 2,
-        "payments": 1
-      },
-      "removed_clusters": {
-        "engineering": 4,
-        "ai": 1,
-        "operations": 1,
-        "partnerships": 1
-      },
-      "evidence_refs": [
-        {
-          "job_id": "744000169368669",
-          "title": "Senior Software Engineer, Full Stack",
-          "url": "https://www.grab.careers/en/jobs/744000169368669/senior-software-engineer-full-stack/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000169366860",
-          "title": "Data Intelligence Specialist",
-          "url": "https://www.grab.careers/en/jobs/744000169366860/data-intelligence-specialist/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000169367085",
-          "title": "Merchant Onboarding & Support Assistant Manager",
-          "url": "https://www.grab.careers/en/jobs/744000169367085/merchant-onboarding-support-assistant-manager/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000169364604",
-          "title": "Lead Software Engineer, Backend - Business Platform",
-          "url": "https://www.grab.careers/en/jobs/744000169364604/lead-software-engineer-backend-business-platform/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000169363261",
-          "title": "Merchant Payment Operations Assistant Manager",
-          "url": "https://www.grab.careers/en/jobs/744000169363261/merchant-payment-operations-assistant-manager/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000169364319",
-          "title": "Country Head of Procurement, Indonesia",
-          "url": "https://www.grab.careers/en/jobs/744000169364319/country-head-of-procurement-indonesia/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000169362584",
-          "title": "AML Analyst",
-          "url": "https://www.grab.careers/en/jobs/744000169362584/aml-analyst/",
-          "change": "added"
-        },
-        {
-          "job_id": "744000168705989",
-          "title": "Intern, Talent Acquisition",
-          "url": "https://www.grab.careers/en/jobs/744000168705989/intern-talent-acquisition/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000168702172",
-          "title": "Lead Software Engineer, Streaming Data",
-          "url": "https://www.grab.careers/en/jobs/744000168702172/lead-software-engineer-streaming-data/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000168700864",
-          "title": "Manager, Strategic Projects",
-          "url": "https://www.grab.careers/en/jobs/744000168700864/manager-strategic-projects/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000168687819",
-          "title": "Lead AI Analytics Engineer, Trust & Safety",
-          "url": "https://www.grab.careers/en/jobs/744000168687819/lead-ai-analytics-engineer-trust-safety/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000168682069",
-          "title": "Lead Integration Specialist, People Systems",
-          "url": "https://www.grab.careers/en/jobs/744000168682069/lead-integration-specialist-people-systems/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000168679526",
-          "title": "Lead Software Reliability Engineer (Business Ecosystem)",
-          "url": "https://www.grab.careers/en/jobs/744000168679526/lead-software-reliability-engineer-business-ecosystem/",
-          "change": "removed"
-        },
-        {
-          "job_id": "744000168676249",
-          "title": "Lead Software Engineer, Perception (Robotics)",
-          "url": "https://www.grab.careers/en/jobs/744000168676249/lead-software-engineer-perception-robotics/",
-          "change": "removed"
-        }
-      ],
-      "status": "qualified",
-      "rejection_reason": "",
-      "promoted_event_id": ""
-    }
-  ],
-  "promoted_count": 1
+  "candidate_signals": [],
+  "promoted_count": 0
 }
