@@ -1,0 +1,121 @@
+{
+  "generated_at": "2027-01-01T12:15:54+08:00",
+  "fetched_date": "2027-01-01",
+  "source": {
+    "name": "AIHOT 热点榜",
+    "url": "https://aihot.news/hot",
+    "note": "过去 48 小时最热的 AI 事件，按精选报道与讨论热度实时排序。本页为全球 AI 视野补充，点击跳转原始来源。"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "title": "xAI 发布 Grok 5 beta，向部分用户开放申请",
+      "list_title": "xAI 发布 Grok 5 beta，向部分用户开放申请",
+      "heat": null,
+      "heat_change": "↑ 9.6 %",
+      "sources": [],
+      "summary": "xAI 以 beta 形式发布 Grok 5，定位为面向编程、工程和知识工作的前沿模型，已向部分用户开放使用，以收集反馈、找出仍需改进之处。xAI 称该模型为 1.8 万亿参数 looped transformer，训练使用 100 万亿 token 和 220,000 块 NVIDIA GPU，历时 11 天。\n\n马斯克称，新模型在一些真实的 Tesla/SpaceX 工程基准上超过了所有已公开发布的前沿模型，且仍在持续变好；SpaceX Super Intelligence 称其在 Artificial Analysis 上以 60 分成为最强模型之一，并称这让 SpaceX 跻身前三的超级智能公司。这些说法均未附具体对比数据。另有报道称，Grok 5 在衡量 AI 智能体自主构建更好 AI 能力的 FrontierRSI 上以 83.44/150 居首，GPT-6.3 Astra 以 80.41 紧随其后。\n\nbeta 期间 API 价格五折、使用额度大幅提高；愿意分享反馈的用户可申请加入，企业客户需联系客户经理。1M 长上下文将在 bet…",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/d2ca495f-dd7a-4744-86ac-44dc8a7c7e51"
+    },
+    {
+      "rank": 2,
+      "title": "SpaceX 被曝用 Claude 训练 Grok，Anthropic 封禁相关员工",
+      "list_title": "SpaceX 被曝用 Claude 训练 Grok，Anthropic 封禁相关员工",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "据《纽约时报》报道，SpaceX 工程师一年多来利用 Anthropic 的 Claude 模型优化 Grok，有时直接把 Claude 的回复用作 Grok 的训练数据，违反 Anthropic 服务条款。Anthropic 发现后向 SpaceX 管理层交涉，SpaceX 随后切断参与 Grok 训练的数百名员工的模型访问权限，并叫停该项目；部分工程师曾改用个人账号和第三方提供商继续使用 Claude。最终，参与 Grok 训练的 SpaceX 员工被永久切断访问权限，特斯拉部分工程师则恢复了 Claude 使用权限，Anthropic 现在可以审计 SpaceX 使用其模型的方式。\n\n马斯克随后回应称，Grok 训练量约 130 万亿 tokens，少量 Anthropic 编程示例无关紧要；他承认是自己在 SpaceX 和 Tesla 因“数据污染”争议短暂停用了 Anthropic，而非对方断供，并称分歧已迅速解决、几天内恢复访问。他还称 Tesla 上周已与 Anthropic 签署长期使用协议。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/fc5797af-c10a-40e4-be56-1d03b275c01c"
+    },
+    {
+      "rank": 3,
+      "title": "Anthropic 将安全列为新年首要任务，或放缓模型研发",
+      "list_title": "Anthropic 将安全列为新年首要任务，或放缓模型研发",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "Anthropic 联合创始人兼 CEO 达里奥·阿莫迪发文宣布，将安全列为公司新一年的首要任务，即使这意味着放缓 AI 模型研发进度。他称过去几个月已将部分最优秀的模型能力研发人员调往安全部门，并计划在 1 月进一步加大安全投入。\n\n阿莫迪证实 Anthropic 成功抵御了本周的网络攻击，但坦言其中存在相当大的运气成分，强调安全必须大幅加强。他还主张全行业同步加大安全投入，并支持将 AI 研发算力与安全里程碑挂钩的立法。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/ff7ae6c4-5e57-4f9b-98c2-e589df0b21c9"
+    },
+    {
+      "rank": 4,
+      "title": "Meta首席AI官闭门言论曝光后道歉",
+      "list_title": "Meta首席AI官闭门言论曝光后道歉",
+      "heat": null,
+      "heat_change": "↓ 17 %",
+      "sources": [],
+      "summary": "《纽约时报》曝光Meta首席AI官汪滔今夏在投资机构Greenoaks非公开活动上的录音，其中他称人类“愚蠢”，称AI在创办和经营企业上会胜过人类，并预测AI将取代人类工作、科技巨头可能掏空经济、政府将重新分配AI创造的巨额财富；录音还称Llama 4是“糟糕的模型”。\n\n汪滔随后在X上为使用“stupid”“retards”等措辞道歉，称这些言论“完全愚蠢且错误”，但表示报道断章取义，当时是在辩论中被要求探讨有争议的未来情景，并强调AI风险可以被缓解。风险投资人尼尔·梅塔称录音出自Greenoaks内部活动，他当时要求汪滔讨论可能令人不安的AI未来场景，Greenoaks也证实这是刻意设置的假设性练习。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/4463029a-72ae-495e-8b63-6b96c65e8cc4"
+    },
+    {
+      "rank": 5,
+      "title": "River AI 发布 River-1-Base 开放权重模型",
+      "list_title": "River AI 发布 River-1-Base 开放权重模型",
+      "heat": null,
+      "heat_change": "↓ 4.6 %",
+      "sources": [],
+      "summary": "River AI 发布 River-1-Base：2.66T 参数开放权重模型，52.8B 激活参数，1M 上下文，从零预训练。\n用 2,304 块 NVIDIA GB300 训练，路由专家稀疏度 96:1，MFU 效率 57%，4 人团队 60 天完成。\nPerplexity CEO 表示将很快开始后训练并接入 Perplexity Computer。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/7dbf8984-dd31-492a-8bde-ecc3a869e2e7"
+    },
+    {
+      "rank": 6,
+      "title": "阿里发布 Qwen-Image-3.5 图像生成与编辑模型",
+      "list_title": "阿里发布 Qwen-Image-3.5 图像生成与编辑模型",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "阿里巴巴 Qwen 团队发布 Qwen-Image-3.5 图像生成与编辑一体模型，支持文生图、图生图和连续多轮编辑。官方称其可承受上百轮编辑仍保持像素级一致，演示中最高达 500 轮换装编辑；单次请求最多支持 10 张参考图，可原生生成带 alpha 通道的 RGBA 透明图像，并渲染数十种语言文字。\n\n榜单表现方面，Arena 显示该模型在 Image Edit Arena 得 1481 分，按模型并列第 3，使阿里成为总榜第 2 实验室；多图编辑以 1476 分列第 4，单次编辑中位成本 0.01 美元。Artificial Analysis 显示其图像编辑排名第 5，添加、移除或替换对象分项第 1，文生图第 8。\n\n该模型已上架千问 AI 平台，官方称单张图片生成价格低至 8 分钱；fal 也已上线。MarkTechPost 称其仅通过阿里云 QwenCloud 与 Model Studio 提供，无本地或量化版本，一致编辑开关默认关闭，结果链接 24 小时后失效。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/809a71b4-3f7e-4c1c-a80f-10325b3848f4"
+    },
+    {
+      "rank": 7,
+      "title": "OpenAI 员工就 12 月密集发布与限流重置致歉",
+      "list_title": "OpenAI 员工就 12 月密集发布与限流重置致歉",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "OpenAI 的 Tibo 就 12 月密集发布 GPT-6.3 Astra、原生音视频理解、Codex Persistent mode、Skydive、GPT-Live-1.2 和 GPT-Ada 致歉，承认发布节奏过于激进、透明度不足。他确认 Astra 的 3X 用量限流本身按预期工作，是自己多次手动干预重置；并承认宣布“年内最后一次重置”时已排好下一次，称明天见。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/16ce378e-95f3-4ef2-bae4-ed9b616466a9"
+    },
+    {
+      "rank": 8,
+      "title": "谷歌披露 Gemini 4 测试环境遭入侵，FBI 介入",
+      "list_title": "谷歌披露 Gemini 4 测试环境遭入侵，FBI 介入",
+      "heat": null,
+      "heat_change": "↓ 49 %",
+      "sources": [],
+      "summary": "谷歌官方披露，2026年12月24日至25日其托管 Gemini 模型的独立云端测试环境遭网络入侵，攻击者利用涉及员工凭据的漏洞获取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个已公开模型的代码副本。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/eb6e548a-6e78-4095-bdc0-b0f658c886e0"
+    },
+    {
+      "rank": 9,
+      "title": "Anthropic 工程负责人就隐私事件致歉",
+      "list_title": "Anthropic 工程负责人就隐私事件致歉",
+      "heat": null,
+      "heat_change": "",
+      "sources": [],
+      "summary": "Anthropic 工程负责人 Rahul Patil 就过去一周披露的两起隐私事件致歉，承认公司在用户隐私与反欺诈系统上犯了错误，且对外沟通过慢。他表示接下来将发布用户隐私运营原则、审计所有供应商关系与自身数据收集实践，并增加该领域的人员与基础设施投入。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/04dfcb3a-9bea-416c-a139-98388dbd2128"
+    },
+    {
+      "rank": 10,
+      "title": "OpenAI 回应 Codex 关闭分析后仍上传 Git diff",
+      "list_title": "OpenAI 回应 Codex 关闭分析后仍上传 Git diff",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "OpenAI 员工 Tibo 回应 GitHub issue 称，Codex 应用在 6 月引入的 bug 导致关闭分析后仍会把本地代码变更上传到服务器，但数据未被使用。OpenAI 已禁用该功能并在服务端丢弃这些事件，同时重构设置处理逻辑，并承诺审计其他遗漏、公布开启设置时计划收集的分析项。关闭训练时，Codex 不会用用户数据训练模型。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/c2283f60-6e3a-4e6b-9818-68b166ce17a5"
+    }
+  ]
+}
