@@ -680575,12 +680575,12 @@
       ],
       "level": "A",
       "score": 9,
-      "summary_short": "郑钦文家族投资$1B估值AI初创",
-      "content_overview": "中国网球明星郑钦文家族投资一家估值10亿美元的AI初创公司",
-      "reason": "中国AI初创获名人资本加持，估值达10亿美元，显示AI赛道资本热度向跨界投资者扩散",
-      "impact": "中国AI初创生态、跨界投资人、AI应用服务商",
+      "summary_short": "郑钦文家族投资$1B估值AI初创公司",
+      "content_overview": "中国网球运动员郑钦文的家族投资一家估值10亿美元的AI初创公司，具体投资金额未披露",
+      "reason": "中国体育明星家族资本进入AI赛道，反映亚太高净值人群对AI初创的配置需求，可能带动更多名人资本参与早期AI项目",
+      "impact": "中国AI初创公司、亚太家族办公室、名人投资平台",
       "insight_label": "资金流向",
-      "trend_topic": "中国AI融资热潮",
+      "trend_topic": "亚太名人资本入局AI",
       "companies": [],
       "is_company": false,
       "company_name": "",
@@ -680665,7 +680665,10 @@
       },
       "view_status": "main",
       "view_reason": "qualified_main",
-      "view_priority": "selected"
+      "view_priority": "selected",
+      "merged_from": [
+        "https://e.vnexpress.net/news/tech/personalities/chinese-tennis-star-zheng-qinwen-s-family-invests-in-1b-ai-startup-5161729.html"
+      ]
     },
     {
       "title": "Ant Group Joins China’s Push for Faster, More Affordable AI - International Business Times",
@@ -682532,12 +682535,12 @@
       ],
       "level": "C",
       "score": 4,
-      "summary_short": "零售高管发布2027行业变革诉求",
-      "content_overview": "Modern Retail发布零售高管对2027年行业变革诉求的调研汇总",
-      "reason": "零售行业年度趋势调研发布，反映2027年零售运营与供应链变革方向，零售科技与供应链服务商可据此调整产品布局",
-      "impact": "零售科技供应商、供应链服务商、零售运营服务商",
+      "summary_short": "零售高管展望2027年行业变革清单",
+      "content_overview": "Modern Retail采访多位零售高管，汇总其对2027年行业变革方向的期望清单",
+      "reason": "全球零售高管集体发声指向供应链与数字化改造需求，为零售科技供应商提供2027年预算方向参考",
+      "impact": "零售科技供应商、电商基础设施服务商",
       "insight_label": "背景补充",
-      "trend_topic": "零售行业2027变革趋势",
+      "trend_topic": "全球零售数字化改造",
       "companies": [],
       "is_company": false,
       "company_name": "",
@@ -682623,7 +682626,10 @@
       },
       "view_status": "filtered",
       "view_reason": "out_of_scope_industry",
-      "view_priority": "selected"
+      "view_priority": "selected",
+      "merged_from": [
+        "https://www.modernretail.co/operations/retail-executives-industry-wishlists-for-2027-what-needs-to-change/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss"
+      ]
     },
     {
       "title": "NAVER D2SF Invests in Two Startups: OpenGraph Labs in Physical AI Data and Ritually in Enterprise AI Transformation",
@@ -683303,10 +683309,10 @@
       ],
       "level": "C",
       "score": 4,
-      "summary_short": "分析师看好MercadoLibre增长与估值优势",
-      "content_overview": "分析师Brendan Coffey表示看好MercadoLibre而非Shopify，理由是前者增长强劲且估值倍数更低",
-      "reason": "分析师看好拉美电商MercadoLibre的增长与估值优势，拉美电商赛道资金吸引力持续",
-      "impact": "拉美电商平台、跨境支付合作方",
+      "summary_short": "分析师看好MercadoLibre优于Shopify",
+      "content_overview": "分析师Brendan Coffey基于强劲增长和较低估值倍数，在2027年展望中更看好MercadoLibre而非Shopify",
+      "reason": "拉美电商龙头MercadoLibre获分析师估值优势背书，拉美电商赛道资金吸引力持续",
+      "impact": "拉美电商平台、跨境支付服务商",
       "insight_label": "资金流向",
       "trend_topic": "拉美电商投资热度",
       "companies": [],
@@ -683388,7 +683394,10 @@
       },
       "view_status": "filtered",
       "view_reason": "google_not_main",
-      "view_priority": "watch"
+      "view_priority": "watch",
+      "merged_from": [
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb2xPTm83eUJ1d0lMejlrNVp3TXpwSU0tRU81SmN6RkQwSWhrN3BDc1laRFktRFB1QWJrYXNfa1NISzh1Y3RfNUtkMDlxWXh1N3lvSm00VTQ5Mzl1VHNyZmlpazUtaWpHb1I4WjFHWHhqbGJJWVBKYUQyN204elBueTRZaw?oc=5"
+      ]
     },
     {
       "title": "From Tabby's $6.5B Valuation to barq's Unicorn Round: Saudi Arabia's Defining Deals of 2026 - Arageek",
@@ -683960,11 +683969,11 @@
       "level": "B",
       "score": 7,
       "summary_short": "RosaicLabs融资$150M研发AI数据中心CPU",
-      "content_overview": "RosaicLabs完成1.5亿美元融资，用于研发面向AI数据中心的CPU芯片",
-      "reason": "非洲AI芯片初创获大额融资，切入数据中心CPU赛道，可能带动本地算力基础设施采购与芯片供应链合作",
-      "impact": "AI数据中心运营商、芯片代工厂、服务器集成商",
+      "content_overview": "非洲芯片初创公司RosaicLabs完成1.5亿美元融资，用于研发面向AI数据中心的自研CPU",
+      "reason": "非洲半导体初创获大额融资切入AI数据中心CPU赛道，为服务器供应链与云厂商提供非中美替代方案",
+      "impact": "AI数据中心运营商、服务器OEM、半导体供应链",
       "insight_label": "资金流向",
-      "trend_topic": "非洲AI芯片融资",
+      "trend_topic": "非洲半导体自主化",
       "companies": [],
       "is_company": false,
       "company_name": "",
@@ -684040,7 +684049,10 @@
       },
       "view_status": "main",
       "view_reason": "qualified_main",
-      "view_priority": "selected"
+      "view_priority": "selected",
+      "merged_from": [
+        "https://ventureburn.com/rosaiclabs-raises-150m-ai-data-centre-cpus/"
+      ]
     },
     {
       "title": "Navi Raises $200 Million from Prosus and Elevation Capital Ahead of IPO",
@@ -684247,5 +684259,114 @@
       "view_priority": "selected"
     }
   ],
-  "2027-01-01": []
+  "2027-01-01": [
+    {
+      "title": "Singapore service businesses do not have a lead problem, they have a reply problem",
+      "url": "https://e27.co/singapore-service-businesses-do-not-have-a-lead-problem-they-have-a-reply-problem-20261224/",
+      "source": "e27 东南亚科技产业分析",
+      "region": "亚太",
+      "event_types": [
+        "industry_report"
+      ],
+      "level": "B",
+      "score": 6,
+      "summary_short": "新加坡服务业瓶颈在客户回复而非获客",
+      "content_overview": "e27分析指出新加坡服务型企业的问题不在获客线索不足，而在客户回复响应环节",
+      "reason": "东南亚服务业客户响应环节存在工具缺口，客服SaaS与对话式AI厂商可切入新加坡中小企业市场",
+      "impact": "新加坡中小企业、客服SaaS与对话式AI供应商",
+      "insight_label": "合作机会",
+      "trend_topic": "东南亚客服AI需求",
+      "companies": [],
+      "is_company": false,
+      "company_name": "",
+      "canonical_company": "",
+      "canonical_key": "",
+      "article_date": "2027-01-01",
+      "date": "2027-01-01",
+      "source_detail": "",
+      "publisher": "",
+      "image_url": "https://e27.co/wp-content/uploads/2026/11/e27-3.png",
+      "published_at": "2027-01-01",
+      "observed_at": "2027-01-01T07:51:07.398773+00:00",
+      "date_source": "rss_published",
+      "date_confidence": "high",
+      "date_parse_warning": "",
+      "date_basis": "published_at",
+      "source_tier": "L4 垂直赛道精品源",
+      "source_role": "industry_vertical",
+      "source_type": "research_report",
+      "access_method": "rss",
+      "source_id": "e27-research",
+      "credibility_score": 7,
+      "noise_level": "medium",
+      "scope_enforced": true,
+      "scope_status": "qualified",
+      "scope_reason": "scope_target_change",
+      "scope_layer": "industry_change",
+      "scope_industries": [
+        "ai_infra",
+        "payments",
+        "commerce"
+      ],
+      "scope_regions": [
+        "亚太"
+      ],
+      "scope_match_basis": "source_contract",
+      "source_excerpt": "When I grew Helpling Singapore from zero to about SG$30 million (US$23.4 million) in recurring GMV, I personally called about 80 customers a day. The lesson that stayed with me was not a clever script. Calling back within about two minutes of a booking raised conversion. The channel has changed. In Singapore, that first burst […] The post Singapore service businesses do not have a lead problem, they have a reply problem appeared first on e27 .",
+      "access_level": "open",
+      "report_access_level": "open",
+      "methodology_visibility": "visible",
+      "report_methodology_visible": true,
+      "source_signal_types": [
+        "industry_analysis",
+        "regional_ecosystem",
+        "funding_deal"
+      ],
+      "vertical": "区域科技与AI",
+      "bd_triggers": [
+        "持续观察"
+      ],
+      "opportunity_direction": "持续观察",
+      "follow_up_window": "7天内",
+      "bd_priority": "高",
+      "signal_taxonomy": [
+        "expansion",
+        "ai_infra",
+        "capital"
+      ],
+      "quality_flags": [],
+      "needs_repair": false,
+      "analysis_source": "ark",
+      "analysis_status": "complete",
+      "content_type": "industry_report",
+      "subject_type": "report",
+      "claim_type": "institutional_assessment",
+      "confidence_score": 76,
+      "attention_score": 100,
+      "score_breakdown": {
+        "source_authority": 24,
+        "materiality": 35,
+        "decision_relevance": 25,
+        "scope_fit": 20,
+        "novelty": 15,
+        "urgency": 10
+      },
+      "evidence_grade": "B",
+      "action_type": "other",
+      "domain": "ai",
+      "signal_type": "market",
+      "signal_change_score": 78,
+      "signal_change_blocked": "",
+      "signal_change_breakdown": {
+        "change_explicit": 35,
+        "action_type_weight": 15,
+        "scope_fit": 20,
+        "market_impact": 8,
+        "market_impact_confidence": 12
+      },
+      "view_status": "main",
+      "view_reason": "qualified_main",
+      "view_priority": "selected"
+    }
+  ]
 }
