@@ -1464,29 +1464,29 @@
       "generated_at": "2026-12-28 06:08"
     },
     "weekly:2026-W53": {
-      "input_hash": "e9ac006d5ca112005bd4b2e725a9550bde97d8845b3c492866fb8257dfa13d93",
+      "input_hash": "bf80482c9a2eb5f10c3a199481fbd8493698e84c6f7e083460a97d4b37bf71f9",
       "editorial": {
-        "editorial_title": "韩国资本重排AI与支付版图",
-        "mainline": "韩国资本本周密集出手：大宇建设拿下AI数据中心大单，NAVER系基金投向AI初创，同时Naver Financial与Dunamu的合并审查进入倒计时。资金正从平台扩张转向算力与金融基础设施，出海BD需重新评估韩国市场的合作窗口与监管风险。",
+        "editorial_title": "韩国资本大并购受阻，AI基建与合规订单接棒",
+        "mainline": "Naver以110亿美元收购Dunamu的交易被韩国叫停，同时Naver Financial与Dunamu的合并审查临近出结果，韩国平台资本扩张正遭遇监管硬约束。与此同时，大宇建设拿下4.87亿美元AI数据中心合同，尼日利亚要求银行交易数据本地化，资金与订单正从并购套利转向基建与合规交付。",
         "themes": {
-          "ai_infra": "大宇建设拿下近5亿美元AI数据中心合同，NAVER旗下基金同期投资两家AI初创，Cloudflare则把后量子签名推入Access产品线。算力基建与安全协议正被同一批买家打包采购，供应商的切入点是同时满足本地建设与合规升级。",
-          "expansion": "Naver Bird周活突破90万、Kakao Hearts进入测试，江南深夜Robotaxi保留Kakao T并扩至三平台。韩国平台正把AI助手与出行服务绑进同一入口，eSIM体验运营的短板则提示硬件之外的服务层仍是空白。",
-          "payments": "尼日利亚央行要求银行在2027年9月前完成交易数据本地化，沙特Tabby估值达65亿美元、barq晋级独角兽。合规压力与估值扩张同时出现，ICT供应商的数据中心与合规云订单窗口正在打开。",
-          "developer": "Naver 110亿美元收购Dunamu被韩国叫停，Silver Lake减持Unity逾2亿美元，Kakao则启动第五期开发者训练营。平台巨头的并购路径受阻，自建开发者生态与ROI导向的AI合作成为替代选项。",
-          "commerce": "Naver一边推出整合退货中心，一边收购Deliverus直指Coupang，京东物流则与迅销合作优化优衣库海外配送。韩国电商的竞争焦点从流量转向逆向物流与履约效率，物流科技供应商的议价空间随之上升。",
-          "compliance": "加州未成年人成瘾信息流禁令获法院放行，研究人员诱导亚马逊健康AI暴露漏洞，Newtral则用AI帮制造商解决合规难题。推荐算法改造与AI安全审计正从可选变为采购项，内容审核与合规技术供应商迎来窗口。"
+          "ai_infra": "大宇建设拿下4.87亿美元韩国AI数据中心合同，NAVER D2SF同期投资OpenGraph Labs与Ritually两家AI初创，Cloudflare Access则上线后量子JWT签名beta。算力基建、早期模型与身份安全三条线同步推进，亚太AI基础设施正从采购转向自建与安全加固。",
+          "expansion": "Naver Bird周活突破90万，Kakao Hearts进入测试，两家平台在AI助手入口正面交锋；江南深夜Robotaxi保留Kakao T并扩至三平台，出行聚合从独家走向多平台。中国对美芯片法反制或从小规模起步，eSIM销售易但体验运营难，区域扩张的合规与运营门槛同步抬升。",
+          "payments": "CBN要求银行2027年9月前完成交易数据本地化，非洲金融数据主权监管趋严，本地数据中心与合规云订单窗口打开。沙特Tabby估值达65亿美元、barq晋级独角兽，印度FinTech融资持平但交易数骤降，资本向头部与合规市场集中。",
+          "developer": "Naver 110亿美元收购Dunamu被韩国叫停，平台资本扩张遭遇监管硬约束；Silver Lake减持Unity 2.07亿美元股份，游戏引擎资产估值承压。Kakao启动第五期开发者训练营，e27分析AI驱动企业盈利路径，生态投入正从规模扩张转向ROI验证。",
+          "commerce": "Naver推出整合退货中心并收购Deliverus，正面挑战Coupang的电商与物流闭环；京东物流与迅销合作优化优衣库海外配送，中资物流借品牌出海切入。印度二手车平台Spinny FY26营收582亿卢比、同比增25%，逆向物流与跨境履约成为竞争焦点。",
+          "compliance": "加州未成年人成瘾信息流禁令获法院放行，北美社交平台推荐算法面临合规改造压力；研究人员诱导亚马逊健康AI暴露自身漏洞，AI普及或致2027年安全漏洞增多。Newtral用AI帮制造商解决合规难题，内容审核与青少年模式技术采购需求上升。"
         },
         "theme_titles": {
-          "ai_infra": "韩国AI数据中心与安全基建同步扩容",
-          "expansion": "韩国平台AI助手与Robotaxi同步扩面",
-          "payments": "尼日利亚数据本地化与海湾支付估值齐升",
-          "developer": "Naver收购Dunamu被叫停，平台整合遇监管墙",
-          "commerce": "Naver收购Deliverus补物流，退货中心同步上线",
+          "ai_infra": "韩国AI数据中心大单落地，NAVER系资本转向早期AI",
+          "expansion": "韩国超级App互搏AI助手，Robotaxi扩至三平台",
+          "payments": "尼日利亚强制交易数据本地化，沙特金融科技估值抬升",
+          "developer": "Naver百亿收购Dunamu被叫停，Unity遭Silver Lake减持",
+          "commerce": "Naver收购Deliverus挑战Coupang，京东物流接优衣库海外配送",
           "compliance": "加州未成年人信息流禁令放行，AI安全漏洞预警升温"
         }
       },
       "channel": "DeepSeek",
-      "generated_at": "2027-01-01 07:29"
+      "generated_at": "2027-01-01 15:56"
     }
   }
 }
