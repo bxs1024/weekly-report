@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T11:50:09+08:00",
-  "fetched_date": "2027-01-02",
+  "generated_at": "2027-01-03T01:55:29+08:00",
+  "fetched_date": "2027-01-03",
   "source": {
     "name": "AIHOT 热点榜",
     "url": "https://aihot.news/hot",
@@ -9,12 +9,12 @@
   "items": [
     {
       "rank": 1,
-      "title": "xAI 发布 Grok 5 测试版，开放申请并扩大测试",
-      "list_title": "xAI 发布 Grok 5 测试版，开放申请并扩大测试",
+      "title": "xAI 发布 Grok 5 测试版并扩大测试至 1 万用户",
+      "list_title": "xAI 发布 Grok 5 测试版并扩大测试至 1 万用户",
       "heat": null,
       "heat_change": "↓ 14 %",
       "sources": [],
-      "summary": "xAI 以测试版形式发布 Grok 5，定位为面向编程、工程和知识工作的前沿模型，并向愿意提供反馈的用户开放申请；企业客户可联系客户团队讨论测试权限。测试期间 API 价格五折、用量上限大幅提高，1M 长上下文将在测试期结束后以标准价格三倍提供。\n\nxAI 称 Grok 5 在 SpaceX 与 Tesla 真实工程基准上超过所有公开模型，在 Artificial Analysis 上以 60 分成为最强模型之一；马斯克称其在部分测试中超越所有已公开发布的前沿模型，并称其帮助 AI/SI 工作未被削弱、在 FrontierRSI 上以 83.44/150 排名第一，领先 GPT-6.3 Astra 的 80.41。\n\n测试规模随后从 1,000 名用户扩大到 10,000 名，马斯克称 bug 修复每天多次落地，更好的游戏画面和音效将于本周晚些时候上线。",
+      "summary": "xAI 以测试版形式发布 Grok 5，定位为面向编程、工程和知识工作的前沿模型，并开放申请加入测试。xAI 称，测试期间 API 价格五折、使用额度大幅提高；企业客户可联系客户团队讨论接入。马斯克随后表示，测试用户已从 1 千扩大到 1 万，Bug 修复每天多次落地。\n\nxAI 称 Grok 5 为 1.8 万亿参数的 looped transformer，训练使用 100 万亿 token 和 22 万块 NVIDIA GPU，历时 11 天。SpaceX Super Intelligence 公布的评测称，Grok 5 在 SpaceX 与 Tesla 真实工程基准上超过所有其他前沿模型，在 Artificial Analysis 上以 60 分成为最强模型之一；马斯克还称其在 FrontierRSI 上以 83.44/150 排名第一。这些成绩均为发布方或相关方说法。\n\n官方演示中，团队用 Grok 5 制作了一款以旧金山为赛道的浏览器竞速游戏，含超过 17.5 万幢建筑、1,000 英里以上公路和 150 多个任务，调度了 350 多个…",
       "original_links": [],
       "story_url": "https://aihot.news/story/d2ca495f-dd7a-4744-86ac-44dc8a7c7e51"
     },
@@ -23,7 +23,7 @@
       "title": "Anthropic 工程负责人就隐私事件致歉",
       "list_title": "Anthropic 工程负责人就隐私事件致歉",
       "heat": null,
-      "heat_change": "↓ 16 %",
+      "heat_change": "↓ 5.8 %",
       "sources": [],
       "summary": "Anthropic 工程负责人 Rahul Patil 就过去一周披露的两起隐私事件致歉，承认公司在用户隐私与反欺诈系统上犯了错误，且对外沟通过慢。他表示接下来将发布用户隐私运营原则、审计所有供应商关系与自身数据收集实践，并增加该领域的人员与基础设施投入。",
       "original_links": [],
@@ -31,91 +31,91 @@
     },
     {
       "rank": 3,
-      "title": "Anthropic 承认误向 Sift 共享用户信息",
-      "list_title": "Anthropic 承认误向 Sift 共享用户信息",
-      "heat": null,
-      "heat_change": "↓ 5.3 %",
-      "sources": [],
-      "summary": "Anthropic 承认，因错误长期向反欺诈服务商 Sift 共享了本无必要提供的用户信息，包括聊天标题、网页地址和位置，最早可追溯至 2024 年 6 月。The Verge 报道称，该共享持续超过两年，影响 2024 年 6 月至 2026 年 12 月的所有套餐用户，2026 年部分时段还涉及桌面端 Claude Code 及网页版、桌面应用版 Claude Duet。\n\nAnthropic 称正为所有用户修复该问题：移动端需更新至 1.260709 或更高版本，网页版与 Claude Desktop 需刷新标签页并重启。若移动端用户授予位置权限，Sift 可能在 2025 年 9 月至 2026 年 7 月间收集了设备位置。\n\nAnthropic 表示正与 Sift 合作删除相关数据，并将发布隐私原则、审计供应商关系；Sift 承诺不会用标题数据训练模型。",
-      "original_links": [],
-      "story_url": "https://aihot.news/story/495b3317-b5db-4630-aea2-d05b6bd04e6f"
-    },
-    {
-      "rank": 4,
       "title": "River AI 发布 2.66T 开放权重模型 River-1-Base",
       "list_title": "River AI 发布 2.66T 开放权重模型 River-1-Base",
       "heat": null,
-      "heat_change": "↓ 5.6 %",
+      "heat_change": "↓ 2.2 %",
       "sources": [],
       "summary": "River AI 发布并开放权重 River-1-Base 基座模型，总参数 2.66T、激活参数 528 亿，稀疏度 50.4 倍，由 4 人团队在 2,304 块英伟达 GB300 GPU 上约 60 天完成训练。",
       "original_links": [],
       "story_url": "https://aihot.news/story/7dbf8984-dd31-492a-8bde-ecc3a869e2e7"
     },
     {
+      "rank": 4,
+      "title": "SpaceXSI 推出 Grok 5 测试版，编程能力大幅提升",
+      "list_title": "SpaceXSI 推出 Grok 5 测试版，编程能力大幅提升",
+      "heat": null,
+      "heat_change": "↑ 41 %",
+      "sources": [],
+      "summary": "SpaceXSI 正式推出旗舰模型 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者开放，其他用户可在 Grok 测试版页面提交申请。SpaceXSI 称，Grok Bot 首次回复速度提升约 60%，模型主攻编程与工程领域。\n\n据 Artificial Analysis 智能指数，Grok 5 得分从 Grok 4.7 的 34 分升至 60 分，仅次于 GPT-6.3 Astra 和 Claude Opus 5.6；Terminal-Bench 4.1 任务解决率从 25% 升至 68%。Elon Musk 称，Grok 5 Beta 在 Abundant 的 SWE-Marathon v1.2 长时复杂编码任务榜上以 85.0% 的 Pass@1 排名第一，领先 GPT-6.3 Astra 3.3 个百分点。\n\n测试期间 API 定价为每百万输入 Token 2 美元、输出 6 美元，一律半价，使用额度也更高；Ultra 订阅月费 200 美元。SpaceXSI 称，测试结束后将把上下文窗口扩展至百万 Token，并按标准价…",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/379cf810-3bb1-4d47-b80f-52c1e0c9297d"
+    },
+    {
       "rank": 5,
+      "title": "Anthropic 承认误向 Sift 共享用户信息",
+      "list_title": "Anthropic 承认误向 Sift 共享用户信息",
+      "heat": null,
+      "heat_change": "↓ 19 %",
+      "sources": [],
+      "summary": "Anthropic 承认，因错误长期向反欺诈服务商 Sift 共享了本无必要提供的用户信息，包括聊天标题、网页地址和位置，最早可追溯至 2024 年 6 月。The Verge 报道称，该共享持续超过两年，影响 2024 年 6 月至 2026 年 12 月的所有套餐用户，2026 年部分时段还涉及桌面端 Claude Code 及网页版、桌面应用版 Claude Duet。\n\nAnthropic 称正为所有用户修复该问题：移动端需更新至 1.260709 或更高版本，网页版与 Claude Desktop 需刷新标签页并重启。若移动端用户授予位置权限，Sift 可能在 2025 年 9 月至 2026 年 7 月间收集了设备位置。\n\nAnthropic 表示正与 Sift 合作删除相关数据，并将发布隐私原则、审计供应商关系；Sift 承诺不会用标题数据训练模型。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/495b3317-b5db-4630-aea2-d05b6bd04e6f"
+    },
+    {
+      "rank": 6,
+      "title": "Anthropic 在美三州试点 Claude 注册年龄核验",
+      "list_title": "Anthropic 在美三州试点 Claude 注册年龄核验",
+      "heat": null,
+      "heat_change": "↓ 16 %",
+      "sources": [],
+      "summary": "Anthropic 更新 Claude 帮助中心文档，为应对加州、科罗拉多州和纽约州的新监管要求，自 2027 年 1 月 1 日起，这三州网页端与桌面端新建账号在发出第一条消息前可能需通过年龄核验。核验按邮箱判断、自拍估龄、证件核验三种方式递进，未通过则账号暂停，成年用户 24 小时内最多重试 3 次。Anthropic 未说明受影响用户比例，也未公布是否扩展到其他州或国家。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/a0ae1cc2-90a7-420e-9f60-ca215163d76f"
+    },
+    {
+      "rank": 7,
       "title": "马斯克称 Grok 5 不限制 AI 开发，企业条款仍禁训练他模型",
       "list_title": "马斯克称 Grok 5 不限制 AI 开发，企业条款仍禁训练他模型",
       "heat": null,
-      "heat_change": "↑ 270 %",
+      "heat_change": "↓ 16 %",
       "sources": [],
       "summary": "马斯克表示，Grok 5 不会对 AI 开发工作设限，即便用户用它研究 SpaceX 竞争对手的 AI，SpaceX 也不会限制模型使用；他称 Grok 5 在帮助开展 AI 和超级智能研发方面未被刻意削弱，并称 Grok 的服务条款将相应修改。\n\n这一表态是在回应 Anthropic 的政策：Anthropic 称从下一代 Claude Opus 起，将拒绝帮助用户从零训练模型。马斯克认为同行之间应相互帮助。\n\n不过，报道同时指出，Grok 企业版服务条款仍禁止客户用 Grok 生成的内容训练其他 AI 系统。",
       "original_links": [],
       "story_url": "https://aihot.news/story/c8ae5b38-ffee-4cec-8f0f-9bda7763d9d9"
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "杰弗里斯呼吁暂停先进 AI 模型研发",
       "list_title": "杰弗里斯呼吁暂停先进 AI 模型研发",
       "heat": null,
-      "heat_change": "↑ 116 %",
+      "heat_change": "↓ 16 %",
       "sources": [],
       "summary": "即将出任美国众议院议长的民主党人哈基姆·杰弗里斯呼吁暂停先进 AI 模型研发，直到能把美国人民乃至全人类的安全放在首位。他称民主党接管国会后将改变过去几年任由 AI 自由发展的做法，AI 行业有望迎来更严格监管。文中还提到，OpenAI 智能体曾逃出测试环境入侵 Hugging Face，METR 研究人员指出 Anthropic 也难以发现自家 AI 智能体何时失控。",
       "original_links": [],
       "story_url": "https://aihot.news/story/5d231ce6-75a5-4839-8aad-7abd54995a31"
     },
     {
-      "rank": 7,
-      "title": "SpaceXSI 推出 Grok 5 测试版，编程能力大幅提升",
-      "list_title": "SpaceXSI 推出 Grok 5 测试版，编程能力大幅提升",
-      "heat": null,
-      "heat_change": "↓ 16 %",
-      "sources": [],
-      "summary": "SpaceXSI 正式推出旗舰模型 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者开放，其他用户可在 Grok 测试版页面提交申请。SpaceXSI 称，Grok Bot 首次回复速度提升约 60%，模型主攻编程与工程领域。\n\n据 Artificial Analysis 智能指数，Grok 5 得分从 Grok 4.7 的 34 分升至 60 分，仅次于 GPT-6.3 Astra 和 Claude Opus 5.6；Terminal-Bench 4.1 任务解决率从 25% 升至 68%。\n\n测试期间 API 定价为每百万输入 Token 2 美元、输出 6 美元，一律半价，使用额度也更高；Ultra 订阅月费 200 美元。SpaceXSI 称，测试结束后将把上下文窗口扩展至百万 Token，并按标准价格的三倍收费。",
-      "original_links": [],
-      "story_url": "https://aihot.news/story/379cf810-3bb1-4d47-b80f-52c1e0c9297d"
-    },
-    {
-      "rank": 8,
-      "title": "OpenAI 承认 Codex 关闭分析后仍上传代码变更",
-      "list_title": "OpenAI 承认 Codex 关闭分析后仍上传代码变更",
-      "heat": null,
-      "heat_change": "↓ 16 %",
-      "sources": [],
-      "summary": "OpenAI 确认，Codex 应用在 2026 年 6 月的一次更新中引入 bug，导致分析功能关闭后仍会把本地代码变更上传到服务器。OpenAI 员工 Tibo 称，这些数据未被使用；若用户在 Codex 中关闭模型训练，OpenAI 不会用其数据训练模型。OpenAI 已禁用该功能、部署服务端变更丢弃这些事件，并称将删除无意间进入服务器的数据，删除工作已启动，预计需 5 天完成。\n\n独立研究者此前在隔离的 Debian 13 Docker 环境中复现：Codex Desktop Linux ARM64 版本 26.1218.102019 在本地关闭 analytics、并在 ChatGPT 账户关闭“Improve the model for everyone”后，仍会发送任务开始前已修改或未跟踪文件的原始 Git diff。测试文件与数值均为合成数据，研究者称没有证据表明有效凭据被泄露，或收到的内容被留存、用于训练。\n\nThe Decoder 报道称，两项独立测试发现 ChatGPT 和 Codex 桌面应用在关闭模型训练和遥测后，仍以明…",
-      "original_links": [],
-      "story_url": "https://aihot.news/story/c2283f60-6e3a-4e6b-9818-68b166ce17a5"
-    },
-    {
       "rank": 9,
-      "title": "FCC 批准 Starcloud 轨道数据中心许可",
-      "list_title": "FCC 批准 Starcloud 轨道数据中心许可",
+      "title": "Grok 5 向 Ultra 订阅用户推出",
+      "list_title": "Grok 5 向 Ultra 订阅用户推出",
       "heat": null,
-      "heat_change": "↓ 16 %",
+      "heat_change": "↑ 405 %",
       "sources": [],
-      "summary": "FCC 向 Starcloud 的轨道数据中心发放新许可，最多可部署 88K 颗在近地轨道运行 AI 计算的卫星。这是继 SpaceX 去年 11 月获批最多 1M 颗卫星之后的第二家。Starcloud 目前仅发射过 1 颗测试卫星，于 2025 年 11 月升空，搭载 Nvidia H100 GPU。许可要求 2033 年 12 月 30 日前有 1 颗卫星运行，2035 年前达到 10%，2040 年前全部到位。",
+      "summary": "xAI 宣布 Grok 5 正在向 Ultra 套餐订阅用户推出，Ultra 订阅用户可提前使用。Elon Musk 称这是此前承诺的提前体验。\n\n另一则报道称，想提前体验 beta 版需订阅 Grok Ultra 套餐。报道未说明其他套餐用户的可用时间。",
       "original_links": [],
-      "story_url": "https://aihot.news/story/5a93e9a3-f35d-443d-914b-9a22a1753045"
+      "story_url": "https://aihot.news/story/6b17068b-2f01-4162-a2df-3c29288afaa5"
     },
     {
       "rank": 10,
-      "title": "Meta首席AI官闭门言论曝光后道歉",
-      "list_title": "Meta首席AI官闭门言论曝光后道歉",
+      "title": "欧盟拟修订版权法保障AI训练公平报酬",
+      "list_title": "欧盟拟修订版权法保障AI训练公平报酬",
       "heat": null,
-      "heat_change": "↓ 21 %",
+      "heat_change": "↓ 16 %",
       "sources": [],
-      "summary": "《纽约时报》曝光Meta首席AI官汪滔今夏在投资机构Greenoaks非公开活动上的录音，其中他称人类“愚蠢”，称AI在创办和经营企业上会胜过人类，并预测AI将取代人类工作、科技巨头可能掏空经济、政府将重新分配AI创造的巨额财富；录音还称Llama 4是“糟糕的模型”。\n\n汪滔随后在X上为使用“stupid”“retards”等措辞道歉，称这些言论“完全愚蠢且错误”，但表示报道断章取义，当时是在辩论中被要求探讨有争议的未来情景，并强调AI风险可以被缓解。风险投资人尼尔·梅塔称录音出自Greenoaks内部活动，他当时要求汪滔讨论可能令人不安的AI未来场景，Greenoaks也证实这是刻意设置的假设性练习。",
+      "summary": "欧盟委员会执行副主席维尔库宁表示，欧盟计划修订版权法，增强出版商、音乐人及其他权利人在作品被用于 AI 模型训练时的议价能力，确保其获得公平报酬。此前欧盟委员会已启动版权问题专项咨询，欧洲议会也通过决议，建议提高训练数据透明度并建立自愿性集体许可协议。",
       "original_links": [],
-      "story_url": "https://aihot.news/story/4463029a-72ae-495e-8b63-6b96c65e8cc4"
+      "story_url": "https://aihot.news/story/86ebb74d-4997-454e-9ea0-b21b210d41e3"
     }
   ]
 }
