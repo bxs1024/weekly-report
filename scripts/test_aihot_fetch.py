@@ -318,3 +318,39 @@ def test_fetch_does_not_retry_on_404():
                 pass
         assert session.get.call_count == 1
         sleep_mock.assert_not_called()
+
+
+def test_aihot_workflow_decouples_fetch_and_keeps_failure_visible():
+    """热点与模型榜解耦提交，但任一失败末尾必须显式 exit 1。"""
+    wf = _aihot_workflow()
+    assert 'continue-on-error: true' in wf
+    assert 'Report fetch failures' in wf
+    assert 'exit 1' in wf
+    assert 'git pull --rebase' in wf
+
+
+def test_template_uses_aihot_news_and_live_json_hooks():
+    """包 4：模板不再残留旧域名，并带热点/模型榜实时拉取与降级兜底钩子。"""
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    tpl = open(os.path.join(root, 'scripts', 'template.html'), encoding='utf-8').read()
+    assert 'virxact' not in tpl, 'template.html 不应残留旧域名 virxact'
+    assert 'https://aihot.news/hot' in tpl
+    assert 'data-live-hot="true"' in tpl
+    assert 'data-live-lb-body="true"' in tpl
+    assert 'raw.githubusercontent.com/bxs1024/weekly-report/main/data/' in tpl
+    assert 'Array.isArray(data.items)' in tpl
+    assert 'Array.isArray(data.ranking)' in tpl
+
+
+def test_update_workflow_paths_and_html_only_mode():
+    """包 3 + B-014 + B-004 + B-005：update.yml 覆盖子目录、排除测试、支持 html-only 与窗口告警。"""
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    wf = open(os.path.join(root, '.github', 'workflows', 'update.yml'), encoding='utf-8').read()
+    assert "'scripts/**/*.py'" in wf
+    assert "'!scripts/test_*.py'" in wf
+    assert 'Detect run mode' in wf
+    assert 'git fetch origin main' in wf
+    assert 'git pull --rebase' in wf
+    assert 'alert_window_days: 7' in wf
+    assert 'recent_window' in wf
+    assert '::set-output' not in wf

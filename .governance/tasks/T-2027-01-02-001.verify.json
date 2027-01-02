@@ -1,0 +1,75 @@
+{
+  "task_id": "T-2027-01-02-001",
+  "at": "2027-01-02T13:36:50+00:00",
+  "base": "",
+  "head": "7e0bebe",
+  "changed_files": [],
+  "results": [
+    {
+      "cmd": "C:/Users/16120/AppData/Local/Python/bin/python scripts/run_tests.py scripts/test_aihot_fetch.py",
+      "exit_code": 0,
+      "seconds": 0.6,
+      "output_hash": "676b001ff7e8696e",
+      "tail": [
+        "  PASS test_urls_use_canonical_aihot_news_domain",
+        "== scripts/test_aihot_fetch.py: 23 passed, 0 failed",
+        "TOTAL FAIL 0",
+        "ERROR | 未提取到任何热点（选择器与 AI 兜底均失败）。保留旧数据不覆盖，退出码 2。",
+        "ERROR | 未提取到任何热点（选择器与 AI 兜底均失败）。保留旧数据不覆盖，退出码 2。"
+      ]
+    },
+    {
+      "cmd": "C:/Users/16120/AppData/Local/Python/bin/python scripts/run_tests.py scripts/test_rule_checks.py",
+      "exit_code": 0,
+      "seconds": 1.5,
+      "output_hash": "ba571570f9245645",
+      "tail": [
+        "  PASS test_rule4_passes_after_stage3_fix",
+        "  PASS test_rule4_reports_current_workflow_state",
+        "  PASS test_rule_checks_are_wired_into_health_check",
+        "== scripts/test_rule_checks.py: 22 passed, 0 failed",
+        "TOTAL FAIL 0"
+      ]
+    },
+    {
+      "cmd": "C:/Users/16120/AppData/Local/Python/bin/python scripts/run_tests.py scripts/test_backlog_discipline.py",
+      "exit_code": 0,
+      "seconds": 0.2,
+      "output_hash": "f243d7f552612ed0",
+      "tail": [
+        "  PASS test_counterfactual_empty_list_is_allowed",
+        "  PASS test_counterfactual_missing_field_is_detected",
+        "  PASS test_counterfactual_unknown_id_is_detected",
+        "== scripts/test_backlog_discipline.py: 6 passed, 0 failed",
+        "TOTAL FAIL 0"
+      ]
+    },
+    {
+      "cmd": "C:/Users/16120/AppData/Local/Python/bin/python scripts/run_tests.py scripts/test_architecture.py",
+      "exit_code": 0,
+      "seconds": 0.2,
+      "output_hash": "97331a61462b8bb8",
+      "tail": [
+        "  PASS test_renderer_does_not_call_models",
+        "  PASS test_repo_paths_anchor_to_file",
+        "  PASS test_view_selectors_stay_pure",
+        "== scripts/test_architecture.py: 8 passed, 0 failed",
+        "TOTAL FAIL 0"
+      ]
+    },
+    {
+      "cmd": "C:/Users/16120/AppData/Local/Python/bin/python scripts/check_data_health.py --quick --strict",
+      "exit_code": 0,
+      "seconds": 1.5,
+      "output_hash": "af210295fe0168bb",
+      "tail": [
+        "analysis | total=30 repair_ratio=3.3% fallback_or_failed=0",
+        "observation | must=10/12 coverage=83.3% failed_points=0 jobs_failed=0 candidate_backlog=52 promoted=38",
+        "RULE UNKNOWN: 规则 1: ai_quality_judge 查不到「丢弃原因」埋点，无法区分从不判低分与每次降级",
+        "RULE UNKNOWN: 规则 3: official_sources（模型榜）的停更天数未纳入本次采集口径",
+        "RULE UNKNOWN: 规则 2: 排序轴是否变更靠人工声明（SORT_AXIS_DECLARATION），无自动开关"
+      ]
+    }
+  ],
+  "verdict": "accepted"
+}

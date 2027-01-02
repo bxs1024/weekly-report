@@ -68,7 +68,7 @@ def _decode_response(resp):
     return resp.content.decode('utf-8', errors='replace')
 
 
-def _fetch(session, url, retries=3, backoff=2.0):
+def _fetch(session, url, retries=4, backoff=3.0):
     last_exc = None
     for attempt in range(retries):
         try:

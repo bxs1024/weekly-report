@@ -499,9 +499,9 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
       <section class="f-hot">
         <div class="f-hot-head">
           <h3>近期AI热点</h3>
-          <a class="f-hot-more" href="https://aihot.virxact.com/hot" target="_blank" rel="noopener">查看全部 ›</a>
+          <a class="f-hot-more" href="https://aihot.news/hot" target="_blank" rel="noopener">查看全部 ›</a>
         </div>
-        <ol class="f-hot-list">
+        <ol class="f-hot-list" data-live-hot="true">
           {% for item in aihot_hot[:5] %}
           <li class="f-hot-row">
             <a href="{{ item.url }}" target="_blank" rel="noopener" class="f-hot-main">
@@ -945,7 +945,7 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
         <div class="m-headline-row">
           <h2 class="m-title-sec">AI 模型排行榜</h2>
           {% if model_leaderboard %}
-          <span class="m-head-meta">数据来源：{{ model_leaderboard.source.name }} · 抓取于 {{ model_leaderboard.fetched_date }}</span>
+          <span class="m-head-meta" data-live-lb-meta="true">数据来源：{{ model_leaderboard.source.name }} · 抓取于 {{ model_leaderboard.fetched_date }}</span>
           {% endif %}
         </div>
         {% if model_leaderboard %}
@@ -956,7 +956,7 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
       <div class="mb-board">
         <div class="mb-card">
           <div class="mb-card-head">
-            <h3>AIHOT 共识分 · 前 {{ model_leaderboard.ranking|length }} 名</h3>
+            <h3 data-live-lb-title="true">AIHOT 共识分 · 前 {{ model_leaderboard.ranking|length }} 名</h3>
             <span>综合多家公开评测榜单</span>
           </div>
           <div class="mb-table-wrap">
@@ -972,7 +972,7 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
                   <th>共识分</th>
                 </tr>
               </thead>
-              <tbody>
+              <tbody data-live-lb-body="true">
                 {% for row in model_leaderboard.ranking %}
                 <tr>
                   <td class="mb-rank">{{ "%02d"|format(row.rank) }}</td>
@@ -1485,6 +1485,84 @@ if (clearFeedback) {
   });
 }
 renderFeedbackList();
+
+/* 包 4：热点榜与模型榜客户端实时读取（失败/断网/坏 JSON 静默保留静态渲染旧值） */
+(function(){
+  var RAW_BASE = 'https://raw.githubusercontent.com/bxs1024/weekly-report/main/data/';
+  var bucket = Math.floor(Date.now() / 60000);
+  function fetchJson(file) {
+    var ctrl = typeof AbortController === 'function' ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function(){ ctrl.abort(); }, 8000) : null;
+    return fetch(RAW_BASE + file + '?t=' + bucket, ctrl ? { signal: ctrl.signal } : {})
+      .then(function(res){
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      })
+      .finally(function(){ if (timer) clearTimeout(timer); });
+  }
+  function updateHot() {
+    var list = document.querySelector('[data-live-hot="true"]');
+    if (!list) return;
+    fetchJson('aihot_hot.json').then(function(data){
+      if (!data || !Array.isArray(data.items) || !data.items.length) return;
+      var valid = data.items.slice(0, 5).filter(function(it){
+        return it && typeof it.title === 'string' && it.title.trim();
+      });
+      if (!valid.length) return;
+      list.innerHTML = valid.map(function(it, idx){
+        var url = (typeof it.story_url === 'string' && /^https?:\/\//.test(it.story_url))
+          ? it.story_url : 'https://aihot.news/hot';
+        var rank = (typeof it.rank === 'number' && it.rank > 0) ? it.rank : (idx + 1);
+        var heat = it.heat_change || it.heat || '';
+        return '<li class="f-hot-row">' +
+          '<a href="' + escHtml(url) + '" target="_blank" rel="noopener" class="f-hot-main">' +
+          '<span class="f-hot-rank">' + escHtml(rank) + '</span>' +
+          '<span class="f-hot-title">' + escHtml(it.title) + '</span>' +
+          (heat ? '<span class="f-hot-heat">' + escHtml(heat) + '</span>' : '') +
+          '</a></li>';
+      }).join('');
+    }).catch(function(){ /* 降级保留 SSR 旧榜单 */ });
+  }
+  function updateLeaderboard() {
+    var tbody = document.querySelector('[data-live-lb-body="true"]');
+    if (!tbody) return;
+    fetchJson('model_leaderboard.json').then(function(data){
+      if (!data || !Array.isArray(data.ranking) || !data.ranking.length) return;
+      var valid = data.ranking.filter(function(r){
+        return r && typeof r.name === 'string' && r.name.trim();
+      });
+      if (!valid.length) return;
+      tbody.innerHTML = valid.map(function(r, idx){
+        var rk = (typeof r.rank === 'number' && r.rank > 0) ? r.rank : (idx + 1);
+        var rkStr = rk < 10 ? ('0' + rk) : String(rk);
+        var detail = (typeof r.detail_url === 'string' && /^https?:\/\//.test(r.detail_url))
+          ? r.detail_url : 'https://aihot.news/leaderboard';
+        var score = (typeof r.consensus_score === 'number' && isFinite(r.consensus_score))
+          ? r.consensus_score.toFixed(1) : '—';
+        return '<tr>' +
+          '<td class="mb-rank">' + escHtml(rkStr) + '</td>' +
+          '<td class="mb-model"><a href="' + escHtml(detail) + '" target="_blank" rel="noopener">' +
+          escHtml(r.name) + '</a><span class="mb-provider"> · ' + escHtml(r.provider || '') + '</span></td>' +
+          '<td class="mb-num">' + escHtml(r.release_date || '') + '</td>' +
+          '<td class="mb-muted">' + escHtml(r.completeness || '') + '</td>' +
+          '<td class="mb-num">' + escHtml(r.input_price || '') + '</td>' +
+          '<td class="mb-num">' + escHtml(r.output_price || '') + '</td>' +
+          '<td class="mb-score">' + escHtml(score) + '</td>' +
+          '</tr>';
+      }).join('');
+      var titleEl = document.querySelector('[data-live-lb-title="true"]');
+      if (titleEl) titleEl.textContent = 'AIHOT 共识分 · 前 ' + valid.length + ' 名';
+      var metaEl = document.querySelector('[data-live-lb-meta="true"]');
+      if (metaEl && data.source && data.source.name && data.fetched_date) {
+        metaEl.textContent = '数据来源：' + data.source.name + ' · 抓取于 ' + data.fetched_date + '（已同步最新）';
+      }
+    }).catch(function(){ /* 降级保留 SSR 旧榜单 */ });
+  }
+  if (typeof fetch === 'function') {
+    updateHot();
+    updateLeaderboard();
+  }
+})();
 
 /* 初始化：加载时统计一次，让筛选状态栏显示真实计数 */
 applyFilters();

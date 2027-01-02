@@ -21,7 +21,11 @@ on:
     branches: [main]
     paths:
       - 'scripts/*.py'
+      - 'scripts/**/*.py'
+      - '!scripts/test_*.py'
+      - '!scripts/**/test_*.py'
       - 'scripts/template.html'
+      - 'data/site_updates.json'
       - '.github/workflows/*.yml'
   # 手动触发
   repository_dispatch:
@@ -57,12 +61,65 @@ jobs:
     timeout-minutes: 30
     permissions:
       contents: write
+    outputs:
+      run_mode: ${{ steps.detect-mode.outputs.mode }}
     env:
       TZ: Asia/Shanghai
 
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Detect run mode
+        id: detect-mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            MODE="${{ inputs.mode || 'full' }}"
+            echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+            echo "workflow_dispatch → mode=$MODE"
+            exit 0
+          fi
+          if [ "${{ github.event_name }}" != "push" ]; then
+            echo "mode=full" >> "$GITHUB_OUTPUT"
+            echo "${{ github.event_name }} → mode=full"
+            exit 0
+          fi
+          BEFORE="${{ github.event.before }}"
+          if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+            echo "mode=full" >> "$GITHUB_OUTPUT"
+            echo "push (no before SHA) → mode=full"
+            exit 0
+          fi
+          if ! git cat-file -e "${BEFORE}^{commit}" 2>/dev/null; then
+            git fetch --depth=1 origin "$BEFORE" 2>/dev/null || true
+          fi
+          if ! git cat-file -e "${BEFORE}^{commit}" 2>/dev/null; then
+            echo "mode=full" >> "$GITHUB_OUTPUT"
+            echo "push (before SHA unavailable) → mode=full"
+            exit 0
+          fi
+          CHANGED=$(git diff --name-only "$BEFORE" "${{ github.sha }}")
+          echo "变更文件："
+          echo "$CHANGED"
+          if [ -z "$CHANGED" ]; then
+            echo "mode=full" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          MODE="html-only"
+          while IFS= read -r f; do
+            [ -z "$f" ] && continue
+            case "$f" in
+              scripts/template.html|data/site_updates.json|docs/plans/*)
+                ;;
+              *)
+                MODE="full"
+                ;;
+            esac
+          done <<< "$CHANGED"
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          echo "push → mode=$MODE"
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -100,7 +157,7 @@ jobs:
           echo "全部离线测试通过 ✅"
 
       - name: Fetch and analyze news
-        if: github.event_name != 'workflow_dispatch' || inputs.mode != 'html-only'
+        if: steps.detect-mode.outputs.mode != 'html-only'
         run: |
           set +e
           # 预检：测试关键 RSS 信源在 GitHub Actions 中的可达性
@@ -194,6 +251,7 @@ jobs:
 
       # 修复历史「问题事件」（reason 为空/含"暂不可用"），只针对有问题的，非全量重跑
       - name: Repair stale analysis
+        if: steps.detect-mode.outputs.mode != 'html-only'
         run: python scripts/repair_stale_analysis.py || echo "⚠️ 问题事件修复失败，本次跳过（不影响采集）"
         env:
           ARK_API_KEY: ${{ secrets.ARK_API_KEY }}
@@ -203,7 +261,9 @@ jobs:
       # ★ 数据检查点：采集数据先落库，不等渲染。
       # 只提交 data/——生成页面（docs/）交给 render job，两者解耦。
       # data/archive、data/.cache、data/ai_receipts.json 已被 .gitignore 排除。
+      # 提交前先同步最新 main，被并发推送拒绝时 rebase 重试（防当天数据整批丢失，B-004）。
       - name: Commit collected data (checkpoint)
+        if: steps.detect-mode.outputs.mode != 'html-only'
         run: |
           TODAY=$(TZ=Asia/Shanghai date +%Y-%m-%d)
           if [ -f "data/events.json" ]; then
@@ -218,8 +278,22 @@ jobs:
           else
             COMMIT_MSG="data: 采集 $(TZ=Asia/Shanghai date +'%Y-%m-%d %H:%M')"
             git commit -m "$COMMIT_MSG"
-            git push
-            echo "✅ 数据已落库: $COMMIT_MSG"
+            git fetch origin main
+            for attempt in 1 2 3; do
+              if git push origin main; then
+                echo "✅ 数据已落库: $COMMIT_MSG"
+                exit 0
+              fi
+              echo "⚠️ 推送被拒（第 ${attempt}/3 次），拉取最新 main 并 rebase 重试..."
+              git fetch origin main
+              if ! git pull --rebase origin main; then
+                git rebase --abort || true
+                echo "❌ rebase 冲突，中止推送"
+                exit 1
+              fi
+            done
+            echo "❌ 连续 3 次推送失败"
+            exit 1
           fi
 
   # ─────────────────────────────────────────────────────────────
@@ -308,8 +382,21 @@ jobs:
           else
             COMMIT_MSG="Update $(TZ=Asia/Shanghai date +%Y-%m-%d\ %H:%M)"
             git commit -m "$COMMIT_MSG"
-            git push
-            echo "提交成功: $COMMIT_MSG"
+            for attempt in 1 2 3; do
+              if git push origin main; then
+                echo "提交成功: $COMMIT_MSG"
+                exit 0
+              fi
+              echo "⚠️ 推送被拒（第 ${attempt}/3 次），拉取最新 main 并 rebase 重试..."
+              git fetch origin main
+              if ! git pull --rebase origin main; then
+                git rebase --abort || true
+                echo "❌ rebase 冲突，中止推送"
+                exit 1
+              fi
+            done
+            echo "❌ 连续 3 次推送失败"
+            exit 1
           fi
 
   rss-test:
@@ -331,11 +418,11 @@ jobs:
 
   # 采集后自动健康检查：必须等渲染提交完，否则读的是旧数据会误报
   health-check:
-    needs: render
+    needs: [collect, render]
     runs-on: ubuntu-latest
     timeout-minutes: 10
     # html-only 模式不采集新数据，跳过健康检查
-    if: github.event_name != 'workflow_dispatch' || inputs.mode != 'html-only'
+    if: needs.collect.outputs.run_mode != 'html-only' && (github.event_name != 'workflow_dispatch' || inputs.mode != 'html-only')
     steps:
       - uses: actions/checkout@v4
         with:
@@ -366,23 +453,28 @@ jobs:
     needs: [collect, render, health-check]
     if: failure()
     runs-on: ubuntu-latest
+    env:
+      alert_window_days: 7
     steps:
-      - name: 检查是否已有未关闭告警
+      - name: 检查最近窗口内是否已有未关闭告警
         id: check-issue
         uses: actions/github-script@v7
         with:
           script: |
-            const today = new Date().toISOString().slice(0,10);
+            const windowDays = Number(process.env.alert_window_days || 7);
+            const cutoff = Date.now() - windowDays * 24 * 60 * 60 * 1000;
             const { data: issues } = await github.rest.issues.listForRepo({
               owner: context.repo.owner,
               repo: context.repo.repo,
               state: 'open',
-              labels: undefined,
               per_page: 50
             });
-            const existing = issues.find(i => i.title.includes('[自动告警]'));
-            console.log('::set-output name=has_issue::' + (existing ? 'true' : 'false'));
-            if (existing) console.log('已有未关闭告警: ' + existing.number);
+            // 只认最近 windowDays 天内创建的告警（recent_window），避免历史僵尸 Issue 永久压住新告警（B-005）
+            const existing = issues.find(i =>
+              i.title.includes('[自动告警]') && Date.parse(i.created_at) >= cutoff
+            );
+            core.setOutput('has_issue', existing ? 'true' : 'false');
+            if (existing) console.log(`最近 ${windowDays} 天已有未关闭告警: #${existing.number} (${existing.created_at})`);
 
       - name: 创建告警 Issue
         if: steps.check-issue.outputs.has_issue != 'true'

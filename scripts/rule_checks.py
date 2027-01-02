@@ -102,7 +102,8 @@ def check_criterion_before_sort_change(state):
 # 规则 3：外部依赖配健康度衰减
 # ---------------------------------------------------------------------------
 
-def build_source_state(runs, consecutive_failures=DEFAULT_DECAY_FAILURES):
+def build_source_state(runs, consecutive_failures=DEFAULT_DECAY_FAILURES,
+                       active_keys=None):
     """run_metrics 的多次运行 → check_source_decay 的输入。
 
     聚合口径必须写死在这里，不能交给调用方「记得喂哪些字段」：信源分布在
@@ -117,8 +118,9 @@ def build_source_state(runs, consecutive_failures=DEFAULT_DECAY_FAILURES):
     「空结果按失败处理」那条规则针对的是「抓取/解析返回 0 条」的自检，
     与这里「页面可访问但当天没有新稿」是两回事，不要混用。
 
-    本次运行未出现的源不记入该次，序列可能短于运行次数；check_source_decay
-    只在末尾序列够长时才判连续失败，不会把「没跑」误报成「连续失败」。
+    active_keys 为当前仍处于活跃配置的 `section:name` 集合；传入后，
+    已降级移出的历史源不再继续触发告警（但若未来重启用仍会受检查）。
+    不传时保持全量 active=True 以兼容既有单测。
     """
     by_source = {}
     for run in runs:
@@ -128,7 +130,11 @@ def build_source_state(runs, consecutive_failures=DEFAULT_DECAY_FAILURES):
                 key = f'{section}:{name}'
                 by_source.setdefault(key, []).append(stat.get('status') != 'failed')
     return {
-        key: {'recent': seq[-consecutive_failures:], 'active': True, 'stale_days': 0}
+        key: {
+            'recent': seq[-consecutive_failures:],
+            'active': (True if active_keys is None else key in active_keys),
+            'stale_days': 0,
+        }
         for key, seq in by_source.items()
     }
 

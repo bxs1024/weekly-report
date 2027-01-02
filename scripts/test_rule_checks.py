@@ -186,6 +186,22 @@ def test_rule3_passes_after_demotion():
     assert check_source_decay(sources) == []
 
 
+def test_rule3_active_keys_suppresses_demoted_but_flags_active():
+    """已降级移出的历史源不再告警，仍在活跃列表的新死源照常告警。"""
+    runs = [
+        {'rss': {'source_stats': {
+            'OldDead': {'status': 'failed'},
+            'StillActiveDead': {'status': 'failed'},
+        }}}
+        for _ in range(7)
+    ]
+    state = build_source_state(runs, active_keys={'rss:StillActiveDead'})
+    assert state['rss:OldDead']['active'] is False
+    assert state['rss:StillActiveDead']['active'] is True
+    issues = check_source_decay(state)
+    assert len(issues) == 1 and 'StillActiveDead' in issues[0], issues
+
+
 def test_rule3_reports_stale_reuse():
     """模型榜 official_sources 停在 2026-09-07：不报错，但长期沿用旧值。"""
     issues = check_source_decay({

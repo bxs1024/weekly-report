@@ -871,7 +871,23 @@ def run_rule_checks(metrics_path=None, workflow_path=None, plans_dir=None):
         unknown += cap_unknown
         if capabilities:
             issues += [f'规则1 {x}' for x in check_capability_validity(capabilities)]
-        sources = build_source_state(runs)
+        active_keys = None
+        try:
+            try:
+                from constants import RSS_SOURCES, HTML_SOURCES, COMPANY_SOURCES
+                from sources.meta import load_registry_sources
+            except ImportError:
+                from scripts.constants import RSS_SOURCES, HTML_SOURCES, COMPANY_SOURCES
+                from scripts.sources.meta import load_registry_sources
+            reg_rss, reg_html = load_registry_sources()
+            active_keys = (
+                {f'rss:{c["name"]}' for c in RSS_SOURCES + reg_rss if c.get('name')}
+                | {f'html:{c["name"]}' for c in HTML_SOURCES + reg_html if c.get('name')}
+                | {f'company:{c["name"]}' for c in COMPANY_SOURCES if c.get('name')}
+            )
+        except Exception:
+            active_keys = None
+        sources = build_source_state(runs, active_keys=active_keys)
         if sources:
             issues += [f'规则3 {x}' for x in check_source_decay(sources)]
         else:

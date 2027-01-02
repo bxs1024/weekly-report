@@ -499,9 +499,9 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
       <section class="f-hot">
         <div class="f-hot-head">
           <h3>近期AI热点</h3>
-          <a class="f-hot-more" href="https://aihot.virxact.com/hot" target="_blank" rel="noopener">查看全部 ›</a>
+          <a class="f-hot-more" href="https://aihot.news/hot" target="_blank" rel="noopener">查看全部 ›</a>
         </div>
-        <ol class="f-hot-list">
+        <ol class="f-hot-list" data-live-hot="true">
 
           <li class="f-hot-row">
             <a href="https://aihot.news/story/d2ca495f-dd7a-4744-86ac-44dc8a7c7e51" target="_blank" rel="noopener" class="f-hot-main">
@@ -58020,7 +58020,7 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
         <div class="m-overline">更新日志</div>
         <div class="m-headline-row">
           <h2 class="m-title-sec">产品变更记录</h2>
-          <span class="m-head-meta">65 条记录</span>
+          <span class="m-head-meta">66 条记录</span>
         </div>
       </div>
       <div class="u-layout">
@@ -58028,6 +58028,26 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
           <div class="u-list">
 
             <div class="u-card open">
+              <button class="u-head" type="button">
+                <span class="u-copy">
+                  <h3>榜单分钟级刷新、去病灶止损：不折腾几块钱的省钱，专注更快更稳</h3>
+                  <small>2027-01-02 · 提速与稳定性 · 已完成</small>
+                </span>
+                <span class="u-ver">V7.0<span class="u-caret">›</span></span>
+              </button>
+              <div class="u-body">
+                <div class="u-tags">
+                  <span class="p-lbl p-lbl-green">提速与稳定性</span>
+                  <span class="p-lbl">已完成</span>
+                </div>
+                <p>核对真实账单后（10 月 16 元 → 11 月 8.3 元 → 12 月 4.9 元），月费已低于一杯咖啡钱，按提前定好的规则不再做高风险的降本重构，把力气集中花在「看得更快、流程更稳、不再乱报警」三件事上。现在热点榜与模型榜抓完即由网页自动同步最新数据，不再干等 6 小时；改模板和测试文件不再白跑 6–10 分钟采集；8 个长期失效信源正式降级，防并发丢数据与窗口告警全部补齐。</p>
+
+                <ul><li>AI 热点榜与模型榜上线分钟级同步：页面打开时异步拉取最新数据文件，断网或数据异常时自动保留静态旧榜单，不白屏不报错</li><li>AIHOT 抓取链路加固：域名切换至 aihot.news、退避重试拉长至 4 次（3s/6s/12s），热点与模型榜解耦提交（单边失败不连坐，仍保持红灯告警）</li><li>修复主站模板「查看全部 ›」旧外链（aihot.virxact.com → aihot.news）</li><li>改模板不重抓、改测试不触发：update.yml 监听路径补齐 scripts 子目录并排除 test_*.py，仅改模板/日志自动走 html-only 模式</li><li>可靠性补齐与清警告：8 个连续 14/14 失败信源正式降级移出活跃列表；采集提交前同步最新 main 并支持 rebase 重试；告警改为 7 天窗口防止旧 Issue 压住新告警</li></ul>
+
+              </div>
+            </div>
+
+            <div class="u-card">
               <button class="u-head" type="button">
                 <span class="u-copy">
                   <h3>先装电表再谈省钱：把 AI 的每一笔花销记到任务名下</h3>
@@ -59344,7 +59364,7 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
         <div class="m-headline-row">
           <h2 class="m-title-sec">AI 模型排行榜</h2>
 
-          <span class="m-head-meta">数据来源：AIHOT 大模型排行榜 · 抓取于 2027-01-02</span>
+          <span class="m-head-meta" data-live-lb-meta="true">数据来源：AIHOT 大模型排行榜 · 抓取于 2027-01-02</span>
 
         </div>
 
@@ -59355,7 +59375,7 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
       <div class="mb-board">
         <div class="mb-card">
           <div class="mb-card-head">
-            <h3>AIHOT 共识分 · 前 50 名</h3>
+            <h3 data-live-lb-title="true">AIHOT 共识分 · 前 50 名</h3>
             <span>综合多家公开评测榜单</span>
           </div>
           <div class="mb-table-wrap">
@@ -59371,7 +59391,7 @@ body { background:linear-gradient(180deg,var(--bg1),var(--bg2) 520px); color:var
                   <th>共识分</th>
                 </tr>
               </thead>
-              <tbody>
+              <tbody data-live-lb-body="true">
 
                 <tr>
                   <td class="mb-rank">01</td>
@@ -63930,6 +63950,84 @@ if (clearFeedback) {
   });
 }
 renderFeedbackList();
+
+/* 包 4：热点榜与模型榜客户端实时读取（失败/断网/坏 JSON 静默保留静态渲染旧值） */
+(function(){
+  var RAW_BASE = 'https://raw.githubusercontent.com/bxs1024/weekly-report/main/data/';
+  var bucket = Math.floor(Date.now() / 60000);
+  function fetchJson(file) {
+    var ctrl = typeof AbortController === 'function' ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function(){ ctrl.abort(); }, 8000) : null;
+    return fetch(RAW_BASE + file + '?t=' + bucket, ctrl ? { signal: ctrl.signal } : {})
+      .then(function(res){
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      })
+      .finally(function(){ if (timer) clearTimeout(timer); });
+  }
+  function updateHot() {
+    var list = document.querySelector('[data-live-hot="true"]');
+    if (!list) return;
+    fetchJson('aihot_hot.json').then(function(data){
+      if (!data || !Array.isArray(data.items) || !data.items.length) return;
+      var valid = data.items.slice(0, 5).filter(function(it){
+        return it && typeof it.title === 'string' && it.title.trim();
+      });
+      if (!valid.length) return;
+      list.innerHTML = valid.map(function(it, idx){
+        var url = (typeof it.story_url === 'string' && /^https?:\/\//.test(it.story_url))
+          ? it.story_url : 'https://aihot.news/hot';
+        var rank = (typeof it.rank === 'number' && it.rank > 0) ? it.rank : (idx + 1);
+        var heat = it.heat_change || it.heat || '';
+        return '<li class="f-hot-row">' +
+          '<a href="' + escHtml(url) + '" target="_blank" rel="noopener" class="f-hot-main">' +
+          '<span class="f-hot-rank">' + escHtml(rank) + '</span>' +
+          '<span class="f-hot-title">' + escHtml(it.title) + '</span>' +
+          (heat ? '<span class="f-hot-heat">' + escHtml(heat) + '</span>' : '') +
+          '</a></li>';
+      }).join('');
+    }).catch(function(){ /* 降级保留 SSR 旧榜单 */ });
+  }
+  function updateLeaderboard() {
+    var tbody = document.querySelector('[data-live-lb-body="true"]');
+    if (!tbody) return;
+    fetchJson('model_leaderboard.json').then(function(data){
+      if (!data || !Array.isArray(data.ranking) || !data.ranking.length) return;
+      var valid = data.ranking.filter(function(r){
+        return r && typeof r.name === 'string' && r.name.trim();
+      });
+      if (!valid.length) return;
+      tbody.innerHTML = valid.map(function(r, idx){
+        var rk = (typeof r.rank === 'number' && r.rank > 0) ? r.rank : (idx + 1);
+        var rkStr = rk < 10 ? ('0' + rk) : String(rk);
+        var detail = (typeof r.detail_url === 'string' && /^https?:\/\//.test(r.detail_url))
+          ? r.detail_url : 'https://aihot.news/leaderboard';
+        var score = (typeof r.consensus_score === 'number' && isFinite(r.consensus_score))
+          ? r.consensus_score.toFixed(1) : '—';
+        return '<tr>' +
+          '<td class="mb-rank">' + escHtml(rkStr) + '</td>' +
+          '<td class="mb-model"><a href="' + escHtml(detail) + '" target="_blank" rel="noopener">' +
+          escHtml(r.name) + '</a><span class="mb-provider"> · ' + escHtml(r.provider || '') + '</span></td>' +
+          '<td class="mb-num">' + escHtml(r.release_date || '') + '</td>' +
+          '<td class="mb-muted">' + escHtml(r.completeness || '') + '</td>' +
+          '<td class="mb-num">' + escHtml(r.input_price || '') + '</td>' +
+          '<td class="mb-num">' + escHtml(r.output_price || '') + '</td>' +
+          '<td class="mb-score">' + escHtml(score) + '</td>' +
+          '</tr>';
+      }).join('');
+      var titleEl = document.querySelector('[data-live-lb-title="true"]');
+      if (titleEl) titleEl.textContent = 'AIHOT 共识分 · 前 ' + valid.length + ' 名';
+      var metaEl = document.querySelector('[data-live-lb-meta="true"]');
+      if (metaEl && data.source && data.source.name && data.fetched_date) {
+        metaEl.textContent = '数据来源：' + data.source.name + ' · 抓取于 ' + data.fetched_date + '（已同步最新）';
+      }
+    }).catch(function(){ /* 降级保留 SSR 旧榜单 */ });
+  }
+  if (typeof fetch === 'function') {
+    updateHot();
+    updateLeaderboard();
+  }
+})();
 
 /* 初始化：加载时统计一次，让筛选状态栏显示真实计数 */
 applyFilters();

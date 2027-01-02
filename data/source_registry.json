@@ -143,7 +143,9 @@
    "id": "goto-newsroom",
    "name": "GoTo Newsroom",
    "url": "https://www.gotocompany.com/newsroom",
-   "status": "active",
+   "status": "demoted",
+   "demoted_at": "2027-01-02",
+   "demote_reason": "连续 14/14 次抓取失败，降级移出活跃列表（B-003）",
    "tier": "L1",
    "source_type": "newsroom",
    "access_method": "html",
@@ -717,7 +719,7 @@
    "id": "kakao-press",
    "name": "Kakao Press",
    "url": "https://www.kakaocorp.com/page/detail/pr?lang=en",
-   "status": "active",
+   "status": "demoted",
    "tier": "L1",
    "source_type": "newsroom",
    "access_method": "html",
@@ -730,7 +732,9 @@
    "scope_industries": [
     "payments"
    ],
-   "company_name": "Kakao"
+   "company_name": "Kakao",
+   "demoted_at": "2027-01-02",
+   "demote_reason": "连续 14/14 次抓取失败，降级移出活跃列表（B-003）"
   },
   {
    "id": "vng-newsroom",
@@ -824,7 +828,9 @@
    "id": "stc-media",
    "name": "stc Media Center",
    "url": "https://www.stc.com/en/media-center.html",
-   "status": "active",
+   "status": "demoted",
+   "demoted_at": "2027-01-02",
+   "demote_reason": "连续 14/14 次抓取失败，降级移出活跃列表（B-003）",
    "tier": "L1",
    "source_type": "newsroom",
    "access_method": "html",
@@ -868,7 +874,9 @@
    "id": "rappi-press",
    "name": "Rappi Press Room",
    "url": "https://about.rappi.com/press-room",
-   "status": "active",
+   "status": "demoted",
+   "demoted_at": "2027-01-02",
+   "demote_reason": "连续 14/14 次抓取失败，降级移出活跃列表（B-003）",
    "tier": "L1",
    "source_type": "newsroom",
    "access_method": "html",
@@ -1509,7 +1517,7 @@
    "name": "Fintech News Singapore",
    "url": "https://fintechnews.sg/feed/",
    "source": "Fintech News Singapore",
-   "status": "active",
+   "status": "demoted",
    "tier": "L4 垂直赛道精品源",
    "source_tier": "L4 垂直赛道精品源",
    "source_role": "industry_vertical",
@@ -1525,7 +1533,9 @@
     "payments"
    ],
    "company_name": null,
-   "is_company": false
+   "is_company": false,
+   "demoted_at": "2027-01-02",
+   "demote_reason": "连续 14/14 次抓取失败，降级移出活跃列表（B-003）"
   },
   {
    "id": "legacy-finextra-payments",
@@ -1776,7 +1786,7 @@
    "name": "Techpoint",
    "url": "https://techpoint.africa/feed/",
    "source": "Techpoint",
-   "status": "active",
+   "status": "demoted",
    "tier": "L3 区域生态源",
    "source_tier": "L3 区域生态源",
    "source_role": "regional_ecosystem",
@@ -1790,7 +1800,9 @@
    "signal_only": false,
    "scope_industries": [],
    "company_name": null,
-   "is_company": false
+   "is_company": false,
+   "demoted_at": "2027-01-02",
+   "demote_reason": "连续 14/14 次抓取失败，降级移出活跃列表（B-003）"
   },
   {
    "id": "legacy-ventureburn",
@@ -1902,7 +1914,7 @@
    "name": "Rest of World Money",
    "url": "https://restofworld.org/feed/money/",
    "source": "Rest of World",
-   "status": "active",
+   "status": "demoted",
    "tier": "L4 深度趋势源",
    "source_tier": "L4 深度趋势源",
    "source_role": "deep_trend",
@@ -1916,14 +1928,16 @@
    "signal_only": true,
    "scope_industries": [],
    "company_name": null,
-   "is_company": false
+   "is_company": false,
+   "demoted_at": "2027-01-02",
+   "demote_reason": "连续 14/14 次抓取失败，降级移出活跃列表（B-003）"
   },
   {
    "id": "legacy-rest-of-world-ecommerce",
    "name": "Rest of World Ecommerce",
    "url": "https://restofworld.org/feed/e-commerce/",
    "source": "Rest of World",
-   "status": "active",
+   "status": "demoted",
    "tier": "L4 深度趋势源",
    "source_tier": "L4 深度趋势源",
    "source_role": "deep_trend",
@@ -1937,7 +1951,9 @@
    "signal_only": true,
    "scope_industries": [],
    "company_name": null,
-   "is_company": false
+   "is_company": false,
+   "demoted_at": "2027-01-02",
+   "demote_reason": "连续 14/14 次抓取失败，降级移出活跃列表（B-003）"
   },
   {
    "id": "legacy-cyberagent-news",
