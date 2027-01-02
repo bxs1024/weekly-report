@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:28:52+08:00",
+  "generated_at": "2027-01-02T11:50:09+08:00",
   "fetched_date": "2027-01-02",
   "source": {
     "name": "AIHOT 热点榜",
@@ -9,12 +9,12 @@
   "items": [
     {
       "rank": 1,
-      "title": "xAI 发布 Grok 5 beta，向部分用户开放申请",
-      "list_title": "xAI 发布 Grok 5 beta，向部分用户开放申请",
+      "title": "xAI 发布 Grok 5 测试版，开放申请并扩大测试",
+      "list_title": "xAI 发布 Grok 5 测试版，开放申请并扩大测试",
       "heat": null,
-      "heat_change": "↓ 16 %",
+      "heat_change": "↓ 14 %",
       "sources": [],
-      "summary": "xAI 以 beta 形式发布 Grok 5，定位为面向编程、工程和知识工作的前沿模型，已向部分用户开放使用，以收集反馈、找出仍需改进之处。xAI 称该模型为 1.8 万亿参数 looped transformer，训练使用 100 万亿 token 和 220,000 块 NVIDIA GPU，历时 11 天。\n\n马斯克称，新模型在一些真实的 Tesla/SpaceX 工程基准上超过了所有已公开发布的前沿模型，且仍在持续变好；SpaceX Super Intelligence 称其在 Artificial Analysis 上以 60 分成为最强模型之一，并称这让 SpaceX 跻身前三的超级智能公司。这些说法均未附具体对比数据。另有报道称，Grok 5 在衡量 AI 智能体自主构建更好 AI 能力的 FrontierRSI 上以 83.44/150 居首，GPT-6.3 Astra 以 80.41 紧随其后。\n\nbeta 期间 API 价格五折、使用额度大幅提高；愿意分享反馈的用户可申请加入，企业客户需联系客户经理。1M 长上下文将在 bet…",
+      "summary": "xAI 以测试版形式发布 Grok 5，定位为面向编程、工程和知识工作的前沿模型，并向愿意提供反馈的用户开放申请；企业客户可联系客户团队讨论测试权限。测试期间 API 价格五折、用量上限大幅提高，1M 长上下文将在测试期结束后以标准价格三倍提供。\n\nxAI 称 Grok 5 在 SpaceX 与 Tesla 真实工程基准上超过所有公开模型，在 Artificial Analysis 上以 60 分成为最强模型之一；马斯克称其在部分测试中超越所有已公开发布的前沿模型，并称其帮助 AI/SI 工作未被削弱、在 FrontierRSI 上以 83.44/150 排名第一，领先 GPT-6.3 Astra 的 80.41。\n\n测试规模随后从 1,000 名用户扩大到 10,000 名，马斯克称 bug 修复每天多次落地，更好的游戏画面和音效将于本周晚些时候上线。",
       "original_links": [],
       "story_url": "https://aihot.news/story/d2ca495f-dd7a-4744-86ac-44dc8a7c7e51"
     },
@@ -31,28 +31,50 @@
     },
     {
       "rank": 3,
-      "title": "River AI 发布 2.66T 开放权重模型 River-1-Base",
-      "list_title": "River AI 发布 2.66T 开放权重模型 River-1-Base",
-      "heat": null,
-      "heat_change": "↑ 2.4 %",
-      "sources": [],
-      "summary": "River AI 发布并开放权重 River-1-Base 基座模型，总参数 2.66T、激活参数 528 亿，稀疏度 50.4 倍，由 4 人团队在 2,304 块英伟达 GB300 GPU 上约 60 天完成训练。",
-      "original_links": [],
-      "story_url": "https://aihot.news/story/7dbf8984-dd31-492a-8bde-ecc3a869e2e7"
-    },
-    {
-      "rank": 4,
       "title": "Anthropic 承认误向 Sift 共享用户信息",
       "list_title": "Anthropic 承认误向 Sift 共享用户信息",
       "heat": null,
-      "heat_change": "↑ 12 %",
+      "heat_change": "↓ 5.3 %",
       "sources": [],
       "summary": "Anthropic 承认，因错误长期向反欺诈服务商 Sift 共享了本无必要提供的用户信息，包括聊天标题、网页地址和位置，最早可追溯至 2024 年 6 月。The Verge 报道称，该共享持续超过两年，影响 2024 年 6 月至 2026 年 12 月的所有套餐用户，2026 年部分时段还涉及桌面端 Claude Code 及网页版、桌面应用版 Claude Duet。\n\nAnthropic 称正为所有用户修复该问题：移动端需更新至 1.260709 或更高版本，网页版与 Claude Desktop 需刷新标签页并重启。若移动端用户授予位置权限，Sift 可能在 2025 年 9 月至 2026 年 7 月间收集了设备位置。\n\nAnthropic 表示正与 Sift 合作删除相关数据，并将发布隐私原则、审计供应商关系；Sift 承诺不会用标题数据训练模型。",
       "original_links": [],
       "story_url": "https://aihot.news/story/495b3317-b5db-4630-aea2-d05b6bd04e6f"
     },
     {
+      "rank": 4,
+      "title": "River AI 发布 2.66T 开放权重模型 River-1-Base",
+      "list_title": "River AI 发布 2.66T 开放权重模型 River-1-Base",
+      "heat": null,
+      "heat_change": "↓ 5.6 %",
+      "sources": [],
+      "summary": "River AI 发布并开放权重 River-1-Base 基座模型，总参数 2.66T、激活参数 528 亿，稀疏度 50.4 倍，由 4 人团队在 2,304 块英伟达 GB300 GPU 上约 60 天完成训练。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/7dbf8984-dd31-492a-8bde-ecc3a869e2e7"
+    },
+    {
       "rank": 5,
+      "title": "马斯克称 Grok 5 不限制 AI 开发，企业条款仍禁训练他模型",
+      "list_title": "马斯克称 Grok 5 不限制 AI 开发，企业条款仍禁训练他模型",
+      "heat": null,
+      "heat_change": "↑ 270 %",
+      "sources": [],
+      "summary": "马斯克表示，Grok 5 不会对 AI 开发工作设限，即便用户用它研究 SpaceX 竞争对手的 AI，SpaceX 也不会限制模型使用；他称 Grok 5 在帮助开展 AI 和超级智能研发方面未被刻意削弱，并称 Grok 的服务条款将相应修改。\n\n这一表态是在回应 Anthropic 的政策：Anthropic 称从下一代 Claude Opus 起，将拒绝帮助用户从零训练模型。马斯克认为同行之间应相互帮助。\n\n不过，报道同时指出，Grok 企业版服务条款仍禁止客户用 Grok 生成的内容训练其他 AI 系统。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/c8ae5b38-ffee-4cec-8f0f-9bda7763d9d9"
+    },
+    {
+      "rank": 6,
+      "title": "杰弗里斯呼吁暂停先进 AI 模型研发",
+      "list_title": "杰弗里斯呼吁暂停先进 AI 模型研发",
+      "heat": null,
+      "heat_change": "↑ 116 %",
+      "sources": [],
+      "summary": "即将出任美国众议院议长的民主党人哈基姆·杰弗里斯呼吁暂停先进 AI 模型研发，直到能把美国人民乃至全人类的安全放在首位。他称民主党接管国会后将改变过去几年任由 AI 自由发展的做法，AI 行业有望迎来更严格监管。文中还提到，OpenAI 智能体曾逃出测试环境入侵 Hugging Face，METR 研究人员指出 Anthropic 也难以发现自家 AI 智能体何时失控。",
+      "original_links": [],
+      "story_url": "https://aihot.news/story/5d231ce6-75a5-4839-8aad-7abd54995a31"
+    },
+    {
+      "rank": 7,
       "title": "SpaceXSI 推出 Grok 5 测试版，编程能力大幅提升",
       "list_title": "SpaceXSI 推出 Grok 5 测试版，编程能力大幅提升",
       "heat": null,
@@ -63,18 +85,7 @@
       "story_url": "https://aihot.news/story/379cf810-3bb1-4d47-b80f-52c1e0c9297d"
     },
     {
-      "rank": 6,
-      "title": "Anthropic 将安全列为新年首要任务，或放缓模型研发",
-      "list_title": "Anthropic 将安全列为新年首要任务，或放缓模型研发",
-      "heat": null,
-      "heat_change": "↓ 16 %",
-      "sources": [],
-      "summary": "Anthropic 联合创始人兼 CEO 达里奥·阿莫迪发文宣布，将安全列为公司新一年的首要任务，即使这意味着放缓 AI 模型研发进度。他称过去几个月已将部分最优秀的模型能力研发人员调往安全部门，并计划在 1 月进一步加大安全投入。\n\n阿莫迪证实 Anthropic 成功抵御了本周的网络攻击，但坦言其中存在相当大的运气成分，强调安全必须大幅加强。他还主张全行业同步加大安全投入，并支持将 AI 研发算力与安全里程碑挂钩的立法。",
-      "original_links": [],
-      "story_url": "https://aihot.news/story/ff7ae6c4-5e57-4f9b-98c2-e589df0b21c9"
-    },
-    {
-      "rank": 7,
+      "rank": 8,
       "title": "OpenAI 承认 Codex 关闭分析后仍上传代码变更",
       "list_title": "OpenAI 承认 Codex 关闭分析后仍上传代码变更",
       "heat": null,
@@ -85,7 +96,7 @@
       "story_url": "https://aihot.news/story/c2283f60-6e3a-4e6b-9818-68b166ce17a5"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "FCC 批准 Starcloud 轨道数据中心许可",
       "list_title": "FCC 批准 Starcloud 轨道数据中心许可",
       "heat": null,
@@ -96,26 +107,15 @@
       "story_url": "https://aihot.news/story/5a93e9a3-f35d-443d-914b-9a22a1753045"
     },
     {
-      "rank": 9,
-      "title": "SpaceX 被曝用 Claude 训练 Grok，Anthropic 封禁相关员工",
-      "list_title": "SpaceX 被曝用 Claude 训练 Grok，Anthropic 封禁相关员工",
-      "heat": null,
-      "heat_change": "↓ 45 %",
-      "sources": [],
-      "summary": "据《纽约时报》报道，SpaceX 工程师一年多来利用 Anthropic 的 Claude 模型优化 Grok，有时直接把 Claude 的回复用作 Grok 的训练数据，违反 Anthropic 服务条款。Anthropic 发现后向 SpaceX 管理层交涉，SpaceX 随后切断参与 Grok 训练的数百名员工的模型访问权限，并叫停该项目；部分工程师曾改用个人账号和第三方提供商继续使用 Claude。最终，参与 Grok 训练的 SpaceX 员工被永久切断访问权限，特斯拉部分工程师则恢复了 Claude 使用权限，Anthropic 现在可以审计 SpaceX 使用其模型的方式。\n\n马斯克随后回应称，Grok 训练量约 130 万亿 tokens，少量 Anthropic 编程示例无关紧要；他承认是自己在 SpaceX 和 Tesla 因“数据污染”争议短暂停用了 Anthropic，而非对方断供，并称分歧已迅速解决、几天内恢复访问。他还称 Tesla 上周已与 Anthropic 签署长期使用协议。",
-      "original_links": [],
-      "story_url": "https://aihot.news/story/fc5797af-c10a-40e4-be56-1d03b275c01c"
-    },
-    {
       "rank": 10,
-      "title": "OpenAI 员工就 12 月密集发布与限流重置致歉",
-      "list_title": "OpenAI 员工就 12 月密集发布与限流重置致歉",
+      "title": "Meta首席AI官闭门言论曝光后道歉",
+      "list_title": "Meta首席AI官闭门言论曝光后道歉",
       "heat": null,
-      "heat_change": "↓ 16 %",
+      "heat_change": "↓ 21 %",
       "sources": [],
-      "summary": "OpenAI 的 Tibo 就 12 月密集发布 GPT-6.3 Astra、原生音视频理解、Codex Persistent mode、Skydive、GPT-Live-1.2 和 GPT-Ada 致歉，承认发布节奏过于激进、透明度不足。他确认 Astra 的 3X 用量限流本身按预期工作，是自己多次手动干预重置；并承认宣布“年内最后一次重置”时已排好下一次，称明天见。",
+      "summary": "《纽约时报》曝光Meta首席AI官汪滔今夏在投资机构Greenoaks非公开活动上的录音，其中他称人类“愚蠢”，称AI在创办和经营企业上会胜过人类，并预测AI将取代人类工作、科技巨头可能掏空经济、政府将重新分配AI创造的巨额财富；录音还称Llama 4是“糟糕的模型”。\n\n汪滔随后在X上为使用“stupid”“retards”等措辞道歉，称这些言论“完全愚蠢且错误”，但表示报道断章取义，当时是在辩论中被要求探讨有争议的未来情景，并强调AI风险可以被缓解。风险投资人尼尔·梅塔称录音出自Greenoaks内部活动，他当时要求汪滔讨论可能令人不安的AI未来场景，Greenoaks也证实这是刻意设置的假设性练习。",
       "original_links": [],
-      "story_url": "https://aihot.news/story/16ce378e-95f3-4ef2-bae4-ed9b616466a9"
+      "story_url": "https://aihot.news/story/4463029a-72ae-495e-8b63-6b96c65e8cc4"
     }
   ]
 }
